@@ -391,426 +391,497 @@ normative. Those wishing to be strictly backward-compatible with RSS 0.9 must us
 
 ### 5.3 `<channel>`
 
-The channel element contains metadata describing the channel itself, including a title, brief description, and URL link to the described resource (the channel provider's home page, for instance). The {resource} URL of the channel element's rdf:about attribute must be unique with respect to any other rdf:about attributes in the RSS document and is a URI which identifies the channel. Most commonly, this is either the URL of the homepage being described or a URL where the RSS file can be found.
+The channel element contains metadata describing the channel itself, including a title, brief
+description, and URL link to the described resource (the channel provider's home page, for
+instance). The `{resource}` URL of the channel element's `rdf:about` attribute must be unique with
+respect to any other `rdf:about` attributes in the RSS document and is a URI which identifies the
+channel. Most commonly, this is either the URL of the homepage being described or a URL where the
+RSS file can be found.
 
-_Syntax:_ <channel rdf:about="{resource}">
-_Requirement:_ Required
-_Required Attribute(s):_ rdf:about
-_Model:_ (title, link, description, image?, items, textinput?)
-_Example:_
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<channel rdf:about="{resource}">` |
+| Requirement: | Required |
+| Required Attribute(s): | `rdf:about` |
+| Model: | (`title`, `link`, `description`, `image?`, `items`, `textinput?`) |
 
-<pre>  <channel rdf:about="http://www.xml.com/xml/news.rss">
+**Example:**
+
+```xml
+<channel rdf:about="http://www.xml.com/xml/news.rss">
     <title>XML.com</title>
     <link>http://xml.com/pub</link>
-    <description>
-      XML.com features a rich mix of information and services 
-      for the XML community.
-    </description>
+    <description>XML.com features a rich mix of information and services for the XML community.</description>
 
     <image rdf:resource="http://xml.com/universal/images/xml_tiny.gif" />
 
     <items>
-      <rdf:Seq>
-        <rdf:li resource="http://xml.com/pub/2000/08/09/xslt/xslt.html" />
-        <rdf:li resource="http://xml.com/pub/2000/08/09/rdfdb/index.html" />
-      </rdf:Seq>
+        <rdf:Seq>
+            <rdf:li resource="http://xml.com/pub/2000/08/09/xslt/xslt.html" />
+            <rdf:li resource="http://xml.com/pub/2000/08/09/rdfdb/index.html" />
+        </rdf:Seq>
     </items>
 
     <textinput rdf:resource="http://search.xml.com" />
-
-  </channel></pre>
+</channel>
+```
 
 ### 5.3.1 `<title>`
 
 A descriptive title for the channel.
 
-_Syntax:_ <title>{channel_title}</title>
-_Requirement:_ Required
-_Model:_ (#PCDATA)
-_(Suggested) Maximum Length:_ 40 (characters)
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<title>{channel_title}</title>` |
+| Requirement: | Required |
+| Model: | (`#PCDATA`) |
+| (Suggested) Maximum Length: | 40 |
 
 ### 5.3.2 `<link>`
 
-The URL to which an HTML rendering of the channel title will link, commonly the parent site's home or news page.
+The URL to which an HTML rendering of the channel title will link, commonly the parent site's home 
+or news page.
 
-_Syntax:_ <link>{channel_link}</link>
-_Requirement:_ Required
-_Model:_ (#PCDATA)
-_(Suggested) Maximum Length:_ 500
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<link>{channel_link}</link>` |
+| Requirement: | Required |
+| Model: | (`#PCDATA`) |
+| (Suggested) Maximum Length: | 500 |
 
 ### 5.3.3 `<description>`
 
 A brief description of the channel's content, function, source, etc.
 
-_Syntax:_ <description>{channel_description}</description>
-_Requirement:_ Required
-_Model:_ (#PCDATA)
-_(Suggested) Maximum Length:_ 500
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<link>{channel_description}</link>` |
+| Requirement: | Required |
+| Model: | (`#PCDATA`) |
+| (Suggested) Maximum Length: | 500 |
 
 ### 5.3.4 `<image>`
 
-Establishes an RDF association between the optional image element [[5.4](#s5.4)] and this particular RSS channel. The rdf:resource's {image_uri} must be the same as the image element's rdf:about {image_uri}.
+Establishes an RDF association between the optional image element [[5.4](#s5.4)] and this particular
+RSS channel. The `rdf:resource`'s `{image_uri}` must be the same as the image element's `rdf:about`
+`{image_uri}`.
 
-_Syntax:_ <image rdf:resource="{image_uri}" />
-_Requirement:_ Required only if image element present
-_Model:_ Empty
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<image rdf:resource="{image_uri}" />` |
+| Requirement: | Required only if image element present. |
+| Model: | Empty |
 
 ### 5.3.5 `<items>`
 
-An RDF table of contents, associating the document's items [[5.5](#s5.5)] with this particular RSS channel. Each item's rdf:resource {item_uri} must be the same as the associated item element's rdf:about {item_uri}.
+An RDF table of contents, associating the document's items [[5.5](#s5.5)] with this particular RSS
+channel. Each item's `rdf:resource` `{item_uri}` must be the same as the associated item element's
+`rdf:about` `{item_uri}`.
 
-An RDF Seq (sequence) is used to contain all the items rather than an RDF Bag to denote item order for rendering and reconstruction.
+An RDF `Seq` (sequence) is used to contain all the items rather than an RDF Bag to denote item order
+for rendering and reconstruction.
 
-Note that items appearing in the document but not as members of the channel level items sequence are likely to be discarded by RDF parsers.
+Note that items appearing in the document but not as members of the channel level items sequence are
+likely to be discarded by RDF parsers.
 
-_Syntax:_ <items><rdf:Seq><rdf:li resource="{item_uri}" /> ... </rdf:Seq></items>
-_Requirement:_ Required
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<items><rdf:Seq><rdf:li resource="{item_uri}" /> ... </rdf:Seq></items>` |
+| Requirement: | Required |
 
 ### 5.3.6 `<textinput>`
 
-Establishes an RDF association between the optional textinput element [[5.6](#s5.6)] and this particular RSS channel. The {textinput_uri} rdf:resource must be the same as the textinput element's rdf:about {textinput_uri}.
+Establishes an RDF association between the optional textinput element [[5.6](#s5.6)] and this
+particular RSS channel. The `{textinput_uri}` `rdf:resource` must be the same as the `textinput`
+element's `rdf:about` `{textinput_uri}`.
 
-_Syntax:_ <textinput rdf:resource="{textinput_uri}" />
-_Requirement:_ Required only if texinput element present
-_Model:_ Empty
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<textinput rdf:resource="{textinput_uri}" />` |
+| Requirement: | Required only if texinput element present. |
+| Model: | Empty |
 
 ### 5.4 `<image>`
 
-An image to be associated with an HTML rendering of the channel. This image should be of a format supported by the majority of Web browsers. While the later 0.91 specification allowed for a width of 1-144 and height of 1-400, convention (and the 0.9 specification) dictate 88x31.
+An image to be associated with an HTML rendering of the channel. This image should be of a format
+supported by the majority of Web browsers. While the later 0.91 specification allowed for a width of
+1-144 and height of 1-400, convention (and the 0.9 specification) dictate 88x31.
 
-_Syntax:_ <image rdf:about="{image_uri}">
-_Requirement:_ Optional; if present, must also be present in channel element [[5.3.4](#s5.3.4)]
-_Required Attribute(s):_ rdf:about
-_Model:_ (title, url, link)
-_Example:_
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<image rdf:about="{image_uri}">` |
+| Requirement: | Optional; if present, must also be present in channel element [[5.3.4](#s5.3.4)]. |
+| Required Attribute(s): | `rdf:about` |
+| Model: | (`title`, `url`, `link`) |
 
-<pre>  <image rdf:about="http://xml.com/universal/images/xml_tiny.gif">
+**Example:**
+
+```xml
+<image rdf:about="http://xml.com/universal/images/xml_tiny.gif">
     <title>XML.com</title>
     <link>http://www.xml.com</link>
     <url>http://xml.com/universal/images/xml_tiny.gif</url>
-  </image></pre>
+</image>
+```
 
 ### 5.4.1 `<title>`
 
-The alternative text ("alt" attribute) associated with the channel's image tag when rendered as HTML.
+The alternative text (`alt` attribute) associated with the channel's image tag when rendered as 
+HTML.
 
-_Syntax:_ <title>{image_alt_text}</title>
-_Requirement:_ Required if the image element is present
-_Model:_ (#PCDATA)
-_(Suggested) Maximum Length:_ 40
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<title>{image_alt_text}</title>` |
+| Requirement: | Required if the image element is present. |
+| Model: | (`#PCDATA`) |
+| (Suggested) Maximum Length: | 40 |
 
 ### 5.4.2 `<url>`
 
-The URL of the image to used in the "src" attribute of the channel's image tag when rendered as HTML.
+The URL of the image to used in the "src" attribute of the channel's image tag when rendered as 
+HTML.
 
-_Syntax:_ <url>{image_url}</url>
-_Requirement:_ Required if the image element is present
-_Model:_ (#PCDATA)
-_(Suggested) Maximum Length:_ 500
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<url>{image_url}</url>` |
+| Requirement: | Required if the image element is present. |
+| Model: | (`#PCDATA`) |
+| (Suggested) Maximum Length: | 500 |
 
 ### 5.4.3 `<link>`
 
-The URL to which an HTML rendering of the channel image will link. This, as with the channel's title link, is commonly the parent site's home or news page.
+The URL to which an HTML rendering of the channel image will link. This, as with the channel's 
+title link, is commonly the parent site's home or news page.
 
-_Syntax:_ <link>{image_link}</link>
-_Requirement:_ Required if the image element is present
-_Model:_ (#PCDATA)
-_Member of:_ image
-_(Suggested) Maximum Length:_ 500
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<link>{image_link}</link>` |
+| Requirement: | Required if the image element is present. |
+| Model: | (`#PCDATA`) |
+| Member of: | `image` |
+| (Suggested) Maximum Length: | 500 |
 
 ### 5.5 `<item>`
 
-While commonly a news headline, with RSS 1.0's modular extensibility, this can be just about anything: discussion posting, job listing, software patch -- any object with a URI. There may be a minimum of one item per RSS document. While RSS 1.0 does not enforce an upper limit, for backward compatibility with RSS 0.9 and 0.91, a maximum of fifteen items is recommended.
+While commonly a news headline, with RSS 1.0's modular extensibility, this can be just about
+anything: discussion posting, job listing, software patch -- any object with a URI. There may be a
+minimum of one item per RSS document. While RSS 1.0 does not enforce an upper limit, for backward
+compatibility with RSS 0.9 and 0.91, a maximum of fifteen items is recommended.
 
-{item_uri} must be unique with respect to any other rdf:about attributes in the RSS document and is a URI which identifies the item. {item_uri} should be identical to the value of the <link> sub-element of the <item> element, if possible.
+`{item_uri}` must be unique with respect to any other `rdf:about` attributes in the RSS document and
+is a URI which identifies the item. `{item_uri}` should be identical to the value of the `<link>`
+sub-element of the `<item>` element, if possible.
 
-_Syntax:_ <item rdf:about="{item_uri}">
-_Requirement:_ >= 1
-_Recommendation (for backward compatibility with 0.9x):_ 1-15
-_Required Attribute(s):_ rdf:about
-_Model:_ (title, link, description?)
-_Example:_
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<item rdf:about="{item_uri}">` |
+| Requirement: | `>=1` |
+| Recommendation (for backward compatibility with 0.9x): | 1-15 |
+| Required Attribute(s): | `rdf:about` |
+| Model: | (`title`, `link`, `description?`) |
 
-<pre>  <item rdf:about="http://xml.com/pub/2000/08/09/xslt/xslt.html">
+**Example:**
+
+```xml
+<item rdf:about="http://xml.com/pub/2000/08/09/xslt/xslt.html">
     <title>Processing Inclusions with XSLT</title>
     <link>http://xml.com/pub/2000/08/09/xslt/xslt.html</link>
     <description>
-     Processing document inclusions with general XML tools can be 
-     problematic. This article proposes a way of preserving inclusion 
-     information through SAX-based processing.
+        Processing document inclusions with general XML tools can be 
+        problematic. This article proposes a way of preserving inclusion 
+        information through SAX-based processing.
     </description>
-  </item></pre>
+</item>
+```
 
 ### 5.5.1 `<title>`
 
 The item's title.
 
-_Syntax:_ <title>{item_title}</title>
-_Requirement:_ Required
-_Model:_ (#PCDATA)
-_(Suggested) Maximum Length:_ 100
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<title>{item_title}</title>` |
+| Requirement: | Required |
+| Model: | (`#PCDATA`) |
+| (Suggested) Maximum Length: | 100 |
 
 ### 5.5.2 `<link>`
 
 The item's URL.
 
-_Syntax:_ <link>{item_link}</link>
-_Requirement:_ Required
-_Model:_ (#PCDATA)
-_(Suggested) Maximum Length:_ 500
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<link>{item_link}</link>` |
+| Requirement: | Required |
+| Model: | (`#PCDATA`) |
+| (Suggested) Maximum Length: | 500 |
 
 ### 5.5.3 `<description>`
 
 A brief description/abstract of the item.
 
-_Syntax:_ <description>{item_description}</description>
-_Requirement:_ Optional
-_Model:_ (#PCDATA)
-_(Suggested) Maximum Length:_ 500
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<description>{item_description}</description>` |
+| Requirement: | Optional |
+| Model: | (`#PCDATA`) |
+| (Suggested) Maximum Length: | 500 |
 
 ### 5.6 `<textinput>`
 
-The textinput element affords a method for submitting form data to an arbitrary URL -- usually located at the parent website. The form processor at the receiving end only is assumed to handle the HTTP GET method.
+The `<textinput>` element` affords a method for submitting form data to an arbitrary URL -- usually
+located at the parent website. The form processor at the receiving end only is assumed to handle the
+HTTP GET method.
 
-The field is typically used as a search box or subscription form -- among others. While this is of some use when RSS documents are rendered as channels (see [MNN](http://my.netscape.com/)) and accompanied by human readable title and description, the ambiguity in automatic determination of meaning of this overloaded element renders it otherwise not particularly useful. RSS 1.0 therefore suggests either deprecation or augmentation with some form of resource discovery of this element in future versions while maintaining it for backward compatiblity with RSS 0.9.
+The field is typically used as a search box or subscription form -- among others. While this is of
+some use when RSS documents are rendered as channels (see [MNN](http://my.netscape.com/)) and
+accompanied by human readable title and description, the ambiguity in automatic determination of
+meaning of this overloaded element renders it otherwise not particularly useful. RSS 1.0 therefore
+suggests either deprecation or augmentation with some form of resource discovery of this element in
+future versions while maintaining it for backward compatiblity with RSS 0.9.
 
-{textinput_uri} must be unique with respect to any other rdf:about attributes in the RSS document and is a URI which identifies the textinput. {textinput_uri} should be identical to the value of the <link> sub-element of the <textinput> element, if possible.
+`{textinput_uri}` must be unique with respect to any other rdf:about attributes in the RSS document
+and is a URI which identifies the `textinput`. `{textinput_uri}` should be identical to the value of
+the `<link>` sub-element of the `<textinput>` element, if possible.
 
-_Syntax:_ <textinput rdf:about="{textinput_uri}">
-_Requirement:_ Optional; if present, must also be present in channel element [[5.3.6](#s5.3.6)]
-_Required Attribute(s):_ rdf:about
-_Model:_ (title, description, name, link)
-_Example:_
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<textinput rdf:about="{textinput_uri}">` |
+| Requirement: | Optional; if present, must also be present in channel element [[5.3.6](#s5.3.6)] |
+| Required Attribute(s): | `rdf:about` |
+| Model: | (`title`, `description`, `name`, `link`) |
 
-<pre>  <textinput rdf:about="http://search.xml.com">
+**Example:**
+
+```xml
+<textinput rdf:about="http://search.xml.com">
     <title>Search XML.com</title>
     <description>Search XML.com's XML collection</description>
     <name>s</name>
     <link>http://search.xml.com</link>
-  </textinput></pre>
+</textinput>
+```
 
 ### 5.6.1 `<title>`
 
 A descriptive title for the textinput field. For example: "Subscribe" or "Search!"
 
-_Syntax:_ <title>{textinput_title}</title>
-_Description:_ Textinput title
-_Requirement:_ Required if textinput
-_Model:_ (#PCDATA)
-_(Suggested) Maximum Length:_ 40
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<title>{textinput_title}</title>` |
+| Requirement: | Required if textinput |
+| Model: | (`#PCDATA`) |
+| (Suggested) Maximum Length: | 40 |
 
 ### 5.6.2 `<description>`
 
-A brief description of the textinput field's purpose. For example: "Subscribe to our newsletter for..." or "Search our site's archive of..."
+A brief description of the `textinput` field's purpose. For example: "Subscribe to our newsletter 
+for..." or "Search our site's archive of..."
 
-_Syntax:_ <description>{textinput_description}</description>
-_Requirement:_ Required if textinput
-_Model:_ (#PCDATA)
-_(Suggested) Maximum Length:_ 100
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<description>{textinput_description}</description>` |
+| Requirement: | Required if textinput |
+| Model: | (`#PCDATA`) |
+| (Suggested) Maximum Length: | 100 |
 
 ### 5.6.3 `<name>`
 
 The text input field's (variable) name.
 
-_Syntax:_ <name>{textinput_varname}</name>
-_Requirement:_ Required if textinput
-_Model:_ (#PCDATA)
-_(Suggested) Maximum Length:_ 500
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<name>{textinput_varname}</name>` |
+| Requirement: | Required if textinput |
+| Model: | (`#PCDATA`) |
+| (Suggested) Maximum Length: | 500 |
 
 ### 5.6.4 `<link>`
 
 The URL to which a textinput submission will be directed (using GET).
 
-_Syntax:_ <link>{textinput_action_url}</link>
-_Description:_ Textinput form action URL
-_Requirement:_ Required if textinput
-_Model:_ (#PCDATA)
-_(Suggested) Maximum Length:_ 500
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<link>{textinput_action_url}</link>` |
+| Requirement: | Required if textinput |
+| Model: | (`#PCDATA`) |
+| (Suggested) Maximum Length: | 500 |
 
-## 6\. Modules
+## 6. Modules
 
 Namespace-based modularization affords RSS 1.0 compartmentalized extensibility.
 
-The only modules that ship "in the box" with RSS 1.0 are [Dublin Core](http://purl.org/rss/1.0/modules/dc/) and [Syndication](http://purl.org/rss/1.0/modules/syndication/), Consult the appropriate module documentation for further information.
+The only modules that ship "in the box" with RSS 1.0 are [Dublin
+Core](http://purl.org/rss/1.0/modules/dc/) and
+[Syndication](http://purl.org/rss/1.0/modules/syndication/), Consult the appropriate module
+documentation for further information.
 
-Refer to [RSS 1.0 Modules](http://purl.org/rss/1.0/modules/) for module creation guidelines and registered core RSS 1.0 modules.
+Refer to [RSS 1.0 Modules](http://purl.org/rss/1.0/modules/) for module creation guidelines and
+registered core RSS 1.0 modules.
 
 Some examples of module usage may be found in the [Examples](#s7) section below.
 
-## 7\. Examples
+## 7. Examples
 
 A basic RSS 1.0 (0.9-like) document, making use of only the core RSS 1.0 element set.
 
-<pre><?xml version="1.0"?>
-
-<rdf:RDF 
-  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-  xmlns="http://purl.org/rss/1.0/"
+```xml
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://purl.org/rss/1.0/"
+         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
 >
 
-  <channel rdf:about="http://www.xml.com/xml/news.rss">
-    <title>XML.com</title>
-    <link>http://xml.com/pub</link>
-    <description>
-      XML.com features a rich mix of information and services 
-      for the XML community.
-    </description>
+    <channel rdf:about="http://www.xml.com/xml/news.rss">
+        <title>XML.com</title>
+        <link>http://xml.com/pub</link>
+        <description>XML.com features a rich mix of information and services for the XML community.</description>
+        <image rdf:resource="http://xml.com/universal/images/xml_tiny.gif"/>
 
-    <image rdf:resource="http://xml.com/universal/images/xml_tiny.gif" />
+        <items>
+            <rdf:Seq>
+                <rdf:li resource="http://xml.com/pub/2000/08/09/xslt/xslt.html"/>
+                <rdf:li resource="http://xml.com/pub/2000/08/09/rdfdb/index.html"/>
+            </rdf:Seq>
+        </items>
 
-    <items>
-      <rdf:Seq>
-        <rdf:li resource="http://xml.com/pub/2000/08/09/xslt/xslt.html" />
-        <rdf:li resource="http://xml.com/pub/2000/08/09/rdfdb/index.html" />
-      </rdf:Seq>
-    </items>
+        <textinput rdf:resource="http://search.xml.com"/>
+    </channel>
 
-    <textinput rdf:resource="http://search.xml.com" />
+    <image rdf:about="http://xml.com/universal/images/xml_tiny.gif">
+        <title>XML.com</title>
+        <link>http://www.xml.com</link>
+        <url>http://xml.com/universal/images/xml_tiny.gif</url>
+    </image>
 
-  </channel>
+    <item rdf:about="http://xml.com/pub/2000/08/09/xslt/xslt.html">
+        <title>Processing Inclusions with XSLT</title>
+        <link>http://xml.com/pub/2000/08/09/xslt/xslt.html</link>
+        <description>Processing document inclusions with general XML tools can be problematic. This article proposes a way of preserving inclusion information through SAX-based processing.</description>
+    </item>
+    <item rdf:about="http://xml.com/pub/2000/08/09/rdfdb/index.html">
+        <title>Putting RDF to Work</title>
+        <link>http://xml.com/pub/2000/08/09/rdfdb/index.html</link>
+        <description>Tool and API support for the Resource Description Framework is slowly coming of age. Edd Dumbill takes a look at RDFDB, one of the most exciting new RDF toolkits.</description>
+    </item>
 
-  <image rdf:about="http://xml.com/universal/images/xml_tiny.gif">
-    <title>XML.com</title>
-    <link>http://www.xml.com</link>
-    <url>http://xml.com/universal/images/xml_tiny.gif</url>
-  </image>
+    <textinput rdf:about="http://search.xml.com">
+        <title>Search XML.com</title>
+        <description>Search XML.com's XML collection</description>
+        <name>s</name>
+        <link>http://search.xml.com</link>
+    </textinput>
+</rdf:RDF>
+```
 
-  <item rdf:about="http://xml.com/pub/2000/08/09/xslt/xslt.html">
-    <title>Processing Inclusions with XSLT</title>
-    <link>http://xml.com/pub/2000/08/09/xslt/xslt.html</link>
-    <description>
-     Processing document inclusions with general XML tools can be 
-     problematic. This article proposes a way of preserving inclusion 
-     information through SAX-based processing.
-    </description>
-  </item>
+An RSS 1.0 document pulling in elements from various modules (highlighted in different colours).
+Note: the modules in this example are for illustrative purposes only; refer to [RSS 1.0
+Modules](http://purl.org/rss/1.0/modules/) for consummate module information.
 
-  <item rdf:about="http://xml.com/pub/2000/08/09/rdfdb/index.html">
-    <title>Putting RDF to Work</title>
-    <link>http://xml.com/pub/2000/08/09/rdfdb/index.html</link>
-    <description>
-     Tool and API support for the Resource Description Framework 
-     is slowly coming of age. Edd Dumbill takes a look at RDFDB, 
-     one of the most exciting new RDF toolkits.
-    </description>
-  </item>
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF xmlns="http://purl.org/rss/1.0/"
+         xmlns:co="http://purl.org/rss/1.0/modules/company/"
+         xmlns:dc="http://purl.org/dc/elements/1.1/"
+         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+         xmlns:ti="http://purl.org/rss/1.0/modules/textinput/"
+>
 
-  <textinput rdf:about="http://search.xml.com">
-    <title>Search XML.com</title>
-    <description>Search XML.com's XML collection</description>
-    <name>s</name>
-    <link>http://search.xml.com</link>
-  </textinput>
+    <channel rdf:about="http://meerkat.oreillynet.com/?_fl=rss1.0">
+        <title>Meerkat</title>
+        <link>http://meerkat.oreillynet.com</link>
+        <description>Meerkat: An Open Wire Service</description>
+        <dc:publisher>The O'Reilly Network</dc:publisher>
+        <dc:creator>Rael Dornfest (mailto:rael@oreilly.com)</dc:creator>
+        <dc:rights>Copyright © 2000 O'Reilly &amp; Associates, Inc.</dc:rights>
+        <dc:date>2000-01-01T12:00+00:00</dc:date>
+        <sy:updatePeriod>hourly</sy:updatePeriod>
+        <sy:updateFrequency>2</sy:updateFrequency>
+        <sy:updateBase>2000-01-01T12:00+00:00</sy:updateBase>
+        <image rdf:resource="http://meerkat.oreillynet.com/icons/meerkat-powered.jpg"/>
 
-</rdf:RDF></pre>
+        <items>
+            <rdf:Seq>
+                <rdf:li resource="http://c.moreover.com/click/here.pl?r123"/>
+            </rdf:Seq>
+        </items>
 
-An RSS 1.0 document pulling in elements from various modules (highlighted in different colours). Note: the modules in this example are for illustrative purposes only; refer to [RSS 1.0 Modules](http://purl.org/rss/1.0/modules/) for consummate module information.
+        <textinput rdf:resource="http://meerkat.oreillynet.com"/>
+    </channel>
 
-<pre><?xml version="1.0" encoding="utf-8"?> 
+    <image rdf:about="http://meerkat.oreillynet.com/icons/meerkat-powered.jpg">
+        <title>Meerkat Powered!</title>
+        <url>http://meerkat.oreillynet.com/icons/meerkat-powered.jpg</url>
+        <link>http://meerkat.oreillynet.com</link>
+    </image>
 
-<rdf:RDF 
-  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" 
-  <span class="example-dc">xmlns:dc="http://purl.org/dc/elements/1.1/"</span>
-  <span class="example-syn">xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"</span>
-  <span class="example-co">xmlns:co="http://purl.org/rss/1.0/modules/company/"</span>
-  <span class="example-ti">xmlns:ti="http://purl.org/rss/1.0/modules/textinput/"</span>
-  xmlns="http://purl.org/rss/1.0/"
-> 
+    <item rdf:about="http://c.moreover.com/click/here.pl?r123">
+        <title>XML: A Disruptive Technology</title>
+        <link>http://c.moreover.com/click/here.pl?r123</link>
+        <dc:description>XML is placing increasingly heavy loads on the existing technical infrastructure of the Internet.</dc:description>
+        <dc:publisher>The O'Reilly Network</dc:publisher>
+        <dc:creator>Simon St.Laurent (mailto:simonstl@simonstl.com)</dc:creator>
+        <dc:rights>Copyright © 2000 O'Reilly &amp; Associates, Inc.</dc:rights>
+        <dc:subject>XML</dc:subject>
+        <co:name>XML.com</co:name>
+        <co:market>NASDAQ</co:market>
+        <co:symbol>XML</co:symbol>
+    </item>
 
-  <channel rdf:about="http://meerkat.oreillynet.com/?_fl=rss1.0">
-    <title>Meerkat</title>
-    <link>http://meerkat.oreillynet.com</link>
-    <description>Meerkat: An Open Wire Service</description>
-    <span class="example-dc"><dc:publisher>The O'Reilly Network</dc:publisher>
-    <dc:creator>Rael Dornfest (mailto:rael@oreilly.com)</dc:creator>
-    <dc:rights>Copyright &#169; 2000 O'Reilly &amp; Associates, Inc.</dc:rights>
-    <dc:date>2000-01-01T12:00+00:00</dc:date></span>
-    <span class="example-syn"><sy:updatePeriod>hourly</sy:updatePeriod>
-    <sy:updateFrequency>2</sy:updateFrequency>
-    <sy:updateBase>2000-01-01T12:00+00:00</sy:updateBase></span>
+    <textinput rdf:about="http://meerkat.oreillynet.com">
+        <title>Search Meerkat</title>
+        <description>Search Meerkat's RSS Database...</description>
+        <name>s</name>
+        <link>http://meerkat.oreillynet.com/</link>
+        <ti:function>search</ti:function>
+        <ti:inputType>regex</ti:inputType>
+    </textinput>
+</rdf:RDF>
+```
 
-    <image rdf:resource="http://meerkat.oreillynet.com/icons/meerkat-powered.jpg" />
+## 8. Resources
 
-    <items>
-      <rdf:Seq>
-        <rdf:li resource="http://c.moreover.com/click/here.pl?r123" />
-      </rdf:Seq>
-    </items>
-
-    <textinput rdf:resource="http://meerkat.oreillynet.com" />
-
-  </channel>
-
-  <image rdf:about="http://meerkat.oreillynet.com/icons/meerkat-powered.jpg">
-    <title>Meerkat Powered!</title>
-    <url>http://meerkat.oreillynet.com/icons/meerkat-powered.jpg</url>
-    <link>http://meerkat.oreillynet.com</link>
-  </image>
-
-  <item rdf:about="http://c.moreover.com/click/here.pl?r123">
-    <title>XML: A Disruptive Technology</title> 
-    <link>http://c.moreover.com/click/here.pl?r123</link>
-    <span class="example-dc"><dc:description>
-      XML is placing increasingly heavy loads on the existing technical
-      infrastructure of the Internet.
-    </dc:description>
-    <dc:publisher>The O'Reilly Network</dc:publisher>
-    <dc:creator>Simon St.Laurent (mailto:simonstl@simonstl.com)</dc:creator>
-    <dc:rights>Copyright &#169; 2000 O'Reilly &amp; Associates, Inc.</dc:rights></span>
-    <span class="example-dc"><dc:subject>XML</dc:subject></span>
-    <span class="example-co"><co:name>XML.com</co:name>
-    <co:market>NASDAQ</co:market>
-    <co:symbol>XML</co:symbol></span>
-  </item> 
-
-  <textinput rdf:about="http://meerkat.oreillynet.com">
-    <title>Search Meerkat</title>
-    <description>Search Meerkat's RSS Database...</description>
-    <name>s</name>
-    <link>http://meerkat.oreillynet.com/</link>
-    <span class="example-ti"><ti:function>search</ti:function>
-    <ti:inputType>regex</ti:inputType></span>
-  </textinput>
-
-</rdf:RDF></pre>
-
-## 8\. Resources
-
-*   Background
-    *   ["RSS: Lightweight Web Syndication"](http://www.xml.com/pub/2000/07/17/syndication/rss.html)
-    *   XML Deviant: ["RSS Modularization"](http://www.xml.com/pub/2000/07/05/deviant/rss.html)
-    *   ["Will RSS Fork?"](http://www.xmlhack.com/read.php?item=621)
-*   RSS
-    *   [Netscape's RSS 0.9 Specification](http://my.netscape.com/publish/help/quickstart.html)
-    *   [Netscape's RSS 0.91 Specification](http://my.netscape.com/publish/help/mnn20/quickstart.html)
-    *   [Netscape's RSS 0.91 Specification, Revision 3](http://my.netscape.com/publish/formats/rss-spec-0.91.html)
-    *   [Netscape's RSS/MNN Future Directions](http://my.netscape.com/publish/help/futures.html)
-    *   [Userland's RSS 0.91 Specification](http://backend.userland.com/rss091)
-    *   [RSS Usage Survey](http://www.egroups.com/message/syndication/330) (25 July 2000)
-    *   [xmlTree's Directory of RSS channels](http://www.xmltree.com/xml/rootSchema.xml?schema=11)
+* Background
+  * ["RSS: Lightweight Web Syndication"](http://www.xml.com/pub/2000/07/17/syndication/rss.html)
+  * XML Deviant: ["RSS Modularization"](http://www.xml.com/pub/2000/07/05/deviant/rss.html)
+  * ["Will RSS Fork?"](http://www.xmlhack.com/read.php?item=621)
+* RSS
+  * [Netscape's RSS 0.9 Specification](http://my.netscape.com/publish/help/quickstart.html)
+  * [Netscape's RSS 0.91 Specification](http://my.netscape.com/publish/help/mnn20/quickstart.html)
+  * [Netscape's RSS 0.91 Specification, Revision 3](http://my.netscape.com/publish/formats/rss-spec-0.91.html)
+  * [Netscape's RSS/MNN Future Directions](http://my.netscape.com/publish/help/futures.html)
+  * [Userland's RSS 0.91 Specification](http://backend.userland.com/rss091)
+  * [RSS Usage Survey](http://www.egroups.com/message/syndication/330) (25 July 2000)
+  * [xmlTree's Directory of RSS channels](http://www.xmltree.com/xml/rootSchema.xml?schema=11)
 *   RDF & Metadata
-    *   [Resource Description Framework (RDF)](http://www.w3.org/RDF/)
-    *   [W3C Metadata Activity Statement](http://www.w3.org/Metadata/Activity)
-    *   [RDFViz](http://www.ilrt.bris.ac.uk/discovery/rdf-dev/rudolf/rdfviz/)
+  * [Resource Description Framework (RDF)](http://www.w3.org/RDF/)
+  * [W3C Metadata Activity Statement](http://www.w3.org/Metadata/Activity)
+  * [RDFViz](http://www.ilrt.bris.ac.uk/discovery/rdf-dev/rudolf/rdfviz/)
 *   XML Namespaces
-    *   [Namespaces in XML](http://www.w3.org/TR/REC-xml-names/)
+  * [Namespaces in XML](http://www.w3.org/TR/REC-xml-names/)
 *   Where to go for more...
-    *   [O'Reilly Network RSS DevCenter](http://www.oreillynet.com/rss/)
-    *   [RSS Info -- News and information on the RSS format](http://www.blogspace.com/rss/)
-    *   ["RSS 1.0: The New Syndication Format"](http://www.webreference.com/perl/tutorial/rss1/)
-    *   [xmlhack](http://xmlhack.com/search.php?q=rss)
-    *   [XMLfr](http://xmlfr.org/index/object.title/RSS_1.0/)
+  * [O'Reilly Network RSS DevCenter](http://www.oreillynet.com/rss/)
+  * [RSS Info -- News and information on the RSS format](http://www.blogspace.com/rss/)
+  * ["RSS 1.0: The New Syndication Format"](http://www.webreference.com/perl/tutorial/rss1/)
+  * [xmlhack](http://xmlhack.com/search.php?q=rss)
+  * [XMLfr](http://xmlfr.org/index/object.title/RSS_1.0/)
 *   Mailing Lists
-    *   [[RSS-DEV] Mailing List](http://purl.org/rss/1.0/mailinglist/)
-    *   [[Syndication] Mailing List](http://www.egroups.com/group/syndication)
-    *   [[Alchemy] Mailing List](http://www.topica.com/lists/alchemy/read)
+  * [[RSS-DEV] Mailing List](http://purl.org/rss/1.0/mailinglist/)
+  * [[Syndication] Mailing List](http://www.egroups.com/group/syndication)
+  * [[Alchemy] Mailing List](http://www.topica.com/lists/alchemy/read)
 
-## 9\. Acknowledgements
+## 9. Acknowledgements
 
-*   The members of the [[RSS-DEV]](http://purl.org/rss/1.0/mailinglist/), [[Syndication]](http://www.egroups.com/group/syndication) and [[RSS]](http://www.oreillynet.com/pub/a/rss/rss-ml.html) mailing lists for all their continued discussion and input
-*   The members of the [My Netscape Network](http://my.netscape.com/publish/help/mnn20/quickstart.html) "Brooklyn" team for RSS 0.9 and 0.91 (Eckart Walther, Jeff Treuhaft, Wade Hennesey, Rafael Cedano, Bill Turpin, Dan Libby, and Mike Homer)
-*   [James Carlyle](mailto:james@xmltree.com)
-*   [Dale Dougherty](mailto:dale@oreilly.com)
-*   [Edd Dumbill](mailto:edd@usefulinc.com)
-*   [Peter Wiggin](mailto:peter@oreilly.com)
-*   [Dave Winer](mailto:dave@userland.com)
+* The members of the [[RSS-DEV]](http://purl.org/rss/1.0/mailinglist/),
+  [[Syndication]](http://www.egroups.com/group/syndication) and
+  [[RSS]](http://www.oreillynet.com/pub/a/rss/rss-ml.html) mailing lists for all their continued
+  discussion and input
+* The members of the [My Netscape
+  Network](http://my.netscape.com/publish/help/mnn20/quickstart.html) "Brooklyn" team for RSS 0.9
+  and 0.91 (Eckart Walther, Jeff Treuhaft, Wade Hennesey, Rafael Cedano, Bill Turpin, Dan Libby, and
+  Mike Homer)
+* [James Carlyle](mailto:james@xmltree.com)
+* [Dale Dougherty](mailto:dale@oreilly.com)
+* [Edd Dumbill](mailto:edd@usefulinc.com)
+* [Peter Wiggin](mailto:peter@oreilly.com)
+* [Dave Winer](mailto:dave@userland.com)
