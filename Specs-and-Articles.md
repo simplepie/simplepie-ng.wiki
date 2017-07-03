@@ -1,3 +1,5 @@
+These are local copies of relevant specifications. They have all been _lightly_ edited for grammar, clarity, and Markdown formatting, with a respect for keeping the _meaning_ exactly the same.
+
 ## Primary Specifications
 
 * [[Spec: Atom 1.0]]
