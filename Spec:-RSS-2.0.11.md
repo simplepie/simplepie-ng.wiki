@@ -2,6 +2,30 @@
 
 _Updated: 2009-03-30_
 
+## Table of Contents
+
+* [What is RSS?](#what-is-rss)
+* [Sample files](#sample-files)
+* [About this document](#about-this-document)
+* [Required channel elements](#required-channel-elements)
+* [Optional channel elements](#optional-channel-elements)
+  * [&lt;image&gt; sub\-element of &lt;channel&gt;](#image-sub-element-of-channel)
+  * [&lt;cloud&gt; sub\-element of &lt;channel&gt;](#cloud-sub-element-of-channel)
+  * [&lt;ttl&gt; sub\-element of &lt;channel&gt;](#ttl-sub-element-of-channel)
+  * [&lt;textInput&gt; sub\-element of &lt;channel&gt;](#textinput-sub-element-of-channel)
+* [Elements of &lt;item&gt;](#elements-of-item)
+  * [&lt;source&gt; sub\-element of &lt;item&gt;](#source-sub-element-of-item)
+  * [&lt;enclosure&gt; sub\-element of &lt;item&gt;](#enclosure-sub-element-of-item)
+  * [&lt;category&gt; sub\-element of &lt;item&gt;](#category-sub-element-of-item)
+  * [&lt;pubDate&gt; sub\-element of &lt;item&gt;](#pubdate-sub-element-of-item)
+  * [&lt;guid&gt; sub\-element of &lt;item&gt;](#guid-sub-element-of-item)
+  * [&lt;comments&gt; sub\-element of &lt;item&gt;](#comments-sub-element-of-item)
+  * [&lt;author&gt; sub\-element of &lt;item&gt;](#author-sub-element-of-item)
+* [Comments](#comments)
+* [Extending RSS](#extending-rss)
+* [Roadmap](#roadmap)
+* [License and authorship](#license-and-authorship)
+
 ## What is RSS?
 
 RSS is a Web content syndication format.
