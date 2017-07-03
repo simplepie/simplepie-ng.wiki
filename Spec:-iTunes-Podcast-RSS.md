@@ -403,7 +403,7 @@ some possible modifiers, such as "en-us").
 | `<item>` | Supported |
 | iTunes UI | _N/A_ |
 
-## RSS feed sample
+## [RSS feed sample](https://help.apple.com/itc/podcasts_connect/#/itcbaf351599)
 
 The following is an example of a well-formed RSS feed.
 
