@@ -872,9 +872,9 @@ Modules](http://purl.org/rss/1.0/modules/) for consummate module information.
 
 ## 9. Acknowledgements
 
-* The members of the [[RSS-DEV]](http://purl.org/rss/1.0/mailinglist/),
-  [[Syndication]](http://www.egroups.com/group/syndication) and
-  [[RSS]](http://www.oreillynet.com/pub/a/rss/rss-ml.html) mailing lists for all their continued
+* The members of the [RSS-DEV](http://purl.org/rss/1.0/mailinglist/),
+  [Syndication](http://www.egroups.com/group/syndication) and
+  [RSS](http://www.oreillynet.com/pub/a/rss/rss-ml.html) mailing lists for all their continued
   discussion and input
 * The members of the [My Netscape
   Network](http://my.netscape.com/publish/help/mnn20/quickstart.html) "Brooklyn" team for RSS 0.9
