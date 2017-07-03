@@ -1275,6 +1275,7 @@ specification of the Atom extension.
 An Atom Document, when serialized as XML 1.0, can be identified with the
 following media type:
 
+| .                     | .             |
 | --------------------- | ------------- |
 | MIME media type name: | `application` |
 | MIME subtype name:    | `atom+xml`    |
