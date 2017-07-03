@@ -2,30 +2,6 @@
 
 _Updated: December 2005_
 
-<!-- MarkdownTOC -->
-
-    - Status of This Memo
-    - Copyright Notice
-    - Abstract
-    - 1. Introduction
-    - 2. Atom Documents
-    - 3. Common Atom Constructs
-    - 4. Atom Element Definitions
-- 5. Securing Atom Documents
-    - 6. Extending Atom
-    - 7. IANA Considerations
-    - 8. Security Considerations
-    - 9. References
-    - Appendix A. Contributors
-    - Appendix B. RELAX NG Compact Schema
-    - Authors' Addresses
-    - Full Copyright Statement
-    - Intellectual Property
-    - Acknowledgement
-
-<!-- /MarkdownTOC -->
-
-
 ## Status of This Memo
 
 This document specifies an Internet standards track protocol for the Internet community, and
