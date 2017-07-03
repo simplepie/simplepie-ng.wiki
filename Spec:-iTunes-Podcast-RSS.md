@@ -2,6 +2,33 @@
 
 _Updated: WWDC 2017_
 
+## Table of Contents
+
+* [RSS Elements](#rss-elements)
+  * [&lt;enclosure&gt;](#enclosure)
+  * [&lt;guid&gt;](#guid)
+  * [&lt;title&gt;](#title)
+  * [&lt;link&gt;](#link)
+  * [&lt;copyright&gt;](#copyright)
+  * [&lt;pubDate&gt;](#pubdate)
+  * [&lt;itunes:author&gt;](#itunesauthor)
+  * [&lt;itunes:block&gt;](#itunesblock)
+  * [&lt;itunes:category&gt;](#itunescategory)
+  * [&lt;itunes:image&gt;](#itunesimage)
+  * [&lt;itunes:duration&gt;](#itunesduration)
+  * [&lt;itunes:explicit&gt;](#itunesexplicit)
+  * [&lt;itunes:isClosedCaptioned&gt;](#itunesisclosedcaptioned)
+  * [&lt;itunes:order&gt;](#itunesorder)
+  * [&lt;itunes:complete&gt;](#itunescomplete)
+  * [&lt;itunes:new\-feed\-url&gt;](#itunesnew-feed-url)
+  * [&lt;itunes:owner&gt;](#itunesowner)
+  * [&lt;itunes:subtitle&gt;](#itunessubtitle)
+  * [&lt;itunes:summary&gt;](#itunessummary)
+  * [&lt;language&gt;](#language)
+* [RSS feed sample](#rss-feed-sample)
+
+## Abstract
+
 Podcasts Connect accepts [RSS 2.0](http://cyber.law.harvard.edu/rss/rss.html) tags as well as some
 additional tags specific to the iTunes Store. Additional tags are not required, but are recommended
 for possible feature placement on the iTunes Store and Podcasts.
