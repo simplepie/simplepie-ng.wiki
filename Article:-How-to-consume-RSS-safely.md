@@ -17,7 +17,7 @@ Let me be clear: by design, RSS forces _every single consumer application_ to co
 
 So, to anyone who wants to write a safe RSS aggregator (or who has already written an unsafe one), I offer this advice:
 
-1. Strip `script` tags. This almost goes without saying. Want to see [the prank I didn’t pull](http://web.archive.org/web/20081031231837/http://diveintomark.org/public/2003/06/matrix-prank.html)? More seriously, `script` tags can be used by unscrupulous publishers to insert pop-up ads onto your news page. Think it won’t happen? Some larger commercial publishers are already inserting text ads and banner ads into their feeds.
+1. Strip `script` tags. This almost goes without saying. Want to see [the prank I didn’t pull](http://web.archive.org/web/20081007075438/http://wearehugh.com:80/public/2003/06/matrix-prank.html)? More seriously, `script` tags can be used by unscrupulous publishers to insert pop-up ads onto your news page. Think it won’t happen? Some larger commercial publishers are already inserting text ads and banner ads into their feeds.
 1. Strip `embed` tags.
 1. Strip `object` tags.
 1. Strip `frameset` tags.
