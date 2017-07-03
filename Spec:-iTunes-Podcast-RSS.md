@@ -2,107 +2,83 @@
 
 _Updated: WWDC 2017_
 
-Podcasts Connect accepts [RSS 2.0](http://cyber.law.harvard.edu/rss/rss.html) tags as well as some additional tags specific to the <span class="GlossaryTerm">[iTunes Store](#/itc3c2c3f99f)</span>. Additional tags are not required, but are recommended for possible feature placement on the iTunes Store and Podcasts.
+Podcasts Connect accepts [RSS 2.0](http://cyber.law.harvard.edu/rss/rss.html) tags as well as some additional tags specific to the iTunes Store. Additional tags are not required, but are recommended for possible feature placement on the iTunes Store and Podcasts.
 
-When you use tags specific to the iTunes Store, you must add the following namespace declaration as the second line in your XML: `<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">`. The namespace declaration points to a document that defines the iTunes Store tags. Without this declaration, Podcasts Connect ignores all tags specific to the iTunes Store. The namespace definition is case sensitive, and must be entered as shown.
+When you use tags specific to the iTunes Store, you must add the following namespace declaration as the second line in your XML:
 
-For text encoding, use plain text UTF-8 encoding for your feed (no markup or HTML). Tag values are limited to 255 characters, except for `<itunes:summary>`, which can be up to 4000 characters. Don’t add leading or trailing spaces to your values. Enclose all portions of your XML that contain embedded links in a CDATA section to prevent formatting issues, and to ensure proper link functionality. For example: `<itunes:summary><![CDATA[<a href="http://www.apple.com">Apple</a>]]></itunes:summary>`.
+```xml
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+```
 
-The following table lists the RSS tags for Podcasts Connect and shows which tags apply at the `<channel>` level (which relate to the <span class="GlossaryTerm">[podcast](#/itc4ed406ddb)</span> as a whole), which tags apply to individual `<item>` tags (which are specific to a given <span class="GlossaryTerm">[episode](#/itca322a0a75)</span>), and where the tag contents appear on the iTunes Store.
+The namespace declaration points to a document that defines the iTunes Store tags. Without this declaration, Podcasts Connect ignores all tags specific to the iTunes Store. The namespace definition is case sensitive, and must be entered as shown.
 
-| 
+For text encoding, use plain text UTF-8 encoding for your feed (no markup or HTML). Tag values are limited to 255 characters, except for `<itunes:summary>`, which can be up to 4000 characters. Don’t add leading or trailing spaces to your values. Enclose all portions of your XML that contain embedded links in a CDATA section to prevent formatting issues, and to ensure proper link functionality. For example:
 
-Tag
+```xml
+<itunes:summary><![CDATA[<a href="http://www.apple.com">Apple</a>]]></itunes:summary>
+```
 
- | 
+The following table lists the RSS tags for Podcasts Connect and shows which tags apply at the `<channel>` level (which relate to the podcast as a whole), which tags apply to individual `<item>` tags (which are specific to a given episode), and where the tag contents appear on the iTunes Store.
 
-Usage
+## RSS Elements
 
- | 
-
-<channel> / <item>
-
- | 
-
-Location
-
- |
-| --- | --- | --- | --- |
-| 
-
-<enclosure>
-
- | 
+### `<enclosure>`
 
 The `<enclosure>` tag has three attributes: URL, length, and type:
 
-*   URL. The URL attribute points to your podcast content. The file extension specified within the URL attribute determines whether or note content appears in the podcast directory. Supported file formats include M4A, MP3, MOV, MP4, M4V, PDF, and EPUB.
+* `url`: The URL attribute points to your podcast content. The file extension specified within the URL attribute determines whether or note content appears in the podcast directory. Supported file formats include M4A, MP3, MOV, MP4, M4V, PDF, and EPUB.
 
-*   Length. The length attribute is the file size in bytes. You can find this information in the properties of your podcast file (on a Mac, choose File > Get Info and refer to the size row).
+* `length`: The length attribute is the file size in bytes. You can find this information in the properties of your podcast file (on a Mac, choose _File → Get Info_ and refer to the size row).
 
-*   Type. The type attribute provides the correct category for the type of file you are using. The type values for the supported file formats are: audio/x-m4a, audio/mpeg, video/quicktime, video/mp4, video/x-m4v, application/pdf, and document/x-epub.
+* `type`: The type attribute provides the correct category for the type of file you are using. The type values for the supported file formats are: `audio/x-m4a`, `audio/mpeg`, `video/quicktime`, `video/mp4`, `video/x-m4v`, `application/pdf`, and `document/x-epub`.
 
-<div class="CodeLines">`<enclosure url="http://example.com/podcasts/everything/AllAboutEverythingEpisode2.mp3" length="5650889" type="audio/mpeg"/>`</div>
+```xml
+<enclosure url="http://example.com/podcasts/everything/AllAboutEverythingEpisode2.mp3" length="5650889" type="audio/mpeg"/>
+```
 
- | 
+| Usage | Description |
+| ----- | ----------- |
+| `<channel>` | _Unsupported_ |
+| `<item>` | Supported |
+| iTunes UI | _N/A_ |
 
-n/a
+### `<guid>`
 
- |
-| 
-
-<guid>
-
- | 
-
-Every `<item>` tag (episode) should have a permanent, case-sensitive <span class="GlossaryTerm">[globally unique identifier (GUID)](#/itc5e66a7048)</span>. When you add episodes to your <span class="GlossaryTerm">[RSS feed](#/itcadbcdbe3d)</span>, GUIDs are compared in case-sensitive fashion to determine which episodes are new. If you don’t add the GUID for an episode, the episode URL is used instead.
+Every `<item>` tag (episode) should have a permanent, case-sensitive globally unique identifier (GUID). When you add episodes to your RSS feed, GUIDs are compared in case-sensitive fashion to determine which episodes are new. If you don’t add the GUID for an episode, the episode URL is used instead.
 
 Assign the GUID to an episode only once and never change it. Assigning new GUIDs to existing episodes can cause issues with your podcast’s listing and chart placement in the iTunes Store.
 
- | 
+| Usage | Description |
+| ----- | ----------- |
+| `<channel>` | Supported |
+| `<item>` | Supported |
+| iTunes UI | _N/A_ |
 
-n/a
-
- |
-| 
-
-<title>
-
- | 
+### `<title>`
 
 Pay close attention to the title at the `<channel>` and `<item`> level of your podcast feed. The iTunes Store uses these fields for search. The metadata for your podcast, along with your cover art, is your product packaging and can affect whether your podcast shows up in relevant searches, and how likely users are to subscribe to it.
 
 Make your title specific. A podcast titled _Our Community Bulletin_ is too vague to attract many subscribers, no matter how compelling the content.
 
- | 
+| Usage | Description |
+| ----- | ----------- |
+| `<channel>` | Supported |
+| `<item>` | Supported |
+| iTunes UI | Name column |
 
-Y / Y
+### `<link>`
 
- | 
+```xml
+<link>http://www.example.com/podcasts/everything/index.html</link>
+```
 
-Name column
+| Usage | Description |
+| ----- | ----------- |
+| `<channel>` | Supported |
+| `<item>` | _Unsupported_ |
+| iTunes UI | Website link under podcast details |
 
- |
-| 
-
-<link>
-
- | 
-
-<div class="CodeLines">`<link>http://www.example.com/podcasts/everything/index.html</link>`</div>
-
- | 
-
-Y / N
-
- | 
-
-Website link under podcast details
-
- |
-| 
-
-<copyright>
+### `<copyright>`
 
  | 
 
@@ -285,9 +261,9 @@ Time column
 
 The `<itunes:explicit>` tag indicates whether your podcast contains explicit material. You can specify the following values:
 
-*   Yes | Explicit | True. If you specify `yes`, `explicit`, or `true`, indicating the presence of explicit content, the iTunes Store displays an <span class="GlossaryTerm">[Explicit](#/itcfafb6d665)</span> parental advisory graphic for your podcast.
+*   Yes | Explicit | True. If you specify `yes`, `explicit`, or `true`, indicating the presence of explicit content, the iTunes Store displays an Explicit parental advisory graphic for your podcast.
 
-*   Clean | No | False. If you specify `clean`, `no`, or `false`, indicating that none of your podcast episodes contain explicit language or adult content, the iTunes Store displays a <span class="GlossaryTerm">[Clean](#/itcb343e8058)</span> parental advisory graphic for your podcast.
+*   Clean | No | False. If you specify `clean`, `no`, or `false`, indicating that none of your podcast episodes contain explicit language or adult content, the iTunes Store displays a Clean parental advisory graphic for your podcast.
 
 <div class="Alert">
 
