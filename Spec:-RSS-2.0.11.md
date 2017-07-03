@@ -9,7 +9,7 @@ RSS is a Web content syndication format.
 Its name is an acronym for _Really Simple Syndication._
 
 RSS is a dialect of XML. All RSS files must conform to the [XML 1.0
-specification](http://www.w3.org/TR/REC-xml], as published on the World Wide Web Consortium (W3C)
+specification](http://www.w3.org/TR/REC-xml), as published on the World Wide Web Consortium (W3C)
 website.
 
 A summary of [RSS version history](http://www.rssboard.org/rss-history).
@@ -24,8 +24,8 @@ the channel (metadata) and its contents.
 ## Sample files
 
 Here are sample files for: RSS [0.91](http://www.rssboard.org/files/sample-rss-091.xml),
-[0.92](http://www.rssboard.org/files/sample-rss-092.xml) and [2.0](http://www.rssboard.org/files
-/sample-rss-2.xml).
+[0.92](http://www.rssboard.org/files/sample-rss-092.xml) and 
+[2.0](http://www.rssboard.org/files/sample-rss-2.xml).
 
 Note that the sample files may point to documents and services that no longer exist. The 0.91 sample
 was created when the 0.91 docs were written. Maintaining a trail of samples seems like a good idea.
