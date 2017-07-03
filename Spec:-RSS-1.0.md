@@ -1,5 +1,7 @@
 # RDF Site Summary (RSS) 1.0
 
+_Updated: v1.3.5 2008-06-09_
+
 ## Table of Contents
 
 * [Abstract](#abstract)

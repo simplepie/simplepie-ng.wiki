@@ -1,6 +1,6 @@
 # [RSS 2.0 Specification](http://www.rssboard.org/rss-specification)
 
-_Updated: 2009-03-30_
+_Updated: v2.0.11, 2009-03-30_
 
 ## Table of Contents
 

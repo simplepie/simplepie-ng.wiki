@@ -1,6 +1,6 @@
 # [The Atom Syndication Format](https://tools.ietf.org/html/rfc4287)
 
-_Updated: December 2005_
+_Updated: v1.0 2005-12-31_
 
 ## Table of Contents
 
