@@ -185,8 +185,7 @@ The following is a basic sample RSS 1.0 document, making use of only the core RS
 
 <rdf:RDF 
     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-    xmlns="http://purl.org/rss/1.0/"
->
+    xmlns="http://purl.org/rss/1.0/">
 
     <channel rdf:about="http://www.xml.com/xml/news.rss">
         <title>XML.com</title>
@@ -386,8 +385,7 @@ of HTML-compatible entities.
 
 <rdf:RDF
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-  xmlns="http://purl.org/rss/1.0/"
->
+  xmlns="http://purl.org/rss/1.0/">
 
 ...
 ```
@@ -773,9 +771,9 @@ A basic RSS 1.0 (0.9-like) document, making use of only the core RSS 1.0 element
 
 ```xml
 <?xml version="1.0"?>
-<rdf:RDF xmlns="http://purl.org/rss/1.0/"
-         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
->
+<rdf:RDF
+    xmlns="http://purl.org/rss/1.0/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
 
     <channel rdf:about="http://www.xml.com/xml/news.rss">
         <title>XML.com</title>
@@ -825,13 +823,13 @@ Modules](http://purl.org/rss/1.0/modules/) for consummate module information.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<rdf:RDF xmlns="http://purl.org/rss/1.0/"
-         xmlns:co="http://purl.org/rss/1.0/modules/company/"
-         xmlns:dc="http://purl.org/dc/elements/1.1/"
-         xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-         xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
-         xmlns:ti="http://purl.org/rss/1.0/modules/textinput/"
->
+<rdf:RDF
+    xmlns="http://purl.org/rss/1.0/"
+    xmlns:co="http://purl.org/rss/1.0/modules/company/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+    xmlns:ti="http://purl.org/rss/1.0/modules/textinput/">
 
     <channel rdf:about="http://meerkat.oreillynet.com/?_fl=rss1.0">
         <title>Meerkat</title>

@@ -50,9 +50,10 @@ coordination, or for changes to a centrally maintained schema.
 A basic, standalone example:
 
 ```xml
-<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-         xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
->
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#">
+
     <geo:Point>
         <geo:lat>55.701</geo:lat>
         <geo:long>12.552</geo:long>
@@ -64,12 +65,13 @@ An [example](http://www.w3.org/2001/sw/Europe/talks/200404-nict/slide6-2.html) t
 [Dublin Core](http://www.dublincore.org) and [FOAF](http://www.foaf-project.org) vocabularies:
 
 ```xml
-<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-        xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-        xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
-        xmlns:dc="http://purl.org/dc/elements/1.1/" 
-        xmlns="http://xmlns.com/foaf/0.1/"
->
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
+    xmlns:dc="http://purl.org/dc/elements/1.1/" 
+    xmlns="http://xmlns.com/foaf/0.1/">
+
     <Person>
         <name>Dan Brickley</name>
         <homepage dc:title="Dan's home page" rdf:resource="http://danbri.org/"/>
@@ -84,10 +86,11 @@ An example (from [WorldKit](http://brainoff.com/worldkit/doc/rss.php)) of geo-co
 
 ```xml
 <?xml version="1.0"?>
-<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-         xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" 
-         xmlns="http://purl.org/rss/1.0/"
->
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" 
+    xmlns="http://purl.org/rss/1.0/">
+
     <item rdf:about="http://example.com/geo">
         <title>An example annotation</title>
         <link>http://example.com/geo</link>
