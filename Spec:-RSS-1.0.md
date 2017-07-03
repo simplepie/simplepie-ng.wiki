@@ -1,4 +1,4 @@
-# RDF Site Summary (RSS) 1.0
+# [RDF Site Summary (RSS) 1.0](http://web.resource.org/rss/1.0/spec)
 
 _Updated: v1.3.5 2008-06-09_
 
