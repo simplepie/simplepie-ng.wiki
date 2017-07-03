@@ -8,6 +8,7 @@
 ## Extension Specifications
 
 * [[Spec: iTunes Podcast RSS]]
+* [[Spec: W3C WGS84 Geo]]
 
 ## Articles
 
