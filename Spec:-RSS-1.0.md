@@ -853,19 +853,19 @@ Modules](http://purl.org/rss/1.0/modules/) for consummate module information.
   * [Userland's RSS 0.91 Specification](http://backend.userland.com/rss091)
   * [RSS Usage Survey](http://www.egroups.com/message/syndication/330) (25 July 2000)
   * [xmlTree's Directory of RSS channels](http://www.xmltree.com/xml/rootSchema.xml?schema=11)
-*   RDF & Metadata
+* RDF & Metadata
   * [Resource Description Framework (RDF)](http://www.w3.org/RDF/)
   * [W3C Metadata Activity Statement](http://www.w3.org/Metadata/Activity)
   * [RDFViz](http://www.ilrt.bris.ac.uk/discovery/rdf-dev/rudolf/rdfviz/)
-*   XML Namespaces
+* XML Namespaces
   * [Namespaces in XML](http://www.w3.org/TR/REC-xml-names/)
-*   Where to go for more...
+* Where to go for more...
   * [O'Reilly Network RSS DevCenter](http://www.oreillynet.com/rss/)
   * [RSS Info -- News and information on the RSS format](http://www.blogspace.com/rss/)
   * ["RSS 1.0: The New Syndication Format"](http://www.webreference.com/perl/tutorial/rss1/)
   * [xmlhack](http://xmlhack.com/search.php?q=rss)
   * [XMLfr](http://xmlfr.org/index/object.title/RSS_1.0/)
-*   Mailing Lists
+* Mailing Lists
   * [[RSS-DEV] Mailing List](http://purl.org/rss/1.0/mailinglist/)
   * [[Syndication] Mailing List](http://www.egroups.com/group/syndication)
   * [[Alchemy] Mailing List](http://www.topica.com/lists/alchemy/read)
