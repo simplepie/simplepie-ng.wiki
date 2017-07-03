@@ -96,7 +96,7 @@ A more extensive, single-entry Atom Feed Document:
 
 ### 1.2.  Namespace and Version
 
-The XML Namespaces URI [W3C.REC-xml-names-19990114] for the XML data format
+The XML Namespaces URI ([W3C.REC-xml-names-19990114](http://www.w3.org/TR/1999/REC-xml-names-19990114)) for the XML data format
 described in this specification is:
 
 <http://www.w3.org/2005/Atom>
@@ -114,8 +114,7 @@ This specification uses the namespace prefix `atom:` for the Namespace URI
 identified in Section 1.2, above.  Note that the choice of namespace prefix is
 arbitrary and not semantically significant.
 
-Atom is specified using terms from the XML Infoset [W3C.REC-xml-
-infoset-20040204].  However, this specification uses a shorthand for two common
+Atom is specified using terms from the XML Infoset ([W3C.REC-xml-infoset-20040204](http://www.w3.org/TR/2004/REC-xml-infoset-20040204)).  However, this specification uses a shorthand for two common
 terms: the phrase "Information Item" is omitted when naming Element Information
 Items and Attribute Information Items.  Therefore, when this specification uses
 the term "element," it is referring to an Element Information Item in Infoset
@@ -123,7 +122,7 @@ terms.  Likewise, when it uses the term "attribute," it is referring to an
 Attribute Information Item.
 
 Some sections of this specification are illustrated with fragments of a non-
-normative RELAX NG Compact schema [RELAX-NG].  However, the text of this
+normative RELAX NG Compact schema ([RELAXNG](http://www.oasis-open.org/committees/relax-ng/compact-20021121.html)).  However, the text of this
 specification provides the definition of conformance.  A complete schema appears
 in Appendix B.
 
@@ -151,7 +150,7 @@ start = atomFeed | atomEntry
 ```
 
 Both kinds of Atom Documents are specified in terms of the XML Information Set,
-serialized as XML 1.0 [W3C.REC-xml-20040204] and identified with the
+serialized as XML 1.0 (([W3C.REC-xml-20040204](http://www.w3.org/TR/2004/REC-xml-20040204))(http://www.w3.org/TR/2004/REC-xml-20040204)) and identified with the
 `application/atom+xml` media type.  Atom Documents MUST be well-formed XML.
 This specification does not define a DTD for Atom Documents, and hence does not
 require them to be valid (in the sense used by XML).
@@ -177,7 +176,7 @@ whose content indicates the natural language for the element and its
 descendents.  The language context is only significant for elements and
 attributes declared to be "Language- Sensitive" by this specification.
 Requirements regarding the content and interpretation of `xml:lang` are
-specified in XML 1.0 [W3C.REC-xml-20040204], Section 2.12.
+specified in XML 1.0 (([W3C.REC-xml-20040204](http://www.w3.org/TR/2004/REC-xml-20040204))(http://www.w3.org/TR/2004/REC-xml-20040204)), Section 2.12.
 
 ```
 atomCommonAttributes =
@@ -234,7 +233,7 @@ Text constructs MAY have a `type` attribute.  When present, the value MUST be
 one of `text`, `html`, or `xhtml`.  If the `type` attribute is not provided,
 Atom Processors MUST behave as though it were present with a value of `text`.
 Unlike the `atom:content` element defined in Section 4.1.3, MIME media types
-[MIMEREG] MUST NOT be used as values for the `type` attribute on Text
+([MIMEREG](https://tools.ietf.org/html/rfc6838)) MUST NOT be used as values for the `type` attribute on Text
 constructs.
 
 ##### 3.1.1.1.  Text
@@ -264,7 +263,7 @@ Example `atom:title` with HTML content:
 ```
 
 If the value of `type` is `html`, the content of the Text construct MUST NOT
-contain child elements and SHOULD be suitable for handling as HTML [HTML].  Any
+contain child elements and SHOULD be suitable for handling as HTML ([HTML](http://www.w3.org/TR/1999/REC-html401-19991224)).  Any
 markup within MUST be escaped; for example, `<br>` as `&lt;br>`.  HTML markup
 within SHOULD be such that it could validly appear directly within an HTML
 `<DIV>` element, after unescaping.  Atom Processors that display such content
@@ -283,7 +282,7 @@ Example `atom:title` with XHTML content:
 ```
 
 If the value of `type` is `xhtml`, the content of the Text construct MUST be a
-single XHTML div element [XHTML] and SHOULD be suitable for handling as XHTML.
+single XHTML div element ([XHTML](http://www.w3.org/TR/2001/REC-xhtml-modularization-20010410)) and SHOULD be suitable for handling as XHTML.
 The XHTML `div` element itself MUST NOT be considered part of the content.  Atom
 Processors that display the content MAY use the markup to aid in displaying it.
 The escaped versions of characters such as `&` and `>` represent those
@@ -368,8 +367,7 @@ atomDateConstruct =
 ```
 
 Such date values happen to be compatible with the following specifications:
-[ISO.8601.1988], [W3C.NOTE-datetime-19980827], and [W3C.REC-
-xmlschema-2-20041028].
+[ISO.8601.1988], ([W3C.NOTE-datetime-19980827](http://www.w3.org/TR/1998/NOTE-datetime-19980827)), and ([W3C.REC-xmlschema-2-20041028](http://www.w3.org/TR/2004/REC-xmlschema-2-20041028)).
 
 Example Date constructs:
 
@@ -522,7 +520,7 @@ requires the presence of some of these elements):
   * the `atom:entry` contains an `atom:content` that has a `src` attribute (and
     is thus empty).
   * the `atom:entry` contains content that is encoded in Base64; i.e., the
-    `type` attribute of `atom:content` is a MIME media type [MIMEREG], but is
+    `type` attribute of `atom:content` is a MIME media type ([MIMEREG](https://tools.ietf.org/html/rfc6838)), but is
     not an XML media type ([RFC3023](https://tools.ietf.org/html/rfc3023)), does
     not begin with `text/`, and does not end with `/xml` or `+xml`.
 * `atom:entry` elements MUST NOT contain more than one `atom:summary` element.
@@ -583,7 +581,7 @@ atomContent = atomInlineTextContent
 On the `atom:content` element, the value of the `type` attribute MAY be one of
 `text`, `html`, or `xhtml`.  Failing that, it MUST conform to the syntax of a
 MIME media type, but MUST NOT be a composite type (see Section 4.2.6 of
-[MIMEREG]).  If neither the type attribute nor the `src` attribute is provided,
+([MIMEREG](https://tools.ietf.org/html/rfc6838))).  If neither the type attribute nor the `src` attribute is provided,
 Atom Processors MUST behave as though the `type` attribute were present with a
 value of `text`.
 
@@ -596,7 +594,7 @@ retrieve the content and MAY choose to ignore remote content or to present it in
 a different manner than local content.
 
 If the `src` attribute is present, the `type` attribute SHOULD be provided and
-MUST be a MIME media type [MIMEREG], rather than `text`, `html`, or `xhtml`.
+MUST be a MIME media type ([MIMEREG](https://tools.ietf.org/html/rfc6838)), rather than `text`, `html`, or `xhtml`.
 The value is advisory; that is to say, when the corresponding URI (mapped from
 an IRI, if necessary) is dereferenced, if the server providing that content also
 provides a media type, the server-provided media type is authoritative.
@@ -613,14 +611,14 @@ interpret `atom:content` according to the first applicable rule.
    justification and proportional fonts.
 
 2. If the value of `type` is `html`, the content of `atom:content` MUST NOT
-   contain child elements and SHOULD be suitable for handling as HTML [HTML].  
+   contain child elements and SHOULD be suitable for handling as HTML ([HTML](http://www.w3.org/TR/1999/REC-html401-19991224)).  
    The HTML markup MUST be escaped; for example, `<br>` as `&lt;br>`.  The HTML 
    markup SHOULD be such that it could validly appear directly within an HTML 
    `<DIV>` element.  Atom Processors that display the content MAY use the markup 
     to aid in displaying it.
 
 3. If the value of `type` is `xhtml`, the content of `atom:content` MUST be a
-   single XHTML div element [XHTML] and SHOULD be suitable for handling as 
+   single XHTML div element ([XHTML](http://www.w3.org/TR/2001/REC-xhtml-modularization-20010410)) and SHOULD be suitable for handling as 
    XHTML. The XHTML `div` element itself MUST NOT be considered part of the 
    content.  Atom Processors that display the content MAY use the markup to aid 
    in displaying it. The escaped versions of characters such as `&` and `>` 
@@ -939,7 +937,7 @@ it is a hint about the type of the representation that is expected to be
 returned when the value of the `href` attribute is dereferenced.  Note that the
 `type` attribute does not override the actual media type returned with the
 representation.  Link elements MAY have a `type` attribute, whose value MUST
-conform to the syntax of a MIME media type [MIMEREG].
+conform to the syntax of a MIME media type ([MIMEREG](https://tools.ietf.org/html/rfc6838)).
 
 ##### 4.2.7.4.  The "hreflang" Attribute
 
@@ -1130,13 +1128,13 @@ of its presence.
 Other elements in an Atom Document MUST NOT be signed unless their definitions
 explicitly specify such a capability.
 
-Section 6.5.1 of [W3C.REC-xmldsig-core-20020212] requires support for Canonical
-XML [W3C.REC-xml-c14n-20010315].  However, many implementers do not use it
+Section 6.5.1 of ([W3C.REC-xmldsig-core-20020212](http://www.w3.org/TR/2002/REC-xmldsig-core-20020212)) requires support for Canonical
+XML ([W3C.REC-xml-c14n-20010315](http://www.w3.org/TR/2001/REC-xml-c14n-20010315)).  However, many implementers do not use it
 because signed XML documents enclosed in other XML documents have their
 signatures broken.  Thus, Atom Processors that verify signed Atom Documents MUST
 be able to canonicalize with the exclusive XML canonicalization method
 identified by the URI "http://www.w3.org/2001/10/xml-exc-c14n#", as specified in
-Exclusive XML Canonicalization [W3C.REC-xml-exc-c14n-20020718].
+Exclusive XML Canonicalization ([W3C.REC-xml-exc-c14n-20020718](http://www.w3.org/TR/2002/REC-xml-exc-c14n-20020718)).
 
 Intermediaries such as aggregators may need to add an `atom:source` element to
 an entry that does not contain its own `atom:source` element.  If such an entry
@@ -1146,7 +1144,7 @@ element to those entries before signing them.  Implementers should also be aware
 of the issues concerning the use of markup in the `xml:` namespace as it
 interacts with canonicalization.
 
-Section 4.4.2 of [W3C.REC-xmldsig-core-20020212] requires support for DSA
+Section 4.4.2 of ([W3C.REC-xmldsig-core-20020212](http://www.w3.org/TR/2002/REC-xmldsig-core-20020212)) requires support for DSA
 signatures and recommends support for RSA signatures.  However, because of the
 much greater popularity in the market of RSA versus DSA, Atom Processors that
 verify signed Atom Documents MUST be able to verify RSA signatures, but do not
@@ -1158,14 +1156,13 @@ handled properly, Atom Documents SHOULD NOT use MACs for signatures.
 
 The root of an Atom Document (i.e., `atom:feed` in an Atom Feed Document,
 `atom:entry` in an Atom Entry Document) MAY be encrypted, using the mechanisms
-described by XML Encryption Syntax and Processing [W3C.REC-xmlenc-
-core-20021210].
+described by XML Encryption Syntax and Processing ([W3C.REC-xmlenc-core-20021210](http://www.w3.org/TR/2002/REC-xmlenc-core-20021210)).
 
-Section 5.1 of [W3C.REC-xmlenc-core-20021210] requires support of TripleDES,
+Section 5.1 of ([W3C.REC-xmlenc-core-20021210](http://www.w3.org/TR/2002/REC-xmlenc-core-20021210)) requires support of TripleDES,
 AES-128, and AES-256.  Atom Processors that decrypt Atom Documents MUST be able
 to decrypt with AES-128 in Cipher Block Chaining (CBC) mode.
 
-Encryption based on [W3C.REC-xmlenc-core-20021210] does not ensure integrity of
+Encryption based on ([W3C.REC-xmlenc-core-20021210](http://www.w3.org/TR/2002/REC-xmlenc-core-20021210)) does not ensure integrity of
 the original document.  There are known cryptographic attacks where someone who
 cannot decrypt a message can still change bits in a way where part or all the
 decrypted message makes sense but has a different meaning.  Thus, Atom
@@ -1278,770 +1275,515 @@ following media type:
 | .                     | .             |
 | --------------------- | ------------- |
 | MIME media type name: | `application` |
-| MIME subtype name:    | `atom+xml`    |
-| Mandatory parameters: | None.         |
+| MIME subtype name: | `atom+xml` |
+| Mandatory parameters: | None. |
+| Optional parameters: | `charset`:  This parameter has semantics identical to the charset parameter of the `application/xml` media type as specified in ([RFC3023](https://tools.ietf.org/html/rfc3023)). |
+| Encoding considerations: | Identical to those of `application/xml` as described in ([RFC3023](https://tools.ietf.org/html/rfc3023)), Section 3.2. |
+| Security considerations: | As defined in this specification. In addition, as this media type uses the `+xml` convention, it shares the same security considerations as described in ([RFC3023](https://tools.ietf.org/html/rfc3023)), Section 10. |
+| Interoperability considerations: | There are no known interoperability issues. |
+| Published specification: | This specification. |
+| Applications that use this media type: | No known applications currently use this media type. |
 
-* Optional parameters:
-      "charset":  This parameter has semantics identical to the charset
-         parameter of the "application/xml" media type as specified in
-         ([RFC3023](https://tools.ietf.org/html/rfc3023)).
+**Additional information:**
 
-   Encoding considerations:  Identical to those of "application/xml" as
-      described in ([RFC3023](https://tools.ietf.org/html/rfc3023)), Section 3.2.
-
-   Security considerations:  As defined in this specification.
-      In addition, as this media type uses the "+xml" convention, it
-      shares the same security considerations as described in ([RFC3023](https://tools.ietf.org/html/rfc3023)),
-      Section 10.
-
-   Interoperability considerations:  There are no known interoperability
-      issues.
-
-   Published specification:  This specification.
-
-   Applications that use this media type:  No known applications
-      currently use this media type.
-
-   Additional information:
-
-   Magic number(s):  As specified for "application/xml" in ([RFC3023](https://tools.ietf.org/html/rfc3023)),
-      Section 3.2.
-   File extension:  .atom
-   Fragment identifiers:  As specified for "application/xml" in
-      ([RFC3023](https://tools.ietf.org/html/rfc3023)), Section 5.
-   Base URI:  As specified in ([RFC3023](https://tools.ietf.org/html/rfc3023)), Section 6.
-   Macintosh File Type code:  TEXT
-   Person and email address to contact for further information:  Mark
-      Nottingham <mnot@pobox.com>
-   Intended usage:  COMMON
-   Author/Change controller:  IESG
-
-
-
-
-
-
-
-
-
-Nottingham & Sayre          Standards Track                    [Page 30]
- 
-RFC 4287                      Atom Format                  December 2005
-
+| .                     | .             |
+| --------------------- | ------------- |
+| Magic number(s): | As specified for `application/xml` in ([RFC3023](https://tools.ietf.org/html/rfc3023)), Section 3.2. |
+| File extension: | `.atom` |
+| Fragment identifiers:  As specified for `application/xml` in ([RFC3023](https://tools.ietf.org/html/rfc3023)), Section 5. |
+| Base URI: | As specified in ([RFC3023](https://tools.ietf.org/html/rfc3023)), Section 6. |
+| Macintosh File Type code: | TEXT |
+| Person and email address to contact for further information: | Mark Nottingham <mnot@pobox.com> |
+| Intended usage: | COMMON |
+| Author/Change controller: | IESG |
 
 7.1.  Registry of Link Relations
 
-   This registry is maintained by IANA and initially contains five
-   values: "alternate", "related", "self", "enclosure", and "via".  New
-   assignments are subject to IESG Approval, as outlined in ([RFC2434](https://tools.ietf.org/html/rfc2434)).
-   Requests should be made by email to IANA, which will then forward the
-   request to the IESG, requesting approval.  The request should use the
-   following template:
+This registry is maintained by IANA and initially contains five values:
+`alternate`, `related`, `self`, `enclosure`, and `via`.  New assignments are
+subject to IESG Approval, as outlined in
+([RFC2434](https://tools.ietf.org/html/rfc2434)). Requests should be made by
+email to IANA, which will then forward the request to the IESG, requesting
+approval.  The request should use the following template:
 
-* Attribute Value: (A value for the "rel" attribute that conforms to
-      the syntax rule given in Section 4.2.7.2)
+* Attribute Value: (A value for the `rel` attribute that conforms to the syntax
+  rule given in Section 4.2.7.2)
 * Description:
 * Expected display characteristics:
 * Security considerations:
 
-8.  Security Considerations
+## 8.  Security Considerations
 
-8.1.  HTML and XHTML Content
+### 8.1.  HTML and XHTML Content
 
-   Text constructs and atom:content allow the delivery of HTML and
-   XHTML.  Many elements in these languages are considered 'unsafe' in
-   that they open clients to one or more types of attack.  Implementers
-   of software that processes Atom should carefully consider their
-   handling of every type of element when processing incoming (X)HTML in
-   Atom Documents.  See the security sections of ([RFC2854](https://tools.ietf.org/html/rfc2854)) and [HTML]
-   for guidance.
+Text constructs and `atom:content` allow the delivery of HTML and XHTML.  Many
+elements in these languages are considered 'unsafe' in that they open clients to
+one or more types of attack.  Implementers of software that processes Atom
+should carefully consider their handling of every type of element when
+processing incoming (X)HTML in Atom Documents.  See the security sections of
+([RFC2854](https://tools.ietf.org/html/rfc2854)) and ([HTML](http://www.w3.org/TR/1999/REC-html401-19991224)) for guidance.
 
-   Atom Processors should pay particular attention to the security of
-   the IMG, SCRIPT, EMBED, OBJECT, FRAME, FRAMESET, IFRAME, META, and
-   LINK elements, but other elements might also have negative security
-   properties.
+Atom Processors should pay particular attention to the security of the IMG,
+SCRIPT, EMBED, OBJECT, FRAME, FRAMESET, IFRAME, META, and LINK elements, but
+other elements might also have negative security properties.
 
-   (X)HTML can either directly contain or indirectly reference
-   executable content.
+(X)HTML can either directly contain or indirectly reference executable content.
 
-8.2.  URIs
+### 8.2.  URIs
 
-   Atom Processors handle URIs.  See Section 7 of ([RFC3986](https://tools.ietf.org/html/rfc3986)).
+Atom Processors handle URIs. See Section 7 of
+([RFC3986](https://tools.ietf.org/html/rfc3986)).
 
-8.3.  IRIs
+### 8.3.  IRIs
 
-   Atom Processors handle IRIs.  See Section 8 of ([RFC3987](https://tools.ietf.org/html/rfc3987)).
+Atom Processors handle IRIs. See Section 8 of
+([RFC3987](https://tools.ietf.org/html/rfc3987)).
 
-8.4.  Spoofing
+### 8.4.  Spoofing
 
-   Atom Processors should be aware of the potential for spoofing attacks
-   where the attacker publishes an atom:entry with the atom:id value of
-   an entry from another feed, perhaps with a falsified atom:source
+Atom Processors should be aware of the potential for spoofing attacks where the
+attacker publishes an `atom:entry` with the `atom:id` value of an entry from
+another feed, perhaps with a falsified `atom:source` element duplicating the
+`atom:id` of the other feed.  For example, an Atom Processor could suppress
+display of duplicate entries by displaying only one entry from a set of entries
+with identical `atom:id` values.  In that situation, the Atom Processor might
+also take steps to determine whether the entries originated from the same
+publisher before considering them duplicates.
 
+### 8.5.  Encryption and Signing
 
+Atom Documents can be encrypted and signed using ([W3C.REC-xmlenc-core-20021210](http://www.w3.org/TR/2002/REC-xmlenc-core-20021210))
+and ([W3C.REC-xmldsig-core-20020212](http://www.w3.org/TR/2002/REC-xmldsig-core-20020212)), respectively, and are subject to the
+security considerations implied by their use.
 
-Nottingham & Sayre          Standards Track                    [Page 31]
- 
-RFC 4287                      Atom Format                  December 2005
+Digital signatures provide authentication, message integrity, and non-
+repudiation with proof of origin.  Encryption provides data confidentiality.
 
+## 9.  References
 
-   element duplicating the atom:id of the other feed.  For example, an
-   Atom Processor could suppress display of duplicate entries by
-   displaying only one entry from a set of entries with identical
-   atom:id values.  In that situation, the Atom Processor might also
-   take steps to determine whether the entries originated from the same
-   publisher before considering them duplicates.
+### 9.1.  Normative References
 
-8.5.  Encryption and Signing
+_(All references are resolved into the document as links.)_
 
-   Atom Documents can be encrypted and signed using
-   [W3C.REC-xmlenc-core-20021210] and [W3C.REC-xmldsig-core-20020212],
-   respectively, and are subject to the security considerations implied
-   by their use.
+### 9.2.  Informative References
 
-   Digital signatures provide authentication, message integrity, and
-   non-repudiation with proof of origin.  Encryption provides data
-   confidentiality.
+_(All other references are resolved into the document as links.)_
 
-9.  References
+**ISO.8601.1988:** International Organization for Standardization, "Data 
+elements and interchange formats - Information interchange - Representation of 
+dates and times", ISO Standard 8601, June 1988.
 
-9.1.  Normative References
+## Appendix A.  Contributors
 
-   [HTML]     Raggett, D., Hors, A., and I. Jacobs, "HTML 4.01
-              Specification", W3C REC REC-html401-19991224,
-              December 1999,
-              <http://www.w3.org/TR/1999/REC-html401-19991224>.
+The following people contributed to preliminary versions of this document: Tim
+Bray, Mark Pilgrim, and Sam Ruby.  Norman Walsh provided the Relax NG schema.
+The content and concepts within are a product of the Atom community and the
+Atompub Working Group.
 
-   [MIMEREG]  Freed, N. and J. Klensin, "Media Type Specifications and
-              Registration Procedures", BCP 13, RFC 4288, December 2005.
+The Atompub Working Group has dozens of very active contributors who proposed
+ideas and wording for this document, including:
 
-   ([RFC2119](https://tools.ietf.org/html/rfc2119))  Bradner, S., "Key words for use in RFCs to Indicate
-              Requirement Levels", BCP 14, RFC 2119, March 1997.
+Danny Ayers, James Aylett, Roger Benningfield, Arve Bersvendsen, Tim Bray, Dan
+Brickley, Thomas Broyer, Robin Cover, Bill de hOra, Martin Duerst, Roy Fielding,
+Joe Gregorio, Bjoern Hoehrmann, Paul Hoffman, Anne van Kesteren, Brett Lindsley,
+Dare Obasanjo, David Orchard, Aristotle Pagaltzis, John Panzer, Graham Parks,
+Dave Pawson, Mark Pilgrim, David Powell, Julian Reschke, Phil Ringnalda, Antone
+Roundy, Sam Ruby, Eric Scheid, Brent Simmons, Henri Sivonen, Ray Slakinski,
+James Snell, Henry Story, Asbjorn Ulsberg, Walter Underwood, Norman Walsh, Dave
+Winer, and Bob Wyman.
 
-   ([RFC2822](https://tools.ietf.org/html/rfc2822))  Resnick, P., "Internet Message Format", RFC 2822,
-              April 2001.
+## Appendix B.  RELAX NG Compact Schema
 
-   ([RFC2854](https://tools.ietf.org/html/rfc2854))  Connolly, D. and L. Masinter, "The 'text/html' Media
-              Type", RFC 2854, June 2000.
+This appendix is informative.
 
-   ([RFC3023](https://tools.ietf.org/html/rfc3023))  Murata, M., St. Laurent, S., and D. Kohn, "XML Media
-              Types", RFC 3023, January 2001.
+The Relax NG schema explicitly excludes elements in the Atom namespace that are
+not defined in this revision of the specification. Requirements for Atom
+Processors encountering such markup are given in Sections 6.2 and 6.3.
 
-   ([RFC3066](https://tools.ietf.org/html/rfc3066))  Alvestrand, H., "Tags for the Identification of
-              Languages", BCP 47, RFC 3066, January 2001.
+```
+# -*- rnc -*-
+# RELAX NG Compact Syntax Grammar for the
+# Atom Format Specification Version 11
 
-   ([RFC3339](https://tools.ietf.org/html/rfc3339))  Klyne, G. and C. Newman, "Date and Time on the Internet:
-              Timestamps", RFC 3339, July 2002.
+namespace atom = "http://www.w3.org/2005/Atom"
+namespace xhtml = "http://www.w3.org/1999/xhtml"
+namespace s = "http://www.ascc.net/xml/schematron"
+namespace local = ""
 
+start = atomFeed | atomEntry
 
+# Common attributes
 
+atomCommonAttributes =
+    attribute xml:base { atomUri }?,
+    attribute xml:lang { atomLanguageTag }?,
+    undefinedAttribute*
 
-Nottingham & Sayre          Standards Track                    [Page 32]
- 
-RFC 4287                      Atom Format                  December 2005
+# Text Constructs
 
+atomPlainTextConstruct =
+    atomCommonAttributes,
+    attribute type { "text" | "html" }?,
+    text
 
-   ([RFC3548](https://tools.ietf.org/html/rfc3548))  Josefsson, S., "The Base16, Base32, and Base64 Data
-              Encodings", RFC 3548, July 2003.
+atomXHTMLTextConstruct =
+    atomCommonAttributes,
+    attribute type { "xhtml" },
+    xhtmlDiv
 
-   ([RFC3986](https://tools.ietf.org/html/rfc3986))  Berners-Lee, T., Fielding, R., and L. Masinter, "Uniform
-              Resource Identifier (URI): Generic Syntax", STD 66,
-              RFC 3986, January 2005.
+atomTextConstruct = atomPlainTextConstruct | atomXHTMLTextConstruct
 
-   ([RFC3987](https://tools.ietf.org/html/rfc3987))  Duerst, M. and M. Suignard, "Internationalized Resource
-              Identifiers (IRIs)", RFC 3987, January 2005.
+# Person Construct
 
-   [W3C.REC-xml-20040204]
-              Yergeau, F., Paoli, J., Sperberg-McQueen, C., Bray, T.,
-              and E. Maler, "Extensible Markup Language (XML) 1.0 (Third
-              Edition)", W3C REC REC-xml-20040204, February 2004,
-              <http://www.w3.org/TR/2004/REC-xml-20040204>.
+atomPersonConstruct =
+    atomCommonAttributes,
+    (element atom:name { text }
+     & element atom:uri { atomUri }?
+     & element atom:email { atomEmailAddress }?
+     & extensionElement*)
 
-   [W3C.REC-xml-c14n-20010315]
-              Boyer, J., "Canonical XML Version 1.0", W3C REC REC-xml-
-              c14n-20010315, March 2001,
-              <http://www.w3.org/TR/2001/REC-xml-c14n-20010315>.
+# Date Construct
 
-   [W3C.REC-xml-exc-c14n-20020718]
-              Eastlake, D., Boyer, J., and J. Reagle, "Exclusive XML
-              Canonicalization Version 1.0", W3C REC REC-xml-exc-c14n-
-              20020718, July 2002,
-              <http://www.w3.org/TR/2002/REC-xml-exc-c14n-20020718>.
+atomDateConstruct =
+    atomCommonAttributes,
+    xsd:dateTime
 
-   [W3C.REC-xml-infoset-20040204]
-              Cowan, J. and R. Tobin, "XML Information Set (Second
-              Edition)", W3C REC REC-xml-infoset-20040204,
-              February 2004,
-              <http://www.w3.org/TR/2004/REC-xml-infoset-20040204>.
+# atom:feed
 
-   [W3C.REC-xml-names-19990114]
-              Hollander, D., Bray, T., and A. Layman, "Namespaces in
-              XML", W3C REC REC-xml-names-19990114, January 1999,
-              <http://www.w3.org/TR/1999/REC-xml-names-19990114>.
-
-   [W3C.REC-xmlbase-20010627]
-              Marsh, J., "XML Base", W3C REC REC-xmlbase-20010627,
-              June 2001,
-              <http://www.w3.org/TR/2001/REC-xmlbase-20010627>.
-
-   [W3C.REC-xmldsig-core-20020212]
-              Solo, D., Reagle, J., and D. Eastlake, "XML-Signature
-              Syntax and Processing", W3C REC REC-xmldsig-core-20020212,
-              February 2002,
-              <http://www.w3.org/TR/2002/REC-xmldsig-core-20020212>.
-
-
-
-Nottingham & Sayre          Standards Track                    [Page 33]
- 
-RFC 4287                      Atom Format                  December 2005
-
-
-   [W3C.REC-xmlenc-core-20021210]
-              Reagle, J. and D. Eastlake, "XML Encryption Syntax and
-              Processing", W3C REC REC-xmlenc-core-20021210,
-              December 2002,
-              <http://www.w3.org/TR/2002/REC-xmlenc-core-20021210>.
-
-   [XHTML]    Altheim, M., Boumphrey, F., McCarron, S., Dooley, S.,
-              Schnitzenbaumer, S., and T. Wugofski, "Modularization of
-              XHTML[TM]", W3C REC REC-xhtml-modularization-20010410,
-              April 2001, <http://www.w3.org/TR/2001/
-              REC-xhtml-modularization-20010410>.
-
-9.2.  Informative References
-
-   [ISO.8601.1988]
-              International Organization for Standardization, "Data
-              elements and interchange formats - Information interchange
-              - Representation of dates and times", ISO Standard 8601,
-              June 1988.
-
-   [RELAX-NG] Clark, J., "RELAX NG Compact Syntax", December 2001,
-              <http://www.oasis-open.org/committees/relax-ng/
-              compact-20021121.html>.
-
-   ([RFC2434](https://tools.ietf.org/html/rfc2434))  Narten, T. and H. Alvestrand, "Guidelines for Writing an
-              IANA Considerations Section in RFCs", BCP 26, RFC 2434,
-              October 1998.
-
-   [W3C.NOTE-datetime-19980827]
-              Wolf, M. and C. Wicksteed, "Date and Time Formats", W3C
-              NOTE NOTE-datetime-19980827, August 1998,
-              <http://www.w3.org/TR/1998/NOTE-datetime-19980827>.
-
-   [W3C.REC-xmlschema-2-20041028]
-              Malhotra, A. and P. Biron, "XML Schema Part 2: Datatypes
-              Second Edition", W3C REC REC-xmlschema-2-20041028,
-              October 2004,
-              <http://www.w3.org/TR/2004/REC-xmlschema-2-20041028>.
-
-
-
-
-
-
-
-
-
-
-
-
-
-Nottingham & Sayre          Standards Track                    [Page 34]
- 
-RFC 4287                      Atom Format                  December 2005
-
-
-Appendix A.  Contributors
-
-   The following people contributed to preliminary versions of this
-   document: Tim Bray, Mark Pilgrim, and Sam Ruby.  Norman Walsh
-   provided the Relax NG schema.  The content and concepts within are a
-   product of the Atom community and the Atompub Working Group.
-
-   The Atompub Working Group has dozens of very active contributors who
-   proposed ideas and wording for this document, including:
-
-   Danny Ayers, James Aylett, Roger Benningfield, Arve Bersvendsen, Tim
-   Bray, Dan Brickley, Thomas Broyer, Robin Cover, Bill de hOra, Martin
-   Duerst, Roy Fielding, Joe Gregorio, Bjoern Hoehrmann, Paul Hoffman,
-   Anne van Kesteren, Brett Lindsley, Dare Obasanjo, David Orchard,
-   Aristotle Pagaltzis, John Panzer, Graham Parks, Dave Pawson, Mark
-   Pilgrim, David Powell, Julian Reschke, Phil Ringnalda, Antone Roundy,
-   Sam Ruby, Eric Scheid, Brent Simmons, Henri Sivonen, Ray Slakinski,
-   James Snell, Henry Story, Asbjorn Ulsberg, Walter Underwood, Norman
-   Walsh, Dave Winer, and Bob Wyman.
-
-Appendix B.  RELAX NG Compact Schema
-
-   This appendix is informative.
-
-   The Relax NG schema explicitly excludes elements in the Atom
-   namespace that are not defined in this revision of the specification.
-   Requirements for Atom Processors encountering such markup are given
-   in Sections 6.2 and 6.3.
-
-   # -*- rnc -*-
-   # RELAX NG Compact Syntax Grammar for the
-   # Atom Format Specification Version 11
-
-   namespace atom = "http://www.w3.org/2005/Atom"
-   namespace xhtml = "http://www.w3.org/1999/xhtml"
-   namespace s = "http://www.ascc.net/xml/schematron"
-   namespace local = ""
-
-   start = atomFeed | atomEntry
-
-   # Common attributes
-
-   atomCommonAttributes =
-      attribute xml:base { atomUri }?,
-      attribute xml:lang { atomLanguageTag }?,
-      undefinedAttribute*
-
-   # Text Constructs
-
-
-
-Nottingham & Sayre          Standards Track                    [Page 35]
- 
-RFC 4287                      Atom Format                  December 2005
-
-
-   atomPlainTextConstruct =
-      atomCommonAttributes,
-      attribute type { "text" | "html" }?,
-      text
-
-   atomXHTMLTextConstruct =
-      atomCommonAttributes,
-      attribute type { "xhtml" },
-      xhtmlDiv
-
-   atomTextConstruct = atomPlainTextConstruct | atomXHTMLTextConstruct
-
-   # Person Construct
-
-   atomPersonConstruct =
-      atomCommonAttributes,
-      (element atom:name { text }
-       & element atom:uri { atomUri }?
-       & element atom:email { atomEmailAddress }?
-       & extensionElement*)
-
-   # Date Construct
-
-   atomDateConstruct =
-      atomCommonAttributes,
-      xsd:dateTime
-
-   # atom:feed
-
-   atomFeed =
-      [
-         s:rule [
+atomFeed =
+    [
+        s:rule [
             context = "atom:feed"
             s:assert [
-               test = "atom:author or not(atom:entry[not(atom:author)])"
-               "An atom:feed must have an atom:author unless all "
-               ~ "of its atom:entry children have an atom:author."
+                test = "atom:author or not(atom:entry[not(atom:author)])"
+                "An atom:feed must have an atom:author unless all "
+                ~ "of its atom:entry children have an atom:author."
             ]
-         ]
-      ]
-      element atom:feed {
-         atomCommonAttributes,
-         (atomAuthor*
-          & atomCategory*
-          & atomContributor*
-          & atomGenerator?
-          & atomIcon?
-          & atomId
+        ]
+    ]
+    element atom:feed {
+        atomCommonAttributes,
+        (atomAuthor*
+         & atomCategory*
+         & atomContributor*
+         & atomGenerator?
+         & atomIcon?
+         & atomId
+         & atomLink*
+         & atomLogo?
+         & atomRights?
+         & atomSubtitle?
+         & atomTitle
+         & atomUpdated
+         & extensionElement*),
+        atomEntry*
+    }
 
+# atom:entry
 
-
-Nottingham & Sayre          Standards Track                    [Page 36]
- 
-RFC 4287                      Atom Format                  December 2005
-
-
-          & atomLink*
-          & atomLogo?
-          & atomRights?
-          & atomSubtitle?
-          & atomTitle
-          & atomUpdated
-          & extensionElement*),
-         atomEntry*
-      }
-
-   # atom:entry
-
-   atomEntry =
-      [
-         s:rule [
+atomEntry =
+    [
+        s:rule [
             context = "atom:entry"
             s:assert [
-               test = "atom:link[@rel='alternate'] "
-               ~ "or atom:link[not(@rel)] "
-               ~ "or atom:content"
-               "An atom:entry must have at least one atom:link element "
-               ~ "with a rel attribute of 'alternate' "
-               ~ "or an atom:content."
+                test = "atom:link[@rel='alternate'] "
+                ~ "or atom:link[not(@rel)] "
+                ~ "or atom:content"
+                "An atom:entry must have at least one atom:link element "
+                ~ "with a rel attribute of 'alternate' "
+                ~ "or an atom:content."
             ]
-         ]
-         s:rule [
+        ]
+        s:rule [
             context = "atom:entry"
             s:assert [
-               test = "atom:author or "
-               ~ "../atom:author or atom:source/atom:author"
-               "An atom:entry must have an atom:author "
-               ~ "if its feed does not."
+                test = "atom:author or "
+                ~ "../atom:author or atom:source/atom:author"
+                "An atom:entry must have an atom:author "
+                ~ "if its feed does not."
             ]
-         ]
-      ]
-      element atom:entry {
-         atomCommonAttributes,
-         (atomAuthor*
-          & atomCategory*
-          & atomContent?
-          & atomContributor*
-          & atomId
-          & atomLink*
-          & atomPublished?
-          & atomRights?
-          & atomSource?
-          & atomSummary?
-          & atomTitle
+        ]
+    ]
+    element atom:entry {
+        atomCommonAttributes,
+        (atomAuthor*
+         & atomCategory*
+         & atomContent?
+         & atomContributor*
+         & atomId
+         & atomLink*
+         & atomPublished?
+         & atomRights?
+         & atomSource?
+         & atomSummary?
+         & atomTitle
+         & atomUpdated
+         & extensionElement*)
+    }
+
+# atom:content
+
+atomInlineTextContent =
+    element atom:content {
+        atomCommonAttributes,
+        attribute type { "text" | "html" }?,
+        (text)*
+    }
+
+atomInlineXHTMLContent =
+    element atom:content {
+        atomCommonAttributes,
+        attribute type { "xhtml" },
+        xhtmlDiv
+    }
+
+atomInlineOtherContent =
+    element atom:content {
+        atomCommonAttributes,
+        attribute type { atomMediaType }?,
+        (text|anyElement)*
+    }
+
+atomOutOfLineContent =
+    element atom:content {
+        atomCommonAttributes,
+        attribute type { atomMediaType }?,
+        attribute src { atomUri },
+        empty
+    }
+
+atomContent = atomInlineTextContent
+ | atomInlineXHTMLContent
+ | atomInlineOtherContent
+ | atomOutOfLineContent
+
+# atom:author
+
+atomAuthor = element atom:author { atomPersonConstruct }
+
+# atom:category
+
+atomCategory =
+    element atom:category {
+        atomCommonAttributes,
+        attribute term { text },
+        attribute scheme { atomUri }?,
+        attribute label { text }?,
+        undefinedContent
+    }
+
+# atom:contributor
+
+atomContributor = element atom:contributor { atomPersonConstruct }
+
+# atom:generator
+
+atomGenerator = element atom:generator {
+    atomCommonAttributes,
+    attribute uri { atomUri }?,
+    attribute version { text }?,
+    text
+}
+
+# atom:icon
+
+atomIcon = element atom:icon {
+    atomCommonAttributes,
+    (atomUri)
+}
+
+# atom:id
+
+atomId = element atom:id {
+    atomCommonAttributes,
+    (atomUri)
+}
+
+# atom:logo
+
+atomLogo = element atom:logo {
+    atomCommonAttributes,
+    (atomUri)
+}
 
+# atom:link
 
+atomLink =
+    element atom:link {
+        atomCommonAttributes,
+        attribute href { atomUri },
+        attribute rel { atomNCName | atomUri }?,
+        attribute type { atomMediaType }?,
+        attribute hreflang { atomLanguageTag }?,
+        attribute title { text }?,
+        attribute length { text }?,
+        undefinedContent
+    }
 
-Nottingham & Sayre          Standards Track                    [Page 37]
- 
-RFC 4287                      Atom Format                  December 2005
+# atom:published
 
+atomPublished = element atom:published { atomDateConstruct }
 
-          & atomUpdated
-          & extensionElement*)
-      }
+# atom:rights
 
-   # atom:content
+atomRights = element atom:rights { atomTextConstruct }
 
-   atomInlineTextContent =
-      element atom:content {
-         atomCommonAttributes,
-         attribute type { "text" | "html" }?,
-         (text)*
-      }
+# atom:source
 
-   atomInlineXHTMLContent =
-      element atom:content {
-         atomCommonAttributes,
-         attribute type { "xhtml" },
-         xhtmlDiv
-      }
+atomSource =
+    element atom:source {
+        atomCommonAttributes,
+        (atomAuthor*
+         & atomCategory*
+         & atomContributor*
+         & atomGenerator?
+         & atomIcon?
+         & atomId?
+         & atomLink*
+         & atomLogo?
+         & atomRights?
+         & atomSubtitle?
+         & atomTitle?
+         & atomUpdated?
+         & extensionElement*)
+    }
 
-   atomInlineOtherContent =
-      element atom:content {
-         atomCommonAttributes,
-         attribute type { atomMediaType }?,
-         (text|anyElement)*
-      }
+# atom:subtitle
 
-   atomOutOfLineContent =
-      element atom:content {
-         atomCommonAttributes,
-         attribute type { atomMediaType }?,
-         attribute src { atomUri },
-         empty
-      }
+atomSubtitle = element atom:subtitle { atomTextConstruct }
 
-   atomContent = atomInlineTextContent
-    | atomInlineXHTMLContent
-    | atomInlineOtherContent
-    | atomOutOfLineContent
+# atom:summary
 
-   # atom:author
+atomSummary = element atom:summary { atomTextConstruct }
 
-   atomAuthor = element atom:author { atomPersonConstruct }
+# atom:title
 
-   # atom:category
+atomTitle = element atom:title { atomTextConstruct }
 
-   atomCategory =
-      element atom:category {
+# atom:updated
 
+atomUpdated = element atom:updated { atomDateConstruct }
 
+# Low-level simple types
 
-Nottingham & Sayre          Standards Track                    [Page 38]
- 
-RFC 4287                      Atom Format                  December 2005
+atomNCName = xsd:string { minLength = "1" pattern = "[^:]*" }
 
+# Whatever a media type is, it contains at least one slash
+atomMediaType = xsd:string { pattern = ".+/.+" }
 
-         atomCommonAttributes,
-         attribute term { text },
-         attribute scheme { atomUri }?,
-         attribute label { text }?,
-         undefinedContent
-      }
+# As defined in RFC 3066
+atomLanguageTag = xsd:string {
+    pattern = "[A-Za-z]{1,8}(-[A-Za-z0-9]{1,8})*"
+}
 
-   # atom:contributor
+# Unconstrained; it's not entirely clear how IRI fit into
+# xsd:anyURI so let's not try to constrain it here
+atomUri = text
 
-   atomContributor = element atom:contributor { atomPersonConstruct }
+# Whatever an email address is, it contains at least one @
+atomEmailAddress = xsd:string { pattern = ".+@.+" }
 
-   # atom:generator
+# Simple Extension
 
-   atomGenerator = element atom:generator {
-      atomCommonAttributes,
-      attribute uri { atomUri }?,
-      attribute version { text }?,
-      text
-   }
+simpleExtensionElement =
+    element * - atom:* {
+        text
+    }
 
-   # atom:icon
+# Structured Extension
 
-   atomIcon = element atom:icon {
-      atomCommonAttributes,
-      (atomUri)
-   }
-
-   # atom:id
-
-   atomId = element atom:id {
-      atomCommonAttributes,
-      (atomUri)
-   }
-
-   # atom:logo
-
-   atomLogo = element atom:logo {
-      atomCommonAttributes,
-      (atomUri)
-   }
-
-   # atom:link
-
-   atomLink =
-      element atom:link {
-         atomCommonAttributes,
-         attribute href { atomUri },
-         attribute rel { atomNCName | atomUri }?,
-
-
-
-Nottingham & Sayre          Standards Track                    [Page 39]
- 
-RFC 4287                      Atom Format                  December 2005
-
-
-         attribute type { atomMediaType }?,
-         attribute hreflang { atomLanguageTag }?,
-         attribute title { text }?,
-         attribute length { text }?,
-         undefinedContent
-      }
-
-   # atom:published
-
-   atomPublished = element atom:published { atomDateConstruct }
-
-   # atom:rights
-
-   atomRights = element atom:rights { atomTextConstruct }
-
-   # atom:source
-
-   atomSource =
-      element atom:source {
-         atomCommonAttributes,
-         (atomAuthor*
-          & atomCategory*
-          & atomContributor*
-          & atomGenerator?
-          & atomIcon?
-          & atomId?
-          & atomLink*
-          & atomLogo?
-          & atomRights?
-          & atomSubtitle?
-          & atomTitle?
-          & atomUpdated?
-          & extensionElement*)
-      }
-
-   # atom:subtitle
-
-   atomSubtitle = element atom:subtitle { atomTextConstruct }
-
-   # atom:summary
-
-   atomSummary = element atom:summary { atomTextConstruct }
-
-   # atom:title
-
-   atomTitle = element atom:title { atomTextConstruct }
-
-   # atom:updated
-
-
-
-Nottingham & Sayre          Standards Track                    [Page 40]
- 
-RFC 4287                      Atom Format                  December 2005
-
-
-   atomUpdated = element atom:updated { atomDateConstruct }
-
-   # Low-level simple types
-
-   atomNCName = xsd:string { minLength = "1" pattern = "[^:]*" }
-
-   # Whatever a media type is, it contains at least one slash
-   atomMediaType = xsd:string { pattern = ".+/.+" }
-
-   # As defined in RFC 3066
-   atomLanguageTag = xsd:string {
-      pattern = "[A-Za-z]{1,8}(-[A-Za-z0-9]{1,8})*"
-   }
-
-   # Unconstrained; it's not entirely clear how IRI fit into
-   # xsd:anyURI so let's not try to constrain it here
-   atomUri = text
-
-   # Whatever an email address is, it contains at least one @
-   atomEmailAddress = xsd:string { pattern = ".+@.+" }
-
-   # Simple Extension
-
-   simpleExtensionElement =
-      element * - atom:* {
-         text
-      }
-
-   # Structured Extension
-
-   structuredExtensionElement =
-      element * - atom:* {
-         (attribute * { text }+,
+structuredExtensionElement =
+    element * - atom:* {
+        (attribute * { text }+,
             (text|anyElement)*)
-       | (attribute * { text }*,
-          (text?, anyElement+, (text|anyElement)*))
-      }
+     | (attribute * { text }*,
+         (text?, anyElement+, (text|anyElement)*))
+    }
 
-   # Other Extensibility
+# Other Extensibility
 
-   extensionElement =
-      simpleExtensionElement | structuredExtensionElement
+extensionElement =
+    simpleExtensionElement | structuredExtensionElement
 
-   undefinedAttribute =
-     attribute * - (xml:base | xml:lang | local:*) { text }
+undefinedAttribute =
+  attribute * - (xml:base | xml:lang | local:*) { text }
 
-   undefinedContent = (text|anyForeignElement)*
+undefinedContent = (text|anyForeignElement)*
 
+anyElement =
+    element * {
+        (attribute * { text }
+         | text
+         | anyElement)*
+    }
 
+anyForeignElement =
+    element * - atom:* {
+        (attribute * { text }
+         | text
+         | anyElement)*
+    }
 
+# XHTML
 
-Nottingham & Sayre          Standards Track                    [Page 41]
- 
-RFC 4287                      Atom Format                  December 2005
+anyXHTML = element xhtml:* {
+    (attribute * { text }
+     | text
+     | anyXHTML)*
+}
 
+xhtmlDiv = element xhtml:div {
+    (attribute * { text }
+     | text
+     | anyXHTML)*
+}
 
-   anyElement =
-      element * {
-         (attribute * { text }
-          | text
-          | anyElement)*
-      }
+# EOF
+```
 
-   anyForeignElement =
-      element * - atom:* {
-         (attribute * { text }
-          | text
-          | anyElement)*
-      }
+## Authors' Addresses
 
-   # XHTML
+| Author | Role | Email | URL |
+| ------ | ---- | ----- | --- |
+| Mark Nottingham | editor | <mnot@pobox.com> | <http://www.mnot.net/> |
+| Robert Sayre | editor | <rfsayre@boswijck.com> | <http://boswijck.com> |
 
-   anyXHTML = element xhtml:* {
-      (attribute * { text }
-       | text
-       | anyXHTML)*
-   }
+## Full Copyright Statement
 
-   xhtmlDiv = element xhtml:div {
-      (attribute * { text }
-       | text
-       | anyXHTML)*
-   }
+Copyright (C) The Internet Society (2005).
 
-   # EOF
+This document is subject to the rights, licenses and restrictions contained in
+BCP 78, and except as set forth therein, the authors retain all their rights.
 
-Authors' Addresses
+This document and the information contained herein are provided on an "AS IS"
+basis and THE CONTRIBUTOR, THE ORGANIZATION HE/SHE REPRESENTS OR IS SPONSORED BY
+(IF ANY), THE INTERNET SOCIETY AND THE INTERNET ENGINEERING TASK FORCE DISCLAIM
+ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTY
+THAT THE USE OF THE INFORMATION HEREIN WILL NOT INFRINGE ANY RIGHTS OR ANY
+IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
 
-   Mark Nottingham (editor)
+## Intellectual Property
 
-   EMail: mnot@pobox.com
-   URI:   http://www.mnot.net/
+The IETF takes no position regarding the validity or scope of any Intellectual
+Property Rights or other rights that might be claimed to pertain to the
+implementation or use of the technology described in this document or the extent
+to which any license under such rights might or might not be available; nor does
+it represent that it has made any independent effort to identify any such
+rights.  Information on the procedures with respect to rights in RFC documents
+can be found in BCP 78 and BCP 79.
 
+Copies of IPR disclosures made to the IETF Secretariat and any assurances of
+licenses to be made available, or the result of an attempt made to obtain a
+general license or permission for the use of such proprietary rights by
+implementers or users of this specification can be obtained from the IETF on-
+line IPR repository at <http://www.ietf.org/ipr>.
 
-   Robert Sayre (editor)
+The IETF invites any interested party to bring to its attention any copyrights,
+patents or patent applications, or other proprietary rights that may cover
+technology that may be required to implement this standard.  Please address the
+information to the IETF at ietf- <ipr@ietf.org>.
 
-   EMail: rfsayre@boswijck.com
-   URI:   http://boswijck.com
+## Acknowledgement
 
-
-
-
-
-
-
-
-
-Nottingham & Sayre          Standards Track                    [Page 42]
- 
-RFC 4287                      Atom Format                  December 2005
-
-
-Full Copyright Statement
-
-   Copyright (C) The Internet Society (2005).
-
-   This document is subject to the rights, licenses and restrictions
-   contained in BCP 78, and except as set forth therein, the authors
-   retain all their rights.
-
-   This document and the information contained herein are provided on an
-   "AS IS" basis and THE CONTRIBUTOR, THE ORGANIZATION HE/SHE REPRESENTS
-   OR IS SPONSORED BY (IF ANY), THE INTERNET SOCIETY AND THE INTERNET
-   ENGINEERING TASK FORCE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED,
-   INCLUDING BUT NOT LIMITED TO ANY WARRANTY THAT THE USE OF THE
-   INFORMATION HEREIN WILL NOT INFRINGE ANY RIGHTS OR ANY IMPLIED
-   WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
-
-Intellectual Property
-
-   The IETF takes no position regarding the validity or scope of any
-   Intellectual Property Rights or other rights that might be claimed to
-   pertain to the implementation or use of the technology described in
-   this document or the extent to which any license under such rights
-   might or might not be available; nor does it represent that it has
-   made any independent effort to identify any such rights.  Information
-   on the procedures with respect to rights in RFC documents can be
-   found in BCP 78 and BCP 79.
-
-   Copies of IPR disclosures made to the IETF Secretariat and any
-   assurances of licenses to be made available, or the result of an
-   attempt made to obtain a general license or permission for the use of
-   such proprietary rights by implementers or users of this
-   specification can be obtained from the IETF on-line IPR repository at
-   http://www.ietf.org/ipr.
-
-   The IETF invites any interested party to bring to its attention any
-   copyrights, patents or patent applications, or other proprietary
-   rights that may cover technology that may be required to implement
-   this standard.  Please address the information to the IETF at ietf-
-   ipr@ietf.org.
-
-Acknowledgement
-
-   Funding for the RFC Editor function is currently provided by the
-   Internet Society.
+Funding for the RFC Editor function is currently provided by the Internet
+Society.
