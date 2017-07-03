@@ -46,8 +46,8 @@ The [RSS Profile](http://www.rssboard.org/rss-profile) contains a set of recomme
 create RSS documents that work best in the wide and diverse audience of client software that
 supports the format.
 
-RSS documents can be tested for validity in the [RSS Validator](http://www.rssboard.org/rss-
-validator).
+RSS documents can be tested for validity in the 
+[RSS Validator](http://www.rssboard.org/rss-validator).
 
 ## Required channel elements
 
