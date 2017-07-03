@@ -134,7 +134,7 @@ See a full explanation of this element and the
 cached before refreshing from the source. This makes it possible for RSS sources to be managed by a
 file-sharing network such as Gnutella.
 
-**Example:
+**Example:**
 
 ```xml
 <ttl>60</ttl>
