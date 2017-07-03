@@ -123,8 +123,8 @@ In this example, to request notification on the channel it appears in, you would
 message to `rpc.sys.com` on port `80`, with a path of `/RPC2`. The procedure to call is
 `myCloud.rssPleaseNotify`.
 
-See a full explanation of this element and the [rssCloud interface](http://www.rssboard.org
-/rsscloud-interface).
+See a full explanation of this element and the 
+[rssCloud interface](http://www.rssboard.org/rsscloud-interface).
 
 ### `<ttl>` sub-element of `<channel>`
 
