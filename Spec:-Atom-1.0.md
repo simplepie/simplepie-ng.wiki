@@ -1200,7 +1200,7 @@ An Atom Document, when serialized as XML 1.0, can be identified with the followi
 | --------------------- | ------------- |
 | Magic number(s): | As specified for `application/xml` in ([RFC3023](https://tools.ietf.org/html/rfc3023)), Section 3.2. |
 | File extension: | `.atom` |
-| Fragment identifiers:  As specified for `application/xml` in ([RFC3023](https://tools.ietf.org/html/rfc3023)), Section 5. |
+| Fragment identifiers: | As specified for `application/xml` in ([RFC3023](https://tools.ietf.org/html/rfc3023)), Section 5. |
 | Base URI: | As specified in ([RFC3023](https://tools.ietf.org/html/rfc3023)), Section 6. |
 | Macintosh File Type code: | TEXT |
 | Person and email address to contact for further information: | Mark Nottingham <mnot@pobox.com> |
