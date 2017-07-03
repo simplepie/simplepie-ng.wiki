@@ -5,6 +5,29 @@ _Updated: v1.0.0 2017-05-17_
 by <a href="http://inessential.com/">Brent Simmons</a> and <a href="http://manton.org/">Manton
 Reece</a>
 
+## Table of Contents
+
+* [Goals](#goals)
+* [The Structure of a Feed](#the-structure-of-a-feed)
+  * [Top\-level](#top-level)
+  * [Items](#items)
+    * [Attachments](#attachments)
+* [Extensions](#extensions)
+* [Subscribing to Real\-time Notifications](#subscribing-to-real-time-notifications)
+* [Future Compatibility](#future-compatibility)
+  * [Key Naming Rules](#key-naming-rules)
+* [Suggestions for Publishers](#suggestions-for-publishers)
+* [Suggestions for Feed Readers](#suggestions-for-feed-readers)
+  * [Discovery](#discovery)
+  * [Linking to a Feed on a Web Page](#linking-to-a-feed-on-a-web-page)
+* [More Examples](#more-examples)
+  * [Podcast](#podcast)
+  * [Microblog](#microblog)
+* [Reviewers](#reviewers)
+* [See Also](#see-also)
+
+## Abstract
+
 The JSON Feed format is a pragmatic syndication format, like
 [RSS](http://cyber.harvard.edu/rss/rss.html) and [Atom](https://tools.ietf.org/html/rfc4287), but
 with one big difference: it’s JSON instead of XML.
