@@ -1,9 +1,13 @@
-## Specifications
+## Primary Specifications
 
 * [[Spec: Atom 1.0]]
 * [[Spec: JSON Feed v1]]
 * [[Spec: RSS 1.0]]
 * [[Spec: RSS 2.0]]
+
+## Extension Specifications
+
+* [[Spec: iTunes Podcast RSS]]
 
 ## Articles
 
