@@ -4,7 +4,21 @@ _Updated: 2006-02-01_
 
 Editor: [Dan Brickley](https://www.w3.org/People/DanBri/) <[danbri@danbri.org](mailto:danbri@danbri.org)> (SWIG Chair)
 
-# Abstract
+## Table of Contents
+
+* [Abstract](#abstract)
+* [Status of this Document](#status-of-this-document)
+* [Overview](#overview)
+* [Examples](#examples)
+* [History](#history)
+* [Basic RDF Geo Vocabulary: Point/lat/long/alt](#basic-rdf-geo-vocabulary-pointlatlongalt)
+  * [Design note: Datatyping and Whitespace](#design-note-datatyping-and-whitespace)
+  * [Design note: non\-RDF XML](#design-note-non-rdf-xml)
+* [Discussion](#discussion)
+* [Documents](#documents)
+* [Development Plans](#development-plans)
+
+## Abstract
 
 This is a _basic_ RDF vocabulary that provides the Semantic Web community with a namespace for
 representing **lat**(itude), **long**(itude) and other information about spatially-located things,
