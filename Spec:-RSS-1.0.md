@@ -1,376 +1,394 @@
 # RDF Site Summary (RSS) 1.0
 
-## <a name="abstract">Abstract</a>
+## Abstract
 
-RDF Site Summary (RSS) is a lightweight multipurpose extensible metadata description and syndication format. RSS is an XML application, conforms to the W3C's RDF Specification and is extensible via XML-namespace and/or RDF based modularization.
+RDF Site Summary (RSS) is a lightweight multipurpose extensible metadata description and syndication
+format. RSS is an XML application, conforms to the W3C's RDF Specification and is extensible via
+XML-namespace and/or RDF based modularization.
 
-## <a name="authors">Authors</a>
+## Authors
 
 The members of the RSS-DEV Working Group:
 
-<dl>
+* [Gabe Beged-Dov](mailto:begeddov@jfinity.com), [JFinity Systems LLC](http://www.jfinity.com)
+* [Dan Brickley](mailto:daniel.brickley@bristol.ac.uk), [ILRT](http://www.ilrt.bris.ac.uk/discovery/)
+* [Rael Dornfest](mailto:rael@oreilly.com), [O'Reilly & Associates](http://www.oreilly.com)
+* [Ian Davis](mailto:ian@calaba.com), [Calaba, Ltd.](http://www.calaba.com)
+* [Leigh Dodds](mailto:ldodds@ingenta.com), [xmlhack](http://www.xmlhack.com)
+* [Jonathan Eisenzopf](mailto:eisen@pobox.com), [Whirlwind Interactive](http://www.wwind.com)
+* [David Galbraith](mailto:david@moreover.com), [Moreover.com](http://www.moreover.com)
+* [R.V. Guha](mailto:guha@guha.com), [guha.com](http://www.guha.com)
+* [Ken MacLeod](mailto:ken@bitsko.slc.ut.us), [(Independent)](http://bitsko.slc.ut.us/)
+* [Eric Miller](mailto:emiller@oclc.org), [Online Computer Library Center, Inc.](http://www.oclc.org)
+* [Aaron Swartz](mailto:aaron@theinfo.org), [The Info Network](http://www.theinfo.org)
+* [Eric van der Vlist](mailto:vdv@dyomedea.com), [Dyomedea](http://www.dyomedea.com)
 
-<dt>[Gabe Beged-Dov](mailto:begeddov@jfinity.com), [JFinity Systems LLC](http://www.jfinity.com)</dt>
+## Version
 
-<dt>[Dan Brickley](mailto:daniel.brickley@bristol.ac.uk), [ILRT](http://www.ilrt.bris.ac.uk/discovery/)</dt>
+**Latest Version:** <http://purl.org/rss/1.0/spec>
 
-<dt>[Rael Dornfest](mailto:rael@oreilly.com), [O'Reilly & Associates](http://www.oreilly.com)</dt>
+* 1.3.5 2008-06-09 Fixed link to ICE. ([as](http://www.aaronsw.com/),
+  [announcement](http://tech.groups.yahoo.com/group/rss-dev/message/7448))
+* 1.3.4 2001-05-30 Fixed small typo in [section 5.3.6](#s5.3.6) ([as](http://www.aaronsw.com/),
+  [announcement](http://groups.yahoo.com/group/rss-dev/message/1988))
+* 1.3.3 2001-03-20 Updated mime-type and URI ([as](mailto:aaron@theinfo.org),
+  [announcement](http://groups.yahoo.com/group/rss-dev/message/1779))
+* 1.3.2 2000-12-19 (Changed style and tidied markup; revisions author:
+  [SBP](mailto:sean@mysterylights.com))
+* 1.3.1 2000-12-17 (Typo correction: An upper limit of 15 items per RSS document is recommended, not
+  enforced [[5.5](#s5.5)].)
+* 1.3 2000-12-09
 
-<dt>[Ian Davis](mailto:ian@calaba.com), [Calaba, Ltd.](http://www.calaba.com)</dt>
-
-<dt>[Leigh Dodds](mailto:ldodds@ingenta.com), [xmlhack](http://www.xmlhack.com)</dt>
-
-<dt>[Jonathan Eisenzopf](mailto:eisen@pobox.com), [Whirlwind Interactive](http://www.wwind.com)</dt>
-
-<dt>[David Galbraith](mailto:david@moreover.com), [Moreover.com](http://www.moreover.com)</dt>
-
-<dt>[R.V. Guha](mailto:guha@guha.com), [guha.com](http://www.guha.com)</dt>
-
-<dt>[Ken MacLeod](mailto:ken@bitsko.slc.ut.us), [(Independent)](http://bitsko.slc.ut.us/)</dt>
-
-<dt>[Eric Miller](mailto:emiller@oclc.org), [Online Computer Library Center, Inc.](http://www.oclc.org)</dt>
-
-<dt>[Aaron Swartz](mailto:aaron@theinfo.org), [The Info Network](http://www.theinfo.org)</dt>
-
-<dt>[Eric van der Vlist](mailto:vdv@dyomedea.com), [Dyomedea](http://www.dyomedea.com)</dt>
-
-</dl>
-
-## <a name="version">Version</a>
-
-**Latest Version:** [http://purl.org/rss/1.0/spec](http://purl.org/rss/1.0/spec)
-
-<div class="version">1.3.5 2008-06-09 Fixed link to ICE. ([as](http://www.aaronsw.com/), [announcement](http://tech.groups.yahoo.com/group/rss-dev/message/7448))</div>
-
-<div class="version">1.3.4 2001-05-30 Fixed small typo in [section 5.3.6](#s5.3.6) ([as](http://www.aaronsw.com/), [announcement](http://groups.yahoo.com/group/rss-dev/message/1988))</div>
-
-<div class="version">1.3.3 2001-03-20 Updated mime-type and URI ([as](mailto:aaron@theinfo.org), [announcement](http://groups.yahoo.com/group/rss-dev/message/1779))</div>
-
-<div class="version">1.3.2 2000-12-19 (Changed style and tidied markup; revisions author: [SBP](mailto:sean@mysterylights.com))</div>
-
-<div class="version">1.3.1 2000-12-17 (Typo correction: An upper limit of 15 items per RSS document is recommended, not enforced [[5.5](#s5.5)].)</div>
-
-<div class="version">1.3 2000-12-09</div>
-
-## <a name="status">Status</a>
+## Status
 
 [Release](http://www.egroups.com/surveys/rss-dev?id=444214)
 
-Comments should be directed to the [RSS-DEV mailing list](http://purl.org/rss/1.0/mailinglist/), archived at [http://www.egroups.com/messages/rss-dev](http://www.egroups.com/messages/rss-dev).
+Comments should be directed to the [RSS-DEV mailing list](http://purl.org/rss/1.0/mailinglist/),
+archived at [http://www.egroups.com/messages/rss-dev](http://www.egroups.com/messages/rss-dev).
 
-## <a name="rights">Rights</a>
+## Rights
 
-Copyright © 2000 by the Authors.
+Copyright (c) 2000 by the Authors.
 
-Permission to use, copy, modify and distribute the RDF Site Summary 1.0 Specification and its accompanying documentation for any purpose and without fee is hereby granted in perpetuity, provided that the above copyright notice and this paragraph appear in all copies. The copyright holders make no representation about the suitability of the specification for any purpose. It is provided "as is" without expressed or implied warranty.
+Permission to use, copy, modify and distribute the RDF Site Summary 1.0 Specification and its
+accompanying documentation for any purpose and without fee is hereby granted in perpetuity, provided
+that the above copyright notice and this paragraph appear in all copies. The copyright holders make
+no representation about the suitability of the specification for any purpose. It is provided "as is"
+without expressed or implied warranty.
 
-This copyright applies to the RDF Site Summary 1.0 Specification and accompanying documentation and does not extend to the RSS format itself.
+This copyright applies to the RDF Site Summary 1.0 Specification and accompanying documentation and
+does not extend to the RSS format itself.
 
-## <a name="toc">Table of Contents</a>
+## 1. Introduction
 
-<dl>
+RDF Site Summary (RSS) is a lightweight multipurpose extensible metadata description and syndication
+format. RSS is an XML application, conforming to the W3C's [RDF](http://www.w3.org/TR/REC-rdf-
+syntax/) Specification. RSS is extensible via XML-namespace and/or RDF based modularization.
 
-<dt>1\. [Introduction](#s1)</dt>
+An RSS summary, at a minimum, is a document describing a "channel" consisting of URL-retrievable
+items. Each item consists of a title, link, and brief description. While items have traditionally
+been news headlines, RSS has seen much repurposing in its short existence. For sample RSS 1.0
+documents, see the [Examples](#s7) section below.
 
-<dt>2\. [Background](#s2)</dt>
+## 2. Background
 
-<dt>3\. [Motivation](#s3)</dt>
+RSS 0.9 was introduced in 1999 by Netscape as a channel description framework/content-gathering
+mechanism for their [My Netscape Network](http://my.netscape.com) (MNN) portal. By providing a
+simple snapshot-in-a-document, web site producers acquired audience through the presence of their
+content on My Netscape.
 
-<dt>4\. [Design Goals](#s4)</dt>
+A by-product of MNN's work was RSS's use as an XML-based lightweight syndication format, quickly
+becoming a viable alternative to ad-hoc syndication systems and practical in many scenarios where
+heavyweight standards like [ICE](http://www.idealliance.org/ice/) were overkill. And the repurposing
+didn't stop at headline syndication; today's RSS feeds carry an array of content types: news
+headlines, discussion forums, software announcements, and various bits of proprietary data.
 
-<dd>4.1 [Lightweight](#s4.1)</dd>
+RSS 0.91, re-dubbed "Rich Site Summary," followed shortly on the heels of 0.9. It had dropped its
+roots in RDF and sported new elements from [Userland](http://www.userland.com)'s
+[scriptingNews](http://my.userland.com/stories/storyReader$11) format -- most notably being a new
+item-level `<description>` element, bringing RSS into the (lightweight) content syndication arena.
 
-<dd>4.2 [Multipurpose](#s4.2)</dd>
+While Netscape discontinued its RSS efforts, evangelism by Userland's Dave Winer led to a
+groundswell of RSS-as-syndication-framework adoption. Inclusion of RSS 0.91 as one of the syndicaton
+formats for its [Manila](http://manila.userland.com/) product and related
+[EditThisPage.com](http://www.editthispage.com) service brought together the weblog and syndication
+worlds.
 
-<dd>4.3 [Extensible](#s4.3)</dd>
+## 3. Motivation
 
-<dd>4.4 [Metadata](#s4.4)</dd>
+As RSS continues to be re-purposed, aggregated, and categorized, the need for an enhanced metadata
+framework grows. Channel- and item-level title and description elements are being overloaded with
+metadata and HTML. Some producers are even resorting to inserting unofficial ad-hoc elements (e.g.,
+`<category>`, `<date>`, `<author>`) in an attempt to augment the sparse metadata facilities of RSS.
 
-<dd>4.5 [Syndication](#s4.5)</dd>
+One proposed solution is the addition of more simple elements to the RSS core. This direction, while
+possibly being the simplest in the short run, sacrifices scalability and requires iterative
+modifications to the core format, adding requested and removing unused functionality. See Ian
+Davis's [RSS Survey](http://www.egroups.com/message/syndication/330) (2000-07-25) for a more
+concrete representation of element usage.
 
-<dt>5\. [Core Syntax](#s5)</dt>
+A second solution, and the one adopted here, is the compartmentalization of specific functionality
+into the pluggable RSS modules. This is one of the approaches used in this specification:
+modularization is achieved by using [XML Namespaces](http://www.w3.org/TR/REC-xml-names/) for
+partitioning vocabularies. Adding and removing RSS functionality is then just a matter of the
+inclusion of a particular set of modules best suited to the task at hand. No reworking of the RSS
+core is necessary.
 
-<dd>5.1 [<?xml version="1.0"?>](#s5.1)</dd>
+Advanced applications of RSS are demanding richer respresentation of relationships between intra-
+and inter-channel elements (e.g. threaded discussions). RDF (Resource Description Framework)
+provides a framework for just such rich metadata modeling. RSS 0.9 provided a basic (albeit limited)
+RDF base upon which to layer further structure.
 
-<dd>5.2 [<rdf:RDF>](#s5.2)</dd>
+## 4. Design Goals
 
-<dd>5.3 [<channel>](#s5.3)</dd>
+The RSS 1.0 design goal is an [XML](http://www.w3.org/TR/2000/REC-xml-20001006)-based lightweight
+multipurpose extensible metadata description and syndication format. Backward compatibility with RSS
+0.9 is a goal for ease of adoption by existing syndicated content producers.
 
-<dd class="indent">5.3.1 [<title>](#s5.3.1)</dd>
+### 4.1 Lightweight
 
-<dd class="indent">5.3.2 [<link>](#s5.3.2)</dd>
+Much of RSS's success stems from the fact that it is simply an XML document rather than a full
+syndication framework such as [XMLNews](http://www.xmlnews.org) and
+[ICE](http://www.idealliance.org/ice/).
 
-<dd class="indent">5.3.3 [<description>](#s5.3.3)</dd>
+The following is a basic sample RSS 1.0 document, making use of only the core RSS 1.0 element set.
 
-<dd class="indent">5.3.4 [<image>](#s5.3.4)</dd>
-
-<dd class="indent">5.3.5 [<items>](#s5.3.5)</dd>
-
-<dd class="indent">5.3.6 [<textinput>](#s5.3.6)</dd>
-
-<dd>5.4 [<image>](#s5.4)</dd>
-
-<dd class="indent">5.4.1 [<title>](#s5.4.1)</dd>
-
-<dd class="indent">5.4.2 [<url>](#s5.4.2)</dd>
-
-<dd class="indent">5.4.3 [<link>](#s5.4.3)</dd>
-
-<dd>5.5 [<item>](#s5.5)</dd>
-
-<dd class="indent">5.5.1 [<title>](#s5.5.1)</dd>
-
-<dd class="indent">5.5.2 [<link>](#s5.5.2)</dd>
-
-<dd class="indent">5.5.3 [<description>](#s5.5.3)</dd>
-
-<dd>5.6 [<textinput>](#s5.6)</dd>
-
-<dd class="indent">5.6.1 [<title>](#s5.6.1)</dd>
-
-<dd class="indent">5.6.2 [<description>](#s5.6.2)</dd>
-
-<dd class="indent">5.6.3 [<name>](#s5.6.3)</dd>
-
-<dd class="indent">5.6.4 [<link>](#s5.6.4)</dd>
-
-<dt>6\. [Modules](#s6)</dt>
-
-<dt>7\. [Examples](#s7)</dt>
-
-<dt>8\. [Resources](#s8)</dt>
-
-<dt>9\. [Acknowledgements](#s9)</dt>
-
-</dl>
-
-## <a name="s1">1\. Introduction</a>
-
-RDF Site Summary (RSS) is a lightweight multipurpose extensible metadata description and syndication format. RSS is an XML application, conforming to the W3C's [RDF](http://www.w3.org/TR/REC-rdf-syntax/) Specification. RSS is extensible via XML-namespace and/or RDF based modularization.
-
-An RSS summary, at a minimum, is a document describing a "channel" consisting of URL-retrievable items. Each item consists of a title, link, and brief description. While items have traditionally been news headlines, RSS has seen much repurposing in its short existence. For sample RSS 1.0 documents, see the [Examples](#s7) section below.
-
-## <a name="s2">2\. Background</a>
-
-RSS 0.9 was introduced in 1999 by Netscape as a channel description framework / content-gathering mechanism for their [My Netscape Network](http://my.netscape.com) (MNN) portal. By providing a simple snapshot-in-a-document, web site producers acquired audience through the presence of their content on My Netscape.
-
-A by-product of MNN's work was RSS's use as an XML-based lightweight syndication format, quickly becoming a viable alternative to ad hoc syndication systems and practical in many scenarios where heavyweight standards like [ICE](http://www.idealliance.org/ice/) were overkill. And the repurposing didn't stop at headline syndication; today's RSS feeds carry an array of content types: news headlines, discussion forums, software announcements, and various bits of proprietary data.
-
-RSS 0.91, re-dubbed "Rich Site Summary," followed shortly on the heels of 0.9\. It had dropped its roots in RDF and sported new elements from [Userland](http://www.userland.com)'s [scriptingNews](http://my.userland.com/stories/storyReader$11) format -- most notably being a new item-level <description> element, bringing RSS into the (lightweight) content syndication arena.
-
-While Netscape discontinued its RSS efforts, evangelism by Userland's Dave Winer led to a groundswell of RSS-as-syndication-framework adoption. Inclusion of RSS 0.91 as one of the syndicaton formats for its [Manila](http://manila.userland.com/) product and related [EditThisPage.com](http://www.editthispage.com) service brought together the weblog and syndication worlds.
-
-## <a name="s3">3\. Motivation</a>
-
-As RSS continues to be re-purposed, aggregated, and categorized, the need for an enhanced metadata framework grows. Channel- and item-level title and description elements are being overloaded with metadata and HTML. Some producers are even resorting to inserting unofficial ad hoc elements (e.g., <category>, <date>, <author>) in an attempt to augment the sparse metadata facilities of RSS.
-
-One proposed solution is the addition of more simple elements to the RSS core. This direction, while possibly being the simplest in the short run, sacrifices scalability and requires iterative modifications to the core format, adding requested and removing unused functionality. See Ian Davis's [RSS Survey](http://www.egroups.com/message/syndication/330) (2000-07-25) for a more concrete representation of element usage.
-
-A second solution, and the one adopted here, is the compartmentalization of specific functionality into the pluggable RSS modules. This is one of the approaches used in this specification: modularization is achieved by using [XML Namespaces](http://www.w3.org/TR/REC-xml-names/) for partitioning vocabularies. Adding and removing RSS functionality is then just a matter of the inclusion of a particular set of modules best suited to the task at hand. No reworking of the RSS core is necessary.
-
-Advanced applications of RSS are demanding richer respresentation of relationships between intra- and inter-channel elements (e.g. threaded discussions). RDF (Resource Description Framework) provides a framework for just such rich metadata modeling. RSS 0.9 provided a basic (albeit limited) RDF base upon which to layer further structure.
-
-## <a name="s4">4\. Design Goals</a>
-
-The RSS 1.0 design goal is an [XML](http://www.w3.org/TR/2000/REC-xml-20001006)-based lightweight multipurpose extensible metadata description and syndication format. Backward compatibility with RSS 0.9 is a goal for ease of adoption by existing syndicated content producers.
-
-### <a name="s4.1">4.1 Lightweight</a>
-
-Much of RSS's success stems from the fact that it is simply an XML document rather than a full syndication framework such as [XMLNews](http://www.xmlnews.org) and [ICE](http://www.idealliance.org/ice/).
-
-<a name="s4.1_basic"></a>The following is a basic sample RSS 1.0 document, making use of only the core RSS 1.0 element set.
-
-<pre><?xml version="1.0"?>
+```xml
+<?xml version="1.0"?>
 
 <rdf:RDF 
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://purl.org/rss/1.0/"
+>
+
+    <channel rdf:about="http://www.xml.com/xml/news.rss">
+        <title>XML.com</title>
+        <link>http://xml.com/pub</link>
+        <description>
+            XML.com features a rich mix of information and services 
+            for the XML community.
+        </description>
+
+        <image rdf:resource="http://xml.com/universal/images/xml_tiny.gif" />
+
+        <items>
+            <rdf:Seq>
+                <rdf:li resource="http://xml.com/pub/2000/08/09/xslt/xslt.html" />
+                <rdf:li resource="http://xml.com/pub/2000/08/09/rdfdb/index.html" />
+            </rdf:Seq>
+        </items>
+
+    </channel>
+
+    <image rdf:about="http://xml.com/universal/images/xml_tiny.gif">
+        <title>XML.com</title>
+        <link>http://www.xml.com</link>
+        <url>http://xml.com/universal/images/xml_tiny.gif</url>
+    </image>
+
+    <item rdf:about="http://xml.com/pub/2000/08/09/xslt/xslt.html">
+        <title>Processing Inclusions with XSLT</title>
+        <link>http://xml.com/pub/2000/08/09/xslt/xslt.html</link>
+        <description>
+         Processing document inclusions with general XML tools can be 
+         problematic. This article proposes a way of preserving inclusion 
+         information through SAX-based processing.
+        </description>
+    </item>
+
+    <item rdf:about="http://xml.com/pub/2000/08/09/rdfdb/index.html">
+        <title>Putting RDF to Work</title>
+        <link>http://xml.com/pub/2000/08/09/rdfdb/index.html</link>
+        <description>
+         Tool and API support for the Resource Description Framework 
+         is slowly coming of age. Edd Dumbill takes a look at RDFDB, 
+         one of the most exciting new RDF toolkits.
+        </description>
+    </item>
+
+</rdf:RDF>
+```
+
+### 4.2 Multipurpose
+
+The 12 months since version 0.91 was released have seen the surfacing of various novel uses for RSS.
+RSS is being called upon to evolve with growing application needs: aggregation, discussion threads,
+job listings, homes for sale (multiple listings services), sports scores, document cataloging, etc.
+Via XML-namespace based modularization and RDF, RSS 1.0 builds a framework for both standardized and
+ad hoc re-purposing.
+
+### 4.3 Extensible
+
+The crux of the difference between RSS 1.0 and earlier (or lateral) versions lies in its
+extensibility via [XML Namespaces](http://www.w3.org/TR/REC-xml-names/) and
+[RDF](http://www.w3.org/TR/REC-rdf-syntax/) (Resource Description Framework) compliance.
+
+Namespace-based [modules](#s6) allow compartmentalized extensibility. This allows RSS to be
+extended:
+
+* without need of iterative rewrites of the core specification
+* without need of consensus on each and every element
+* without bloating RSS with elements the majority of which won't be used in any particular arena
+  or application
+* without naming collisions
+
+RSS modules are covered in more detail in the [modules](#s6) section below.
+
+### 4.4 Metadata
+
+Metadata is data about data. While there is no dearth of information floating about the Web, there
+is precious little description thereof. The W3C's [Metadata Activity
+Statement](http://www.w3.org/Metadata/Activity) has this to say on the subject:
+
+> The possible uses of the Web seem endless, but there the technology is missing a crucial piece.
+Missing is a part of the Web which contains information about information - labeling, cataloging and
+descriptive information structured in such a way that allows Web pages to be properly searched and
+processed in particular by computer.
+
+[RDF](http://www.w3.org/TR/REC-rdf-syntax) allows for representation of rich metadata relationships
+[beyond what is possible with earlier flat-structured RSS. The existing RDF base in RSS 0.9 was the
+[reason for choosing to build on the earlier version of RSS; attempting to re-introduce RDF into RSS
+[version 0.91 proved a "putting the toothpaste back into the tube" proposition.
+
+### 4.5 Syndication
+
+Syndication is here defined as making data available online for retrieval and further transmission,
+aggregation, or online publication. The specifics of the various intricacies of syndication systems
+(free vs. subscription, push vs. pull, etc.) is beyond the scope of this specification.
+
+## 5. Core Syntax
+
+The core of RSS 1.0 is built upon [RSS 0.9](http://my.netscape.com/publish/help/quickstart.html).
+RSS 1.0's focus is on extensibility through XML-namespaces and RDF whilst maintaining backward
+compatibility.
+
+**Backward Compatibility with RSS 0.9**
+
+Backward compatibility is accomplished by the assumption and stipulation that basic RSS parsers,
+modules, and libraries ignore what they weren't designed to understand:
+
+1. Attributes; RSS 0.9 has no attributes outside of the RDF namespace declarations.
+
+2. Element members of modularized extensions residing outside the default namespace.
+
+3. Ad-hoc elements that don't interfere with the overall structure of the RSS 0.9 document.
+
+**Extensibility via XML Namespace-Based Modularization**
+
+RSS 1.0 is extensible through XML-namespace based modules. While ad hoc extensibility is of course
+encouraged, it is hoped that a core set of agreed-upon modules covering such functionality as
+taxonomy, aggregation, Dublin Core, etc will emerge. See the [Modules](#s6) section below, as well
+as the registry of core [RSS 1.0 Modules](http://purl.org/rss/1.0/modules/).
+
+One restriction imposed on sub-elements of top-level channel, image, item, and textinput elements
+[[5.3 <channel>](#s5.3), [5.4 <image>](#s5.4), [5.5 <item>](#s5.5), [5.6 <textinput>](#s5.6)] is
+that these elements may not contain repeating sub-elements (e.g. `<item><dc:subject /><dc:subject
+/></item>`). This proposal only constrains the immediate sub-elements. Any further depth (of rich
+content or repeated elements) is already well-defined using RDF syntax.
+
+**RDF**
+
+RSS 1.0 builds on the fledgling RDF framework found in RSS 0.9 (and lost in RSS 0.91) via the
+following minimal additions:
+
+* Each second-level element (channel, image, item, and textinput) must include an _`rdf:about`_
+  attribute [5.3](#s5.3), [5.4](#s5.4), [5.5](#s5.5), [5.6](#s5.6) ].
+* A channel-level RDF table of contents associating the image, items, and textinput with the channel
+  at hand: [[5.3.4 <image>](#s5.3.4), [5.3.5 <items>](#s5.3.5), [5.3.6 <textinput>](#s5.3.6)]
+
+In order to keep the RDF and plain XML views of RSS 1.0 in synch as much as possible, RSS 1.0 only
+supports usage of typed-element RDF syntax _in the core elements_.
+
+**Mime Type**
+
+The current mime-type recommendation for an RSS 1.0 document is application/xml. However, work is
+currently being done to register a mime-type for RDF (and possibly RSS). The RDF (or preferably RSS)
+mime-type should be used once it has been registered.
+
+**File Extension**
+
+A specific file-extension for an RSS 1.0 document is not required. Either `.rdf` or `.xml` is
+recommended, the former being preferred.
+
+**Encoding**
+
+While RSS 0.9 supported only ASCII encoding, RSS 1.0 assumes UTF-8. Using US-ASCII (i.e., encoding
+all characters over 127 as `&#nnn;`) is conformant with UTF-8 (and ISO-8859-1, HTTP's default header
+encoding).
+
+**URLs**
+
+As a measure to assure backward compatibility with RSS 0.9, only the following schemes are
+acceptable in url and link elements: `http:`, `https:`, `ftp:`. `mailto:` is acceptable in the `textinput`'s
+`link` element only.
+
+**Entities**
+
+XML reserves certain characters for markup. In order to include these in an RSS document, they must
+be replaced by their entity reference:
+
+* `<` becomes `&lt;`
+* `>` becomes `&gt;`
+* `&` becomes `&amp;`
+
+The following two entity references are also recognized by conforming XML parsers. While common, 
+their use is optional. They are, however, required when including a quote character in a string 
+quoted using the same character; e.g. `"Hello," she said` should be encoded as `&quot;Hello,&quot; 
+she said`.
+
+* `'` becomes `&apos;`
+* `"` becomes `&quot;`
+
+**NOTE:** Since RSS 1.0 does not require a DTD, be sure to include inline declarations of entities
+used aside from the aforementioned five. The following DTD fragments are very useful as a source
+of HTML-compatible entities.
+
+* <http://www.w3.org/TR/xhtml1/DTD/xhtml-special.ent>
+* <http://www.w3.org/TR/xhtml1/DTD/xhtml-symbol.ent>
+* <http://www.w3.org/TR/xhtml1/DTD/xhtml-lat1.ent>
+
+**Usage example:**
+
+```xml
+<?xml version="1.0"?>
+
+<!DOCTYPE rdf:RDF [
+  <!ENTITY % HTMLlat1 PUBLIC "-//W3C//ENTITIES Latin 1 for XHTML//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml-lat1.ent">
+  %HTMLlat1;
+]>
+
+<rdf:RDF
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
   xmlns="http://purl.org/rss/1.0/"
 >
 
-  <channel rdf:about="http://www.xml.com/xml/news.rss">
-    <title>XML.com</title>
-    <link>http://xml.com/pub</link>
-    <description>
-      XML.com features a rich mix of information and services 
-      for the XML community.
-    </description>
+...
+```
 
-    <image rdf:resource="http://xml.com/universal/images/xml_tiny.gif" />
+**Content Length**
 
-    <items>
-      <rdf:Seq>
-        <rdf:li resource="http://xml.com/pub/2000/08/09/xslt/xslt.html" />
-        <rdf:li resource="http://xml.com/pub/2000/08/09/rdfdb/index.html" />
-      </rdf:Seq>
-    </items>
+While RSS 1.0 leaves acceptable content length for elements such as title, link, and description to
+the application, RSS 0.9's maximum character lengths are deprecated to a status of suggested good
+practice for strict adherence to backward compatibility.
 
-  </channel>
+**Notation**
 
-  <image rdf:about="http://xml.com/universal/images/xml_tiny.gif">
-    <title>XML.com</title>
-    <link>http://www.xml.com</link>
-    <url>http://xml.com/universal/images/xml_tiny.gif</url>
-  </image>
-
-  <item rdf:about="http://xml.com/pub/2000/08/09/xslt/xslt.html">
-    <title>Processing Inclusions with XSLT</title>
-    <link>http://xml.com/pub/2000/08/09/xslt/xslt.html</link>
-    <description>
-     Processing document inclusions with general XML tools can be 
-     problematic. This article proposes a way of preserving inclusion 
-     information through SAX-based processing.
-    </description>
-  </item>
-
-  <item rdf:about="http://xml.com/pub/2000/08/09/rdfdb/index.html">
-    <title>Putting RDF to Work</title>
-    <link>http://xml.com/pub/2000/08/09/rdfdb/index.html</link>
-    <description>
-     Tool and API support for the Resource Description Framework 
-     is slowly coming of age. Edd Dumbill takes a look at RDFDB, 
-     one of the most exciting new RDF toolkits.
-    </description>
-  </item>
-
-</rdf:RDF></pre>
-
-### <a name="s4.2">4.2 Multipurpose</a>
-
-The 12 months since version 0.91 was released have seen the surfacing of various novel uses for RSS. RSS is being called upon to evolve with growing application needs: aggregation, discussion threads, job listings, homes for sale (multiple listings services), sports scores, document cataloging, etc. Via XML-namespace based modularization and RDF, RSS 1.0 builds a framework for both standardized and ad hoc re-purposing.
-
-### <a name="s4.3">4.3 Extensible</a>
-
-The crux of the difference between RSS 1.0 and earlier (or lateral) versions lies in its extensibility via [XML Namespaces](http://www.w3.org/TR/REC-xml-names/) and [RDF](http://www.w3.org/TR/REC-rdf-syntax/) (Resource Description Framework) compliance.
-
-Namespace-based [modules](#s6) allow compartmentalized extensibility. This allows RSS to be extended:
-
-*   without need of iterative rewrites of the core specification
-
-*   without need of consensus on each and every element
-
-*   without bloating RSS with elements the majority of which won't be used in any particular arena or application
-
-*   without naming collisions
-
-RSS modules are covered in more detail in the [modules](#s6) section below.
-
-### <a name="s4.4">4.4 Metadata</a>
-
-Metadata is data about data. While there is no dearth of information floating about the Web, there is precious little description thereof. The W3C's [Metadata Activity Statement](http://www.w3.org/Metadata/Activity) has this to say on the subject:
-
-> The possible uses of the Web seem endless, but there the technology is missing a crucial piece. Missing is a part of the Web which contains information about information - labeling, cataloging and descriptive information structured in such a way that allows Web pages to be properly searched and processed in particular by computer.
-
-[RDF](http://www.w3.org/TR/REC-rdf-syntax) allows for representation of rich metadata relationships beyond what is possible with earlier flat-structured RSS. The existing RDF base in RSS 0.9 was the reason for choosing to build on the earlier version of RSS; attempting to re-introduce RDF into RSS version 0.91 proved a "putting the toothpaste back into the tube" proposition.
-
-### <a name="s4.5">4.5 Syndication</a>
-
-Syndication is here defined as making data available online for retrieval and further transmission, aggregation, or online publication. The specifics of the various intricacies of syndication systems (free vs. subscription, push vs. pull, etc.) is beyond the scope of this specification.
-
-## <a name="s5">5\. Core Syntax</a>
-
-The core of RSS 1.0 is built upon [RSS 0.9](http://my.netscape.com/publish/help/quickstart.html). RSS 1.0's focus is on extensibility through XML-namespaces and RDF whilst maintaining backward compatibility.
-
-_Backward Compatibility with RSS 0.9_
-Backward compatibility is accomplished by the assumption and stipulation that basic RSS parsers, modules, and libraries ignore what they weren't designed to understand:
-
-1.  Attributes; RSS 0.9 has no attributes outside of the RDF namespace declarations.
-
-2.  Element members of modularized extensions residing outside the default namespace.
-
-3.  Ad-hoc elements that don't interfere with the overall structure of the RSS 0.9 document.
-
-_Extensibility via XML Namespace-Based Modularization_
-RSS 1.0 is extensible through XML-namespace based modules. While ad hoc extensibility is of course encouraged, it is hoped that a core set of agreed-upon modules covering such functionality as taxonomy, aggregation, Dublin Core, etc will emerge. See the [Modules](#s6) section below, as well as the registry of core [RSS 1.0 Modules](http://purl.org/rss/1.0/modules/).
-
-One restriction imposed on sub-elements of top-level channel, image, item, and textinput elements [[5.3 <channel>](#s5.3), [5.4 <image>](#s5.4), [5.5 <item>](#s5.5), [5.6 <textinput>](#s5.6)] is that these elements may not contain repeating sub-elements (e.g. `<item><dc:subject /><dc:subject /></item>`). This proposal only constrains the immediate sub-elements. Any further depth (of rich content or repeated elements) is already well-defined using RDF syntax.
-
-_RDF_
-RSS 1.0 builds on the fledgling RDF framework found in RSS 0.9 (and lost in RSS 0.91) via the following minimal additions:
-
-*   Each second-level element (channel, image, item, and textinput) must include an _`rdf:about`_ attribute [5.3](#s5.3), [5.4](#s5.4), [5.5](#s5.5), [5.6](#s5.6) ].
-
-*   A channel-level RDF table of contents associating the image, items, and textinput with the channel at hand: [[5.3.4 <image>](#s5.3.4), [5.3.5 <items>](#s5.3.5), [5.3.6 <textinput>](#s5.3.6)]
-
-In order to keep the RDF and plain XML views of RSS 1.0 in synch as much as possible, RSS 1.0 only supports usage of typed-element RDF syntax _in the core elements_.
-
-<a name="s5_mimetype">_Mime Type_</a>
-The current mime-type recommendation for an RSS 1.0 document is application/xml. However, work is currently being done to register a mime-type for RDF (and possibly RSS). The RDF (or preferably RSS) mime-type should be used once it has been registered.
-
-<a name="s5_fileextension">_File Extension_</a>
-A specific file-extension for an RSS 1.0 document is not required. Either `.rdf` or `.xml` is recommended, the former being preferred.
-
-<a name="s5_encoding">_Encoding_</a>
-While RSS 0.9 supported only ASCII encoding, RSS 1.0 assumes UTF-8\. Using US-ASCII (i.e. encoding all characters over 127 as &#nnn;) is conformant with UTF-8 (and ISO-8859-1, HTTP's default header encoding).
-
-_URLs_
-As a measure to assure backward compatibility with RSS 0.9, only the following schemes are acceptable in url and link elements: http:, https:, ftp:. mailto: is acceptable in the textinput's link element only.
-
-_Entities:_
-XML reserves certain characters for markup. In order to include these in an RSS document, they must be replaced by their entity reference:
-
-*   `<` becomes `&lt;`
-*   `>` becomes `&gt;`
-*   `&` becomes `&amp;`
-
-The following two entity references are also recognized by conforming XML parsers. While common, their use is optional. They are, however, required when including a quote character in a string quoted using the same character; e.g. ""Hello," she said" should be encoded as "&quot;Hello,&quot; she said".
-
-*   `'` becomes `&apos;`
-*   `"` becomes `&quot;`
-
-Note: Since RSS 1.0 does not require a DTD, be sure to include inline declarations of entities used aside from the aforementioned five. The following DTD fragments are very useful as a source of HTML-compatible entities.
-
-*   [http://www.w3.org/TR/xhtml1/DTD/xhtml-special.ent](http://www.w3.org/TR/xhtml1/DTD/xhtml-special.ent)
-*   [http://www.w3.org/TR/xhtml1/DTD/xhtml-symbol.ent](http://www.w3.org/TR/xhtml1/DTD/xhtml-symbol.ent)
-*   [http://www.w3.org/TR/xhtml1/DTD/xhtml-lat1.ent](http://www.w3.org/TR/xhtml1/DTD/xhtml-lat1.ent)
-
-Usage example:
-
-<pre><?xml version="1.0"?>
-
-<!DOCTYPE rdf:RDF [
-<!ENTITY % HTMLlat1 PUBLIC
- "-//W3C//ENTITIES Latin 1 for XHTML//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml-lat1.ent">
-%HTMLlat1;
-]>
-
-<rdf:RDF
- xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
- xmlns="http://purl.org/rss/1.0/"
->
-
-...</pre>
-
-_Content Length:_
-While RSS 1.0 leaves acceptable content length for elements such as title, link, and description to the application, RSS 0.9's maximum character lengths are deprecated to a status of suggested good practice for strict adherence to backward compatibility.
-
-_Notation:_
 In the following core element descriptions, the following notation is used:
 
-*   `{something}` is simply a placeholder for a URI, value, etc.
-*   While, in model descriptions a DTD-like syntax is used, this is for presentation purposes only and does _not_ imply order. Element order is not important.
-*   In Model descriptions, `?` signifies that an element or attribute is optional.
-*   In Model descriptions, `+` means "one or more" instances of this element or attribute is allowed.
-*   In Model descriptions, `*` means "zero or more" instances of this element or attribute is allowed.
+* `{something}` is simply a placeholder for a URI, value, etc.
+* While, in model descriptions a DTD-like syntax is used, this is for presentation purposes only and
+  does _not_ imply order. Element order is not important.
+* In Model descriptions, `?` signifies that an element or attribute is optional.
+* In Model descriptions, `+` means "one or more" instances of this element or attribute is allowed.
+* In Model descriptions, `*` means "zero or more" instances of this element or attribute is allowed.
 
-### <a name="s5.1">5.1 <?xml version="1.0"?></a>
+### 5.1 `<?xml version="1.0"?>`
 
-As an XML application, an RSS document is not required to begin with an XML declaration. As a best practice suggestion and to further ensure backward compatibility with RSS 0.9 (the specification for 0.9 required it), this specification recommends doing so.
+As an XML application, an RSS document is not required to begin with an XML declaration. As a best
+practice suggestion and to further ensure backward compatibility with RSS 0.9 (the specification for
+0.9 required it), this specification recommends doing so.
 
-_Syntax:_ <?xml version="1.0"?>
-_Requirement:_ Optional (unless specifying encoding)
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<?xml version="1.0"?>` |
+| Requirement: | Optional (unless specifying encoding) |
 
-### <a name="s5.2">5.2 <rdf:RDF></a>
+### 5.2 `<rdf:RDF>`
 
-The outermost level in every RSS 1.0 compliant document is the RDF element. The opening RDF tag assocaties the rdf: namespace prefix with the RDF syntax schema and establishes the RSS 1.0 schema as the default namespace for the document.
+The outermost level in every RSS 1.0 compliant document is the RDF element. The opening RDF tag
+assocaties the `rdf:` namespace prefix with the RDF syntax schema and establishes the RSS 1.0 schema
+as the default namespace for the document.
 
-While any valid namespace prefix may be used, document creators are advised to consider "rdf:" normative. Those wishing to be strictly backward-compatible with RSS 0.9 must use "rdf:".
+While any valid namespace prefix may be used, document creators are advised to consider `rdf:`
+normative. Those wishing to be strictly backward-compatible with RSS 0.9 must use `rdf:`.
 
-_Syntax:_ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/">
-_Requirement:_ Required exactly as shown, aside from any additional namespace declarations
-_Model:_ (channel, image?, item+, textinput?)
+| Topic | Example |
+| ----- | ------- |
+| Syntax: | `<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/">` |
+| Requirement: | Required exactly as shown, aside from any additional namespace declarations. |
+| Model: | (`channel`, `image?`, `item+`, `textinput?`) |
 
-### <a name="s5.3">5.3 <channel></a>
+### 5.3 `<channel>`
 
 The channel element contains metadata describing the channel itself, including a title, brief description, and URL link to the described resource (the channel provider's home page, for instance). The {resource} URL of the channel element's rdf:about attribute must be unique with respect to any other rdf:about attributes in the RSS document and is a URI which identifies the channel. Most commonly, this is either the URL of the homepage being described or a URL where the RSS file can be found.
 
@@ -401,7 +419,7 @@ _Example:_
 
   </channel></pre>
 
-### <a name="s5.3.1">5.3.1 <title></a>
+### 5.3.1 `<title>`
 
 A descriptive title for the channel.
 
@@ -410,7 +428,7 @@ _Requirement:_ Required
 _Model:_ (#PCDATA)
 _(Suggested) Maximum Length:_ 40 (characters)
 
-### <a name="s5.3.2">5.3.2 <link></a>
+### 5.3.2 `<link>`
 
 The URL to which an HTML rendering of the channel title will link, commonly the parent site's home or news page.
 
@@ -419,7 +437,7 @@ _Requirement:_ Required
 _Model:_ (#PCDATA)
 _(Suggested) Maximum Length:_ 500
 
-### <a name="s5.3.3">5.3.3 <description></a>
+### 5.3.3 `<description>`
 
 A brief description of the channel's content, function, source, etc.
 
@@ -428,7 +446,7 @@ _Requirement:_ Required
 _Model:_ (#PCDATA)
 _(Suggested) Maximum Length:_ 500
 
-### <a name="s5.3.4">5.3.4 <image></a>
+### 5.3.4 `<image>`
 
 Establishes an RDF association between the optional image element [[5.4](#s5.4)] and this particular RSS channel. The rdf:resource's {image_uri} must be the same as the image element's rdf:about {image_uri}.
 
@@ -436,7 +454,7 @@ _Syntax:_ <image rdf:resource="{image_uri}" />
 _Requirement:_ Required only if image element present
 _Model:_ Empty
 
-### <a name="s5.3.5">5.3.5 <items></a>
+### 5.3.5 `<items>`
 
 An RDF table of contents, associating the document's items [[5.5](#s5.5)] with this particular RSS channel. Each item's rdf:resource {item_uri} must be the same as the associated item element's rdf:about {item_uri}.
 
@@ -447,7 +465,7 @@ Note that items appearing in the document but not as members of the channel leve
 _Syntax:_ <items><rdf:Seq><rdf:li resource="{item_uri}" /> ... </rdf:Seq></items>
 _Requirement:_ Required
 
-### <a name="s5.3.6">5.3.6 <textinput></a>
+### 5.3.6 `<textinput>`
 
 Establishes an RDF association between the optional textinput element [[5.6](#s5.6)] and this particular RSS channel. The {textinput_uri} rdf:resource must be the same as the textinput element's rdf:about {textinput_uri}.
 
@@ -455,7 +473,7 @@ _Syntax:_ <textinput rdf:resource="{textinput_uri}" />
 _Requirement:_ Required only if texinput element present
 _Model:_ Empty
 
-### <a name="s5.4">5.4 <image></a>
+### 5.4 `<image>`
 
 An image to be associated with an HTML rendering of the channel. This image should be of a format supported by the majority of Web browsers. While the later 0.91 specification allowed for a width of 1-144 and height of 1-400, convention (and the 0.9 specification) dictate 88x31.
 
@@ -471,7 +489,7 @@ _Example:_
     <url>http://xml.com/universal/images/xml_tiny.gif</url>
   </image></pre>
 
-### <a name="s5.4.1">5.4.1 <title></a>
+### 5.4.1 `<title>`
 
 The alternative text ("alt" attribute) associated with the channel's image tag when rendered as HTML.
 
@@ -480,7 +498,7 @@ _Requirement:_ Required if the image element is present
 _Model:_ (#PCDATA)
 _(Suggested) Maximum Length:_ 40
 
-### <a name="s5.4.2">5.4.2 <url></a>
+### 5.4.2 `<url>`
 
 The URL of the image to used in the "src" attribute of the channel's image tag when rendered as HTML.
 
@@ -489,7 +507,7 @@ _Requirement:_ Required if the image element is present
 _Model:_ (#PCDATA)
 _(Suggested) Maximum Length:_ 500
 
-### <a name="s5.4.3">5.4.3 <link></a>
+### 5.4.3 `<link>`
 
 The URL to which an HTML rendering of the channel image will link. This, as with the channel's title link, is commonly the parent site's home or news page.
 
@@ -499,7 +517,7 @@ _Model:_ (#PCDATA)
 _Member of:_ image
 _(Suggested) Maximum Length:_ 500
 
-### <a name="s5.5">5.5 <item></a>
+### 5.5 `<item>`
 
 While commonly a news headline, with RSS 1.0's modular extensibility, this can be just about anything: discussion posting, job listing, software patch -- any object with a URI. There may be a minimum of one item per RSS document. While RSS 1.0 does not enforce an upper limit, for backward compatibility with RSS 0.9 and 0.91, a maximum of fifteen items is recommended.
 
@@ -522,7 +540,7 @@ _Example:_
     </description>
   </item></pre>
 
-### <a name="s5.5.1">5.5.1 <title></a>
+### 5.5.1 `<title>`
 
 The item's title.
 
@@ -531,7 +549,7 @@ _Requirement:_ Required
 _Model:_ (#PCDATA)
 _(Suggested) Maximum Length:_ 100
 
-### <a name="s5.5.2">5.5.2 <link></a>
+### 5.5.2 `<link>`
 
 The item's URL.
 
@@ -540,7 +558,7 @@ _Requirement:_ Required
 _Model:_ (#PCDATA)
 _(Suggested) Maximum Length:_ 500
 
-### <a name="s5.5.3">5.5.3 <description></a>
+### 5.5.3 `<description>`
 
 A brief description/abstract of the item.
 
@@ -549,7 +567,7 @@ _Requirement:_ Optional
 _Model:_ (#PCDATA)
 _(Suggested) Maximum Length:_ 500
 
-### <a name="s5.6">5.6 <textinput></a>
+### 5.6 `<textinput>`
 
 The textinput element affords a method for submitting form data to an arbitrary URL -- usually located at the parent website. The form processor at the receiving end only is assumed to handle the HTTP GET method.
 
@@ -570,7 +588,7 @@ _Example:_
     <link>http://search.xml.com</link>
   </textinput></pre>
 
-### <a name="s5.6.1">5.6.1 <title></a>
+### 5.6.1 `<title>`
 
 A descriptive title for the textinput field. For example: "Subscribe" or "Search!"
 
@@ -580,7 +598,7 @@ _Requirement:_ Required if textinput
 _Model:_ (#PCDATA)
 _(Suggested) Maximum Length:_ 40
 
-### <a name="s5.6.2">5.6.2 <description></a>
+### 5.6.2 `<description>`
 
 A brief description of the textinput field's purpose. For example: "Subscribe to our newsletter for..." or "Search our site's archive of..."
 
@@ -589,7 +607,7 @@ _Requirement:_ Required if textinput
 _Model:_ (#PCDATA)
 _(Suggested) Maximum Length:_ 100
 
-### <a name="s5.6.3">5.6.3 <name></a>
+### 5.6.3 `<name>`
 
 The text input field's (variable) name.
 
@@ -598,7 +616,7 @@ _Requirement:_ Required if textinput
 _Model:_ (#PCDATA)
 _(Suggested) Maximum Length:_ 500
 
-### <a name="s5.6.4">5.6.4 <link></a>
+### 5.6.4 `<link>`
 
 The URL to which a textinput submission will be directed (using GET).
 
@@ -608,7 +626,7 @@ _Requirement:_ Required if textinput
 _Model:_ (#PCDATA)
 _(Suggested) Maximum Length:_ 500
 
-## <a name="s6">6\. Modules</a>
+## 6\. Modules
 
 Namespace-based modularization affords RSS 1.0 compartmentalized extensibility.
 
@@ -618,9 +636,9 @@ Refer to [RSS 1.0 Modules](http://purl.org/rss/1.0/modules/) for module creation
 
 Some examples of module usage may be found in the [Examples](#s7) section below.
 
-## <a name="s7">7\. Examples</a>
+## 7\. Examples
 
-<a name="s7_1.0"></a>A basic RSS 1.0 (0.9-like) document, making use of only the core RSS 1.0 element set.
+A basic RSS 1.0 (0.9-like) document, making use of only the core RSS 1.0 element set.
 
 <pre><?xml version="1.0"?>
 
@@ -685,7 +703,7 @@ Some examples of module usage may be found in the [Examples](#s7) section below.
 
 </rdf:RDF></pre>
 
-<a name="s7_1.0w_modules"></a>An RSS 1.0 document pulling in elements from various modules (highlighted in different colours). Note: the modules in this example are for illustrative purposes only; refer to [RSS 1.0 Modules](http://purl.org/rss/1.0/modules/) for consummate module information.
+An RSS 1.0 document pulling in elements from various modules (highlighted in different colours). Note: the modules in this example are for illustrative purposes only; refer to [RSS 1.0 Modules](http://purl.org/rss/1.0/modules/) for consummate module information.
 
 <pre><?xml version="1.0" encoding="utf-8"?> 
 
@@ -755,7 +773,7 @@ Some examples of module usage may be found in the [Examples](#s7) section below.
 
 </rdf:RDF></pre>
 
-## <a name="s8">8\. Resources</a>
+## 8\. Resources
 
 *   Background
     *   ["RSS: Lightweight Web Syndication"](http://www.xml.com/pub/2000/07/17/syndication/rss.html)
@@ -786,7 +804,7 @@ Some examples of module usage may be found in the [Examples](#s7) section below.
     *   [[Syndication] Mailing List](http://www.egroups.com/group/syndication)
     *   [[Alchemy] Mailing List](http://www.topica.com/lists/alchemy/read)
 
-## <a name="s9">9\. Acknowledgements</a>
+## 9\. Acknowledgements
 
 *   The members of the [[RSS-DEV]](http://purl.org/rss/1.0/mailinglist/), [[Syndication]](http://www.egroups.com/group/syndication) and [[RSS]](http://www.oreillynet.com/pub/a/rss/rss-ml.html) mailing lists for all their continued discussion and input
 *   The members of the [My Netscape Network](http://my.netscape.com/publish/help/mnn20/quickstart.html) "Brooklyn" team for RSS 0.9 and 0.91 (Eckart Walther, Jeff Treuhaft, Wade Hennesey, Rafael Cedano, Bill Turpin, Dan Libby, and Mike Homer)
