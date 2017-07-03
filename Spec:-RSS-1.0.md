@@ -62,8 +62,9 @@ does not extend to the RSS format itself.
 ## 1. Introduction
 
 RDF Site Summary (RSS) is a lightweight multipurpose extensible metadata description and syndication
-format. RSS is an XML application, conforming to the W3C's [RDF](http://www.w3.org/TR/REC-rdf-
-syntax/) Specification. RSS is extensible via XML-namespace and/or RDF based modularization.
+format. RSS is an XML application, conforming to the W3C's 
+[RDF](http://www.w3.org/TR/REC-rdf-syntax/) Specification. RSS is extensible via XML-namespace 
+and/or RDF based modularization.
 
 An RSS summary, at a minimum, is a document describing a "channel" consisting of URL-retrievable
 items. Each item consists of a title, link, and brief description. While items have traditionally
