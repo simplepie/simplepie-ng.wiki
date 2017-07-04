@@ -2,6 +2,25 @@
 
 _Update: v2.01, 2002-10-04_
 
+## Table of Contents
+
+* [Authors](#authors)
+* [Version](#version)
+* [Status](#status)
+* [Rights](#rights)
+* [Description](#description)
+* [Namespace Declarations](#namespace-declarations)
+* [Updated Syntax](#updated-syntax)
+  * [&lt;content:encoded&gt;](#contentencoded)
+  * [Example](#example)
+* [Original Syntax](#original-syntax)
+  * [&lt;content:items&gt;](#contentitems)
+  * [&lt;content:item&gt;](#contentitem)
+  * [&lt;content:format&gt;](#contentformat)
+  * [rdf:value](#rdfvalue)
+  * [&lt;content:encoding&gt;](#contentencoding)
+  * [Example](#example-1)
+
 ## Authors
 
 * [Gabe Beged-Dov](mailto:begeddov@jfinity.com), [JFinity Systems LLC](http://www.jfinity.com)
