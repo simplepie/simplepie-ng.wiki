@@ -9,6 +9,7 @@ These are local copies of relevant specifications. They have all been _lightly_ 
 
 ## Extension Specifications
 
+* [[Spec: GeoRSS (Simple)]]
 * [[Spec: iTunes Podcast RSS]]
 * [[Spec: RSS 1.0 Content Modules]]
 * [[Spec: W3C WGS84 Geo]]
