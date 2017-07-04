@@ -144,9 +144,7 @@ Content constructs MAY have a "mode" attribute, whose value indicates the method
 content. When present, this attribute's value MUST be listed below. If not present, its value MUST
 be considered to be "xml".
 
-----
-MARK
-----
+----MARK----
 
 <dl>
 
