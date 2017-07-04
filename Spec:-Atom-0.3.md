@@ -12,7 +12,7 @@ syndication format.
 This draft is made available for historical purposes only; DO NOT implement it or ship products
 conforming to it. This work has migrated to the [ATOMPUB Working
 Group](http://web.archive.org/web/20060811235523/http://www.ietf.org/html.charters/atompub-charter.html) 
-in the IETF; see [RFC 4287](http://tools.ietf.org/html/rfc4287).
+in the IETF; see [RFC4287](http://tools.ietf.org/html/rfc4287).
 
 Sections called out \[\[like this]] indicate editorial notes that should be removed before final
 publication.
@@ -61,7 +61,7 @@ A minimal, single-entry Atom feed serialized as XML 1.0:
 
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT",
 "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in
-[RFC2119]().
+[RFC2119](https://tools.ietf.org/html/rfc2119).
 
 This specification uses XML Namespaces ([W3C.REC-xml-names-19990114]()) to uniquely identify XML elements and attribute names. It uses the following
 namespace prefixes for the indicated namespace URIs;
@@ -87,7 +87,7 @@ referring to a set of one or more Character Information Items.
 
 ## Atom Documents
 
-An Atom document is an XML document whose document element is the atom:feed element, as described 
+An Atom document is an XML document whose document element is the `atom:feed` element, as described 
 below.
 
 Atom is specified in terms of the XML Infoset, and therefore may be serialized in a variety of 
@@ -113,7 +113,7 @@ XML Base processing.
 
 Any element MAY have an xml:lang attribute whose content indicates the default natural language of
 the element's content. The content of this attribute element MUST be a registered language tag
-[[RFC3066]](#RFC3066 "Tags for the Identification of Languages"). When determining element content's
+([RFC3066](https://tools.ietf.org/html/rfc3066)). When determining element content's
 natural language, the first xml:lang attribute encountered in that element's ancestors MUST be used.
 
 \[\[extensibility]]
@@ -132,16 +132,16 @@ A Content construct is an element with arbitrary child content, whose properties
 
 #### `type` Attribute
 
-Content constructs MAY have a "type" attribute, whose value indicates the media type of the content.
-When present, this attribute's value MUST be a registered media type [[RFC2045]](#RFC2045
-"Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies"). If not
-present, its value MUST be considered to be "text/plain".
+Content constructs MAY have a `type` attribute, whose value indicates the media type of the content.
+When present, this attribute's value MUST be a registered media type
+([RFC2045](https://tools.ietf.org/html/rfc2045)). If not present, its value MUST be considered to be
+`text/plain`.
 
 #### `mode` Attribute
 
-Content constructs MAY have a "mode" attribute, whose value indicates the method used to encode the
+Content constructs MAY have a `mode` attribute, whose value indicates the method used to encode the
 content. When present, this attribute's value MUST be listed below. If not present, its value MUST
-be considered to be "xml".
+be considered to be `xml`.
 
 ----MARK----
 
@@ -157,7 +157,7 @@ be considered to be "xml".
 
 <dt style="margin-top: .5em">"base64":</dt>
 
-<dd>A mode attribute with the value "base64" indicates that the element's content is base64-encoded [[RFC2045]](#RFC2045 "Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies"). Processors MUST decode the element's content before considering it as content of the the indicated media type.</dd>
+<dd>A mode attribute with the value "base64" indicates that the element's content is base64-encoded [[RFC2045](https://tools.ietf.org/html/rfc2045)](#RFC2045 "Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies"). Processors MUST decode the element's content before considering it as content of the the indicated media type.</dd>
 
 </dl>
 
@@ -171,13 +171,13 @@ The "atom:name" element's content conveys a human-readable name for the author. 
 
 ###   "atom:url" Element
 
-The "atom:url" element's content conveys a URI associated with the author. Person constructs MAY contain an atom:url element, but MUST NOT contain more than one. The content of atom:url in a Person construct MUST be a URI [[RFC2396]](#RFC2396 "Uniform Resource Identifiers (URI): Generic Syntax").
+The "atom:url" element's content conveys a URI associated with the author. Person constructs MAY contain an atom:url element, but MUST NOT contain more than one. The content of atom:url in a Person construct MUST be a URI [[RFC2396](https://tools.ietf.org/html/rfc2396)](#RFC2396 "Uniform Resource Identifiers (URI): Generic Syntax").
 
 xml:base [[W3C.REC-xmlbase-20010627]](#W3C.REC-xmlbase-20010627 "XML Base") processing MUST be applied to the atom:url element.
 
 ###   "atom:email" Element
 
-The "atom:email" element's content conveys an e-mail address associated with the Person construct. Person constructs MAY contain an atom:email element, but MUST NOT contain more than one. Its content MUST be an e-mail address [[RFC2822]](#RFC2822 "Internet Message Format").
+The "atom:email" element's content conveys an e-mail address associated with the Person construct. Person constructs MAY contain an atom:email element, but MUST NOT contain more than one. Its content MUST be an e-mail address [[RFC2822](https://tools.ietf.org/html/rfc2822)](#RFC2822 "Internet Message Format").
 
 Ordering of the element children of Person constructs MUST NOT be considered significant.
 
@@ -197,11 +197,11 @@ The "rel" attribute indicates the type of relationship that the link represents.
 
 The "type" attribute indicates an advisory media type; it MAY be used as a hint to determine the type of the representation which should be returned when the URI in the href attribute is dereferenced. Note that the type attribute does not override the actual media type returned with the representation.
 
-Link constructs MUST have a type attribute, whose value MUST be a registered media type [[RFC2045]](#RFC2045 "Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies").
+Link constructs MUST have a type attribute, whose value MUST be a registered media type [[RFC2045](https://tools.ietf.org/html/rfc2045)](#RFC2045 "Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies").
 
 ###   "href" Attribute
 
-The "href" attribute contains the link's URI. Link constructs MUST have a href attribute, whose value MUST be a URI [[RFC2396]](#RFC2396 "Uniform Resource Identifiers (URI): Generic Syntax").
+The "href" attribute contains the link's URI. Link constructs MUST have a href attribute, whose value MUST be a URI [[RFC2396](https://tools.ietf.org/html/rfc2396)](#RFC2396 "Uniform Resource Identifiers (URI): Generic Syntax").
 
 xml:base [[W3C.REC-xmlbase-20010627]](#W3C.REC-xmlbase-20010627 "XML Base") processing MUST be applied to the atom:url element.
 
@@ -229,7 +229,7 @@ The version identifier for this specification is "0.3".
 
 ##   "xml:lang" Attribute
 
-atom:feed elements SHOULD have an "xml:lang" attribute whose content indicates the default natural language of the feed. The content of this attribute element MUST be a registered language tag [[RFC3066]](#RFC3066 "Tags for the Identification of Languages").
+atom:feed elements SHOULD have an "xml:lang" attribute whose content indicates the default natural language of the feed. The content of this attribute element MUST be a registered language tag [[RFC3066](https://tools.ietf.org/html/rfc3066)](#RFC3066 "Tags for the Identification of Languages").
 
 ##   "atom:title" Element
 
@@ -413,7 +413,7 @@ The Atom format, when serialized as XML 1.0, can be identified with the followin
 
 <dt style="margin-top: .5em">"charset":</dt>
 
-<dd>This parameter has identical semantics to the charset parameter of the "application/xml" media type as specified in RFC 3023 [[RFC3023]](#RFC3023 "XML Media Types"). [[RFC3023]](#RFC3023 "XML Media Types").</dd>
+<dd>This parameter has identical semantics to the charset parameter of the "application/xml" media type as specified in RFC 3023 [[RFC3023](https://tools.ietf.org/html/rfc3023)](#RFC3023 "XML Media Types"). [[RFC3023](https://tools.ietf.org/html/rfc3023)](#RFC3023 "XML Media Types").</dd>
 
 </dl>
 
@@ -421,13 +421,13 @@ The Atom format, when serialized as XML 1.0, can be identified with the followin
 
 <dt style="margin-top: .5em">Encoding considerations:</dt>
 
-<dd>Identical to those of "application/xml" as described in RFC 3023 [[RFC3023]](#RFC3023 "XML Media Types"), section 3.2.</dd>
+<dd>Identical to those of "application/xml" as described in RFC 3023 [[RFC3023](https://tools.ietf.org/html/rfc3023)](#RFC3023 "XML Media Types"), section 3.2.</dd>
 
 <dt style="margin-top: .5em">Security considerations:</dt>
 
 <dd>As defined in this specification. [[update upon publication]]</dd>
 
-<dd>In addition, as this media type uses the "+xml" convention, it shares the same security considerations as described in RFC 3023 [[RFC3023]](#RFC3023 "XML Media Types"), section 10.</dd>
+<dd>In addition, as this media type uses the "+xml" convention, it shares the same security considerations as described in RFC 3023 [[RFC3023](https://tools.ietf.org/html/rfc3023)](#RFC3023 "XML Media Types"), section 10.</dd>
 
 <dt style="margin-top: .5em">Interoperability considerations:</dt>
 
@@ -451,7 +451,7 @@ Additional information:
 
 <dt style="margin-top: .5em">Magic number(s):</dt>
 
-<dd>As specified for "application/xml" in RFC 3023 [[RFC3023]](#RFC3023 "XML Media Types"), section 3.2.</dd>
+<dd>As specified for "application/xml" in RFC 3023 [[RFC3023](https://tools.ietf.org/html/rfc3023)](#RFC3023 "XML Media Types"), section 3.2.</dd>
 
 <dt style="margin-top: .5em">File extension:</dt>
 
@@ -459,11 +459,11 @@ Additional information:
 
 <dt style="margin-top: .5em">Fragment identifiers:</dt>
 
-<dd>As specified for "application/xml" in RFC 3023 [[RFC3023]](#RFC3023 "XML Media Types"), section 5.</dd>
+<dd>As specified for "application/xml" in RFC 3023 [[RFC3023](https://tools.ietf.org/html/rfc3023)](#RFC3023 "XML Media Types"), section 5.</dd>
 
 <dt style="margin-top: .5em">Base URI:</dt>
 
-<dd>As specified in RFC 3023 [[RFC3023]](#RFC3023 "XML Media Types"), section 6.</dd>
+<dd>As specified in RFC 3023 [[RFC3023](https://tools.ietf.org/html/rfc3023)](#RFC3023 "XML Media Types"), section 6.</dd>
 
 <dt style="margin-top: .5em">Macintosh File Type code:</dt>
 
@@ -497,12 +497,12 @@ Additional information:
 
 # <a name="rfc.references">References</a>
 
-| **<a name="RFC2045">[RFC2045]</a>** | [Freed, N.](http://web.archive.org/web/20060811235523/mailto:ned@innosoft.com "Innosoft International, Inc.") and [Borenstein, N.S.](http://web.archive.org/web/20060811235523/mailto:nsb@nsb.fv.com "First Virtual Holdings"), "[Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc2045.txt)", RFC 2045, November 1996. |
-| **<a name="RFC2119">[RFC2119]</a>** | [Bradner, S.](http://web.archive.org/web/20060811235523/mailto:sob@harvard.edu "Harvard University"), "[Key words for use in RFCs to Indicate Requirement Levels](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc2119.txt)", BCP 14, RFC 2119, March 1997. |
-| **<a name="RFC2396">[RFC2396]</a>** | [Berners-Lee, T.](http://web.archive.org/web/20060811235523/mailto:timbl@w3.org "World Wide Web Consortium"), [Fielding, R.T.](http://web.archive.org/web/20060811235523/mailto:fielding@ics.uci.edu "Department of Information and Computer Science") and [Masinter, L.](http://web.archive.org/web/20060811235523/mailto:masinter@parc.xerox.com "Xerox PARC"), "[Uniform Resource Identifiers (URI): Generic Syntax](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc2396.txt)", RFC 2396, August 1998. |
-| **<a name="RFC2822">[RFC2822]</a>** | Resnick, P., "[Internet Message Format](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc2822.txt)", RFC 2822, April 2001. |
-| **<a name="RFC3023">[RFC3023]</a>** | Murata, M., St. Laurent, S. and Kohn, D., "[XML Media Types](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc3023.txt)", RFC 3023, January 2001. |
-| **<a name="RFC3066">[RFC3066]</a>** | Alvestrand, H., "[Tags for the Identification of Languages](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc3066.txt)", BCP 47, RFC 3066, January 2001. |
+| **<a name="RFC2045">[RFC2045](https://tools.ietf.org/html/rfc2045)</a>** | [Freed, N.](http://web.archive.org/web/20060811235523/mailto:ned@innosoft.com "Innosoft International, Inc.") and [Borenstein, N.S.](http://web.archive.org/web/20060811235523/mailto:nsb@nsb.fv.com "First Virtual Holdings"), "[Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies](http://web.archive.org/web/20060811235523/)", RFC 2045, November 1996. |
+| **<a name="RFC2119">[RFC2119](https://tools.ietf.org/html/rfc2119)</a>** | [Bradner, S.](http://web.archive.org/web/20060811235523/mailto:sob@harvard.edu "Harvard University"), "[Key words for use in RFCs to Indicate Requirement Levels](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc2119.txt)", BCP 14, RFC 2119, March 1997. |
+| **<a name="RFC2396">[RFC2396](https://tools.ietf.org/html/rfc2396)</a>** | [Berners-Lee, T.](http://web.archive.org/web/20060811235523/mailto:timbl@w3.org "World Wide Web Consortium"), [Fielding, R.T.](http://web.archive.org/web/20060811235523/mailto:fielding@ics.uci.edu "Department of Information and Computer Science") and [Masinter, L.](http://web.archive.org/web/20060811235523/mailto:masinter@parc.xerox.com "Xerox PARC"), "[Uniform Resource Identifiers (URI): Generic Syntax](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc2396.txt)", RFC 2396, August 1998. |
+| **<a name="RFC2822">[RFC2822](https://tools.ietf.org/html/rfc2822)</a>** | Resnick, P., "[Internet Message Format](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc2822.txt)", RFC 2822, April 2001. |
+| **<a name="RFC3023">[RFC3023](https://tools.ietf.org/html/rfc3023)</a>** | Murata, M., St. Laurent, S. and Kohn, D., "[XML Media Types](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc3023.txt)", RFC 3023, January 2001. |
+| **<a name="RFC3066">[RFC3066](https://tools.ietf.org/html/rfc3066)</a>** | Alvestrand, H., "[Tags for the Identification of Languages](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc3066.txt)", BCP 47, RFC 3066, January 2001. |
 | **<a name="W3C.NOTE-datetime-19980827">[W3C.NOTE-datetime-19980827]</a>** | Wolf, M and Wicksteed, C, "Date and Time Formats", W3C NOTE NOTE-datetime-19980827, August 1998. |
 | **<a name="W3C.REC-xml-infoset-20011024">[W3C.REC-xml-infoset-20011024]</a>** | Cowan, J and Tobin, R, "XML Information Set", W3C REC REC-xml-infoset-20011024, October 2001. |
 | **<a name="W3C.REC-xml-names-19990114">[W3C.REC-xml-names-19990114]</a>** | Bray, T, Hollander, D and Layman, A, "Namespaces in XML", W3C REC REC-xml-names-19990114, January 1999. |
