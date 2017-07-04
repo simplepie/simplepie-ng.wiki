@@ -2,6 +2,24 @@
 
 _Updated: ???_
 
+## Table of Contents
+
+* [Abstract](#abstract)
+* [Concepts](#concepts)
+  * [Point](#point)
+  * [Line](#line)
+  * [Polygon](#polygon)
+  * [Box](#box)
+* [Examples](#examples)
+  * [Boat trip/hike (Atom)](#boat-triphike-atom)
+  * [Calendar of events (Atom)](#calendar-of-events-atom)
+  * [Coordinate Reference System Usage](#coordinate-reference-system-usage)
+    * [3D decimal degrees CRS example](#3d-decimal-degrees-crs-example)
+    * [Stateplane CRS example](#stateplane-crs-example)
+* [GML profile and application schema for GeoRSS](#gml-profile-and-application-schema-for-georss)
+  * [GML Profile](#gml-profile)
+  * [GeoRSS Application Schema](#georss-application-schema)
+
 ## Abstract
 
 > Geography Markup Language (GML) is an XML grammar written in XML Schema for the modeling,
