@@ -9,6 +9,7 @@ These are local copies of relevant specifications. They have all been _lightly_ 
 
 ## Extension Specifications
 
+* [[Spec: Creative Commons Module]]
 * [[Spec: GeoRSS (GML)]]
 * [[Spec: GeoRSS (Simple)]]
 * [[Spec: iTunes Podcast RSS]]
