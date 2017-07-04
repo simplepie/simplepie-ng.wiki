@@ -4,209 +4,235 @@ _Update: v2.01, 2002-10-04_
 
 ## Authors
 
-<dl>
+* [Gabe Beged-Dov](mailto:begeddov@jfinity.com), [JFinity Systems LLC](http://www.jfinity.com)
+* [Aaron Swartz](mailto:me@aaronsw.com), [AaronSw.com](http://www.aaronsw.com/)
+* [Eric van der Vlist](mailto:vdv@dyomedea.com), [Dyomedea](http://www.dyomedea.com)
 
-<dt>[Gabe Beged-Dov](mailto:begeddov@jfinity.com), [JFinity Systems LLC](http://www.jfinity.com)</dt>
+## Version
 
-<dt>[Aaron Swartz](mailto:me@aaronsw.com), [AaronSw.com](http://www.aaronsw.com/)</dt>
+* DRAFT 2.01 2002-10-04 (Renamed headings - thanks, Bijan!) - [ASw](mailto:me@aaronsw.com)
+* DRAFT 2.0 2002-08-06 (Added content:encoded -- not yet approved; changed affiliation) - [AS](mailto:me@aaronsw.com)
+* 1.02 2001-04-05 (Tweaked the copyright) [as](mailto:aaron@theinfo.org)
+* 1.01 2001-3-8 (Made content:encoding more clear) [as](mailto:aaron@theinfo.org)
+* 1.0 2001-3-8 (Approved by the WG and moved to standard)
+* DRAFT 0.4 2001-2-6 (Cleaned up syntax and added encoding) [as](mailto:aaron@theinfo.org)
+* DRAFT 0.31 2000-12-26 (Updated stylesheet) [as](mailto:aaron@theinfo.org)
+* DRAFT 0.3 2000-12-13 (Removed content:stylesheet attribute; changed content:format to an rdf:resource) [as](mailto:aaron@theinfo.org)
+* DRAFT 0.2 2000-08-17 (Added content:stylesheet attribute) [as](mailto:aaron@theinfo.org)
+* DRAFT 0.1 2000-08-16
 
-<dt>[Eric van der Vlist](mailto:vdv@dyomedea.com), [Dyomedea](http://www.dyomedea.com)</dt>
+## Status
 
-</dl>
+Section one is official, [approved 2001-3-1](http://logicerror.com/rss-votes-content). Section two
+is a draft, please send feedback to [Aaron](mailto:me@aaronsw.com) or [the 
+list](mailto:rss-dev@yahoogroups.com).
 
-## <a name="version">Version</a>
+## Rights
 
-**Latest Version:** [http://purl.org/rss/1.0/modules/content/](http://purl.org/rss/1.0/modules/content/)
+Copyright (c) 2000-2002 by the Authors.
 
-<div class="version">DRAFT 2.01 2002-10-04 (Renamed headings - thanks, Bijan!) - [ASw](mailto:me@aaronsw.com)</div>
+Permission to use, copy, modify and distribute the RDF Site Summary 1.0 Content Module Specification
+and its accompanying documentation for any purpose and without fee is hereby granted in perpetuity,
+provided that the above copyright notice and this paragraph appear in all copies. The copyright
+holders make no representation about the suitability of the specification for any purpose. It is
+provided "as is" without expressed or implied warranty.
 
-<div class="version">DRAFT 2.0 2002-08-06 (Added content:encoded -- not yet approved; changed affiliation) - [AS](mailto:me@aaronsw.com)</div>
+This copyright applies to the RDF Site Summary 1.0 Content Module Specification and accompanying
+documentation and does not extend to the RSS Module's format itself.
 
-<div class="version">1.02 2001-04-05 (Tweaked the copyright) [as](mailto:aaron@theinfo.org)</div>
-
-<div class="version">1.01 2001-3-8 (Made content:encoding more clear) [as](mailto:aaron@theinfo.org)</div>
-
-<div class="version">1.0 2001-3-8 (Approved by the WG and moved to standard)</div>
-
-<div class="version">DRAFT 0.4 2001-2-6 (Cleaned up syntax and added encoding) [as](mailto:aaron@theinfo.org)</div>
-
-<div class="version">DRAFT 0.31 2000-12-26 (Updated stylesheet) [as](mailto:aaron@theinfo.org)</div>
-
-<div class="version">DRAFT 0.3 2000-12-13 (Removed content:stylesheet attribute; changed content:format to an rdf:resource) [as](mailto:aaron@theinfo.org)</div>
-
-<div class="version">DRAFT 0.2 2000-08-17 (Added content:stylesheet attribute) [as](mailto:aaron@theinfo.org)</div>
-
-<div class="version">DRAFT 0.1 2000-08-16</div>
-
-## <a name="status">Status</a>
-
-Section one is official, [approved 2001-3-1](http://logicerror.com/rss-votes-content).
-Section two is a draft, please send feedback to [Aaron](mailto:me@aaronsw.com) or [the list](mailto:rss-dev@yahoogroups.com).
-
-## <a name="rights">Rights</a>
-
-Copyright © 2000-2002 by the Authors.
-
-Permission to use, copy, modify and distribute the RDF Site Summary 1.0 Content Module Specification and its accompanying documentation for any purpose and without fee is hereby granted in perpetuity, provided that the above copyright notice and this paragraph appear in all copies. The copyright holders make no representation about the suitability of the specification for any purpose. It is provided "as is" without expressed or implied warranty.
-
-This copyright applies to the RDF Site Summary 1.0 Content Module Specification and accompanying documentation and does not extend to the RSS Module's format itself.
-
-## <a name="description">Description</a>
+## Description
 
 A module for the actual content of websites, in multiple formats.
 
-## <a name="namespaces">Namespace Declarations</a>
+## Namespace Declarations
 
-*   **xmlns:content="http://purl.org/rss/1.0/modules/content/"**
+```xml
+xmlns:content="http://purl.org/rss/1.0/modules/content/"
+```
 
 ## Updated Syntax
 
-**This section is a draft and has not yet been approved by the WG.**
+**NOTE:** This section is a draft and has not yet been approved by the WG.
 
-### content:encoded
+### `<content:encoded>`
 
 An element whose contents are the entity-encoded or CDATA-escaped version of the content of the item. Example:
 
-<pre><content:encoded><![CDATA[<p>What a <em>beautiful</em> day!</p>]]></content:encoded></pre>
+```xml
+<content:encoded><![CDATA[<p>What a <em>beautiful</em> day!</p>]]></content:encoded>
+```
 
 ### Example
 
-<pre><?xml version="1.0" encoding="utf-8"?> 
-
+```xml
+<?xml version="1.0" encoding="utf-8"?> 
 <rdf:RDF 
-  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" 
-  <span class="example-other">xmlns:content="http://purl.org/rss/1.0/modules/content/"</span>
-  xmlns="http://purl.org/rss/1.0/"
-> 
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" 
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns="http://purl.org/rss/1.0/"> 
 
-  <channel rdf:about="http://example.org/rss.rdf">
-    <title>Example Feed</title>
-    <link>http://www.example.org</link>
-    <description>Simply for the purpose of demonstration.</description>
+    <channel rdf:about="http://example.org/rss.rdf">
+        <title>Example Feed</title>
+        <link>http://www.example.org</link>
+        <description>Simply for the purpose of demonstration.</description>
 
-    <items>
-      <rdf:Seq>
-        <rdf:li resource="http://example.org/item/" />
-      </rdf:Seq>
-    </items>
+        <items>
+            <rdf:Seq>
+                <rdf:li resource="http://example.org/item/" />
+            </rdf:Seq>
+        </items>
+    </channel>
 
-  </channel>
+    <item rdf:about="http://example.org/item/">
+        <title>The Example Item</title> 
+        <link>http://example.org/item/</link>
+        <content:encoded><![CDATA[<p>What a <em>beautiful</em> day!</p>]]></content:encoded>
+    </item>
+</rdf:RDF>
+```
 
-  <item rdf:about="http://example.org/item/">
-    <title>The Example Item</title> 
-    <link>http://example.org/item/</link>
-    <span class="example-other"><content:encoded></span><![CDATA[<p>What a <em>beautiful</em> day!</p>]]><span class="example-other"></content:encoded></span>
-  </item> 
-</rdf:RDF></pre>
+## Original Syntax
 
-## <a name="syntax">Original Syntax</a>
+### `<content:items>`
 
-### content:items
+`<content:items>` is a sub-element of an RSS item or channel. It is used as follows:
 
-**content:items** is a sub-element of an RSS item or channel. It is used as follows:
+```xml
+<content:items>
+    <rdf:Bag>
+        <rdf:li>
+            <content:item>
+                <!-- Use content:item as described below -->
+            </content:item>
+        </rdf:li>
+        <!-- Optionally, include as many more content:item elements as needed. -->
+    </rdf:Bag>
+</content:items>
+```
 
-<pre><content:items>
-  <rdf:Bag>
-    <rdf:li>
-      <content:item>
-        <span class="example-other"><!-- Use content:item as described below --></span>
-      </content:item>
-    </rdf:li>
-    <span class="example-other"><!-- Optionally, include as many more content:item elements as needed. --></span>
-  </rdf:Bag>
-</content:items></pre>
+### `<content:item>`
 
-### content:item
+A `<content:item>` describes a single version of the content for its parent item. If the content is
+available on the Web at a specific address, `<content:item>` has an `rdf:about` attribute containg
+the URI of the content.
 
-A content:item describes a single version of the content for its parent item. If the content is available on the Web at a specific address, content:item has an rdf:about attribute containg the URI of the content.
-
-<pre><span class="example-other"><!-- Without a URI: --></span>
+```xml
+<!-- Without a URI: -->
 <content:item>
-  <span class="example-other"><!-- information about the item goes here --></span>
+    <!-- information about the item goes here -->
 </content:item>
 
-<span class="example-other"><!-- With a URI: --></span>
-<content:item <span class="example-rdf">rdf:about="http://example.org/item/content.png"</span>>
-  <span class="example-other"><!-- information about the item goes here --></span>
+<!-- With a URI: -->
+<content:item rdf:about="http://example.org/item/content.png">
+    <!-- information about the item goes here -->
 </content:item>
-</pre>
+```
 
-A content:item can include the following sub-elements:
+A `<content:item>` can include the following sub-elements:
 
-### content:format
+### `<content:format>`
 
-**Required.** An empty element with an rdf:resource attribute that points to a URI representing the format of the content:item. Suggested best practice is to use [the list of RDDL natures](http://www.rddl.org/natures).
+**Required.** An empty element with an `rdf:resource` attribute that points to a URI representing 
+the format of the `<content:item>`. Suggested best practice is to use [the list of RDDL
+natures](http://www.rddl.org/natures).
 
-<pre><content:format rdf:resource="http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict" /></pre>
+```xml
+<content:format rdf:resource="http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict" />
+```
 
-### rdf:value
+### `rdf:value`
 
-**Required if no URI is defined for the content:item.** Includes the content of the content:item. This is encoded as specified by content:encoding. If the content is included as unencoded XML, then the attribute rdf:parseType="Literal" should be used as to not confuse RDF parsers.
+**Required if no URI is defined for the content:item.** Includes the content of the 
+`<content:item>`. This is encoded as specified by `<content:encoding>`. If the content is included 
+as unencoded XML, then the attribute `rdf:parseType="Literal"` should be used as to not confuse RDF 
+parsers.
 
-### content:encoding
+### `<content:encoding>`
 
-**Optional.** An empty element with an rdf:resource attribute that points to a URI representing the encoding of the content:item. An encoding is a reversable method of including content within the RSS file.
+**Optional.** An empty element with an `rdf:resource` attribute that points to a URI representing 
+the encoding of the `<content:item>`. An encoding is a reversable method of including content within 
+the RSS file.
 
-If no encoding is specified, it should be assumed that the content is included as character data, like so:
+If no encoding is specified, it should be assumed that the content is included as character data, 
+like so:
 
-<pre><span class="example-rdf"><rdf:value></span>This is &lt;em&gt;very&lt;/em&gt; cool.<span class="example-rdf"></rdf:value></span></pre>
+```xml
+<rdf:value>This is &lt;em&gt;very&lt;/em&gt; cool.</rdf:value>
+```
 
 or
 
-<pre><span class="example-rdf"><rdf:value></span><![CDATA[This is <em>very</em> cool.]]!><span class="example-rdf"></rdf:value></span></pre>
+```xml
+<rdf:value><![CDATA[This is <em>very</em> cool.]]></rdf:value>
+```
 
-If the document is encoded as well-formed XML, the URI [http://www.w3.org/TR/REC-xml#dt-wellformed](http://www.w3.org/TR/REC-xml#dt-wellformed) should be used. An example of well-formed XML is:
+If the document is encoded as well-formed XML, the URI <http://www.w3.org/TR/REC-xml#dt-wellformed> 
+should be used. An example of well-formed XML is:
 
-<pre><span class="example-rdf"><rdf:value></span>This is <em>very</em> cool.<span class="example-rdf"></rdf:value></span></pre>
+```xml
+<rdf:value>This is <em>very</em> cool.</rdf:value>
+```
 
 An example of a content:encoding exlement is:
 
-<pre><content:encoding rdf:resource="http://www.w3.org/TR/REC-xml#dt-wellformed" /></pre>
+```xml
+<content:encoding rdf:resource="http://www.w3.org/TR/REC-xml#dt-wellformed" />
+```
 
-### <a name="example">Example</a>
+### Example
 
-<pre><?xml version="1.0" encoding="utf-8"?> 
-
+```xml
+<?xml version="1.0" encoding="utf-8"?> 
 <rdf:RDF 
-  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" 
-  <span class="example-other">xmlns:content="http://purl.org/rss/1.0/modules/content/"</span>
-  xmlns="http://purl.org/rss/1.0/"
-> 
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" 
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns="http://purl.org/rss/1.0/"> 
 
-  <channel rdf:about="http://example.org/rss.rdf">
-    <title>Example Feed</title>
-    <link>http://www.example.org</link>
-    <description>Simply for the purpose of demonstration.</description>
+    <channel rdf:about="http://example.org/rss.rdf">
+        <title>Example Feed</title>
+        <link>http://www.example.org</link>
+        <description>Simply for the purpose of demonstration.</description>
 
-    <items>
-      <rdf:Seq>
-        <rdf:li resource="http://example.org/item/" />
-      </rdf:Seq>
-    </items>
+        <items>
+            <rdf:Seq>
+                <rdf:li resource="http://example.org/item/" />
+            </rdf:Seq>
+        </items>
+    </channel>
 
-  </channel>
-
-  <item rdf:about="http://example.org/item/">
-    <title>The Example Item</title> 
-    <link>http://example.org/item/</link>
-    <span class="example-other"><content:items></span><span class="example-rdf"><rdf:Bag>
-      <rdf:li></span><span class="example-other"><content:item>
-        <content:format</span> <span class="example-rdf">rdf:resource="http://www.w3.org/1999/xhtml"</span> <span class="example-other">/>
-        <content:encoding</span> <span class="example-rdf">rdf:resource="http://www.w3.org/TR/REC-xml#dt-wellformed"</span> <span class="example-other">/></span>
-        <span class="example-rdf"><rdf:value rdf:parseType="Literal" xmlns="http://www.w3.org/1999/xhtml"></span>
-          <em>This is <strong>very</strong></em> <strong>cool</strong>.
-        <span class="example-rdf"></rdf:value></span>
-      <span class="example-other"></content:item></span><span class="example-rdf"></rdf:li><rdf:li></span><span class="example-other"><content:item>
-        <content:format</span> <span class="example-rdf">rdf:resource="http://www.w3.org/TR/html4/"</span> <span class="example-other">/></span>
-        <span class="example-rdf"><rdf:value></span><![CDATA[<em>This is<strong>very</em> cool</strong>.]]><span class="example-rdf"></rdf:value></span>
-      <span class="example-other"></content:item></span><span class="example-rdf"></rdf:li><rdf:li></span><span class="example-other"><content:item rdf:about="http://example.org/item/content-here.txt">
-        <content:format rdf:resource="http://www.isi.edu/in-notes/iana/assignments/media-types/text/plain" /></span>
-        <span class="example-rdf"><rdf:value></span>This is &gt;very cool&lt;.<span class="example-rdf"></rdf:value></span>
-      <span class="example-other"></content:item></span><span class="example-rdf"></rdf:li><rdf:li></span><span class="example-other"><content:item rdf:about="http://example.org/item/content.svg">
-        <content:format rdf:resource="http://www.w3.org/2000/svg" />
-      </content:item></span><span class="example-rdf"></rdf:li>
-    </rdf:Bag></span><span class="example-other"></content:items></span>
-
-  </item> 
-
-</rdf:RDF></pre>
+    <item rdf:about="http://example.org/item/">
+        <title>The Example Item</title> 
+        <link>http://example.org/item/</link>
+        <content:items>
+            <rdf:Bag>
+                <rdf:li>
+                    <content:item>
+                        <content:format rdf:resource="http://www.w3.org/1999/xhtml" />
+                        <content:encoding rdf:resource="http://www.w3.org/TR/REC-xml#dt-wellformed" />
+                        <rdf:value rdf:parseType="Literal" xmlns="http://www.w3.org/1999/xhtml">
+                            <em>This is <strong>very</strong></em> <strong>cool</strong>.
+                        </rdf:value>
+                    </content:item>
+                </rdf:li>
+                <rdf:li>
+                    <content:item>
+                        <content:format rdf:resource="http://www.w3.org/TR/html4/" />
+                        <rdf:value><![CDATA[<em>This is<strong>very</em> cool</strong>.]]></rdf:value>
+                    </content:item>
+                </rdf:li>
+                <rdf:li>
+                    <content:item rdf:about="http://example.org/item/content-here.txt">
+                        <content:format rdf:resource="http://www.isi.edu/in-notes/iana/assignments/media-types/text/plain" />
+                        <rdf:value>This is &gt;very cool&lt;.</rdf:value>
+                    </content:item>
+                </rdf:li>
+                <rdf:li>
+                    <content:item rdf:about="http://example.org/item/content.svg">
+                        <content:format rdf:resource="http://www.w3.org/2000/svg" />
+                    </content:item>
+                </rdf:li>
+            </rdf:Bag>
+        </content:items>
+    </item>
+</rdf:RDF>
+```
