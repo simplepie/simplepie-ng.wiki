@@ -14,7 +14,7 @@ conforming to it. This work has migrated to the [ATOMPUB Working
 Group](http://web.archive.org/web/20060811235523/http://www.ietf.org/html.charters/atompub-charter.html) 
 in the IETF; see [RFC 4287](http://tools.ietf.org/html/rfc4287).
 
-Sections called out [[like this]] indicate editorial notes that should be removed before final
+Sections called out \[\[like this]] indicate editorial notes that should be removed before final
 publication.
 
 ## Introduction
@@ -55,16 +55,15 @@ A minimal, single-entry Atom feed serialized as XML 1.0:
 
 ## Conformance
 
-[[ talk about atom documents and atom consumers, and how requirements are placed on them ]]
+\[\[ talk about atom documents and atom consumers, and how requirements are placed on them ]]
 
 ## Notational Conventions
 
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT",
 "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in
-[[RFC2119]](#RFC2119 "Key words for use in RFCs to Indicate Requirement Levels").
+[RFC2119]().
 
-This specification uses XML Namespaces [[W3C.REC-xml-names-19990114]](#W3C.REC-xml-names-19990114
-"Namespaces in XML") to uniquely identify XML elements and attribute names. It uses the following
+This specification uses XML Namespaces ([W3C.REC-xml-names-19990114]()) to uniquely identify XML elements and attribute names. It uses the following
 namespace prefixes for the indicated namespace URIs;
 
 ```
@@ -84,7 +83,7 @@ Information Item.
 Furthermore, when it indicates that the content of an element or attribute is a "string," it is
 referring to a set of one or more Character Information Items.
 
-[[children / contains]]
+\[\[children / contains]]
 
 ## Atom Documents
 
@@ -97,7 +96,7 @@ serialization that can be identified with the `application/atom+xml` media type.
 
 Atom documents MAY have a Document Type Declaration.
 
-[[Entities]]
+\[\[Entities]]
 
 Atom documents SHOULD NOT contain Processing Instructions, unless they are a commonly used 
 convention outside the scope of Atom (e.g., the PI for XSLT processing).
@@ -117,7 +116,7 @@ the element's content. The content of this attribute element MUST be a registere
 [[RFC3066]](#RFC3066 "Tags for the Identification of Languages"). When determining element content's
 natural language, the first xml:lang attribute encountered in that element's ancestors MUST be used.
 
-[[extensibility]]
+\[\[extensibility]]
 
 ## Common Atom Constructs
 
