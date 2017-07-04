@@ -4,17 +4,24 @@ _Updated: 2003-04-13_
 
 ## Abstract
 
-A RSS module that adds an element at the `<channel>` or `<item>` level that specifies which Creative Commons license applies.
+A RSS module that adds an element at the `<channel>` or `<item>` level that specifies which Creative 
+Commons license applies.
 
 ## Description 
 
-### `<cc:license>`
+### `<creativeCommons:license>`
 
-If present as a sub-element of `<channel>`, indicates that the content of the RSS file is available under a license, indicated by a URL, which is the value of the license element. A list of some licenses that may be used in this context is on the Creative Commons website on this page, however the `<license>` element may point to licenses not authored by Creative Commons.
+If present as a sub-element of `<channel>`, indicates that the content of the RSS file is available
+under a license, indicated by a URL, which is the value of the license element. A list of some
+licenses that may be used in this context is on the Creative Commons website on this page, however
+the `<creativeCommons:license>` element may point to licenses not authored by Creative Commons.
 
-You may also use the `<license>` element as a sub-element of `<item>`. When used this way it applies only to the content of that item. If an item has a license, and the channel does too, the license on the item applies, i.e., the inner license overrides the outer one.
+You may also use the `<creativeCommons:license>` element as a sub-element of `<item>`. When used
+this way it applies only to the content of that item. If an item has a license, and the channel does
+too, the license on the item applies, i.e., the inner license overrides the outer one.
 
-Multiple `<license>` elements are allowed, in either context, indicating that the content is available under multiple licenses.
+Multiple `<creativeCommons:license>` elements are allowed, in either context, indicating that the
+content is available under multiple licenses.
 
 ## Namespace declaration 
 
@@ -63,4 +70,5 @@ Here's a file that illustrates the use of the `<license>` element.
 
 ## License 
 
-This work is licensed under a [Creative Commons License](http://creativecommons.org/licenses/by/1.0).
+This work is licensed under a
+[Creative Commons License](http://creativecommons.org/licenses/by/1.0).
