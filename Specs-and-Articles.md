@@ -16,6 +16,10 @@ These are local copies of relevant specifications. They have all been _lightly_ 
 * [[Spec: RSS 1.0 Content Modules]]
 * [[Spec: W3C WGS84 Geo]]
 
+## Legacy Specifications
+
+* [[Spec: Atom 0.3]]
+
 ## Articles
 
 * [[Article: How to consume RSS safely]]
