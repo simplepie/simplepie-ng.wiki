@@ -4,7 +4,7 @@ _Updated: v1.3.5 2008-06-09_
 
 <details>
 <summary>
-## Table of Contents
+<b>Table of Contents</b>
 </summary>
 
 * [Abstract](#abstract)
