@@ -474,25 +474,18 @@ following media type:
 <dl>
     <dt>Magic number(s):</dt>
     <dd>As specified for "application/xml" in <a href="https://tools.ietf.org/html/rfc3023" title="XML Media Types">RFC3023</a>, section 3.2.</dd>
-
     <dt>File extension:</dt>
     <dd><code>.atom</code></dd>
-
     <dt>Fragment identifiers:</dt>
     <dd>As specified for "application/xml" in <a href="https://tools.ietf.org/html/rfc3023" title="XML Media Types">RFC3023</a>, section 5.</dd>
-
     <dt>Base URI:</dt>
     <dd>As specified in <a href="https://tools.ietf.org/html/rfc3023" title="XML Media Types">RFC3023</a>, section 6.</dd>
-
     <dt>Macintosh File Type code:</dt>
     <dd><code>TEXT</code></dd>
-
     <dt>Person and email address to contact for further information:</dt>
     <dd>Mark Nottingham <mnot@pobox.com></dd>
-
     <dt>Intended usage:</dt>
     <dd>COMMON</dd>
-
     <dt>Author/Change controller:</dt>
     <dd>This specification's author(s). [[update upon publication]]</dd>
 </dl>
