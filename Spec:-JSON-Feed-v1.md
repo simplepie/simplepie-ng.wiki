@@ -5,7 +5,10 @@ _Updated: v1.0.0 2017-05-17_
 by <a href="http://inessential.com/">Brent Simmons</a> and <a href="http://manton.org/">Manton
 Reece</a>
 
-## Table of Contents
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
 
 * [Abstract](#abstract)
 * [Goals](#goals)
@@ -26,6 +29,7 @@ Reece</a>
   * [Microblog](#microblog)
 * [Reviewers](#reviewers)
 * [See Also](#see-also)
+</details>
 
 ## Abstract
 

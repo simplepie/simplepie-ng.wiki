@@ -2,7 +2,10 @@
 
 _Update: v2.01, 2002-10-04_
 
-## Table of Contents
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
 
 * [Authors](#authors)
 * [Version](#version)
@@ -20,6 +23,7 @@ _Update: v2.01, 2002-10-04_
   * [rdf:value](#rdfvalue)
   * [&lt;content:encoding&gt;](#contentencoding)
   * [Example](#example-1)
+</details>
 
 ## Authors
 

@@ -2,7 +2,10 @@
 
 _Updated: WWDC 2017_
 
-## Table of Contents
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
 
 * [RSS Elements](#rss-elements)
   * [&lt;enclosure&gt;](#enclosure)
@@ -26,6 +29,7 @@ _Updated: WWDC 2017_
   * [&lt;itunes:summary&gt;](#itunessummary)
   * [&lt;language&gt;](#language)
 * [RSS feed sample](#rss-feed-sample)
+</details>
 
 ## Abstract
 

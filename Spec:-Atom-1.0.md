@@ -2,7 +2,10 @@
 
 _Updated: v1.0 2005-12-31_
 
-## Table of Contents
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
 
 * [Status of This Memo](#status-of-this-memo)
 * [Copyright Notice](#copyright-notice)
@@ -87,6 +90,7 @@ _Updated: v1.0 2005-12-31_
 * [Full Copyright Statement](#full-copyright-statement)
 * [Intellectual Property](#intellectual-property)
 * [Acknowledgement](#acknowledgement)
+</details>
 
 ## Status of This Memo
 

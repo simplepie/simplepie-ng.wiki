@@ -2,7 +2,10 @@
 
 _Updated: ???_
 
-## Table of Contents
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
 
 * [Abstract](#abstract)
 * [Geometry](#geometry)
@@ -15,6 +18,7 @@ _Updated: ???_
   * [Elevation](#elevation)
   * [Radius](#radius)
   * [GeoRSS Application Schema](#georss-application-schema)
+</details>
 
 ## Abstract
 

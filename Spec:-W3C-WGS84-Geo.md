@@ -4,7 +4,10 @@ _Updated: 2006-02-01_
 
 Editor: [Dan Brickley](https://www.w3.org/People/DanBri/) <[danbri@danbri.org](mailto:danbri@danbri.org)> (SWIG Chair)
 
-## Table of Contents
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
 
 * [Abstract](#abstract)
 * [Status of this Document](#status-of-this-document)
@@ -17,6 +20,7 @@ Editor: [Dan Brickley](https://www.w3.org/People/DanBri/) <[danbri@danbri.org](m
 * [Discussion](#discussion)
 * [Documents](#documents)
 * [Development Plans](#development-plans)
+</details>
 
 ## Abstract
 

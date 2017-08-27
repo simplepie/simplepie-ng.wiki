@@ -2,7 +2,10 @@
 
 _Updated: v2.0.11, 2009-03-30_
 
-## Table of Contents
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
 
 * [What is RSS?](#what-is-rss)
 * [Sample files](#sample-files)
@@ -25,6 +28,7 @@ _Updated: v2.0.11, 2009-03-30_
 * [Extending RSS](#extending-rss)
 * [Roadmap](#roadmap)
 * [License and authorship](#license-and-authorship)
+</details>
 
 ## What is RSS?
 

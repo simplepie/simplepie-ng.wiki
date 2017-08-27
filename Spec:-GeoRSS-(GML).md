@@ -2,7 +2,10 @@
 
 _Updated: ???_
 
-## Table of Contents
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
 
 * [Abstract](#abstract)
 * [Concepts](#concepts)
@@ -19,6 +22,7 @@ _Updated: ???_
 * [GML profile and application schema for GeoRSS](#gml-profile-and-application-schema-for-georss)
   * [GML Profile](#gml-profile)
   * [GeoRSS Application Schema](#georss-application-schema)
+</details>
 
 ## Abstract
 
