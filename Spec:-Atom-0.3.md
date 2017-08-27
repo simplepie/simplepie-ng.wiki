@@ -487,7 +487,7 @@ following media type:
     <dt>Intended usage:</dt>
     <dd>COMMON</dd>
     <dt>Author/Change controller:</dt>
-    <dd>This specification's author(s). [[update upon publication]]</dd>
+    <dd>This specification's author(s). \[\[update upon publication]]</dd>
 </dl>
 
 ## Security Considerations
