@@ -2,7 +2,10 @@
 
 _Updated: v1.3.5 2008-06-09_
 
+<details>
+<summary>
 ## Table of Contents
+</summary>
 
 * [Abstract](#abstract)
 * [Authors](#authors)
@@ -45,6 +48,7 @@ _Updated: v1.3.5 2008-06-09_
 * [7\. Examples](#7-examples)
 * [8\. Resources](#8-resources)
 * [9\. Acknowledgements](#9-acknowledgements)
+</details>
 
 ## Abstract
 
