@@ -67,7 +67,8 @@ This specification uses XML Namespaces ([W3C.REC-xml-names-19990114]()) to uniqu
 namespace prefixes for the indicated namespace URIs;
 
 ```
-http://purl.org/atom/ns# ```
+http://purl.org/atom/ns#
+```
 
 Note that the choice of any namespace prefix is arbitrary and not semantically significant.
 
