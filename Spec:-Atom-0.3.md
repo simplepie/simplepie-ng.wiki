@@ -143,9 +143,11 @@ Content constructs MAY have a `mode` attribute, whose value indicates the method
 content. When present, this attribute's value MUST be listed below. If not present, its value MUST
 be considered to be `xml`.
 
-    * `xml`: A mode attribute with the value `xml` indicates that the element's content is inline XML (for example, namespace-qualified XHTML).
-    * `escaped`: A mode attribute with the value `escaped` indicates that the element's content is an escaped string. Processors MUST unescape the element's content before considering it as content of the indicated media type.
-    * `base64`: A mode attribute with the value `base64` indicates that the element's content is base64-encoded [[RFC2045](https://tools.ietf.org/html/rfc2045)](#RFC2045 "Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies"). Processors MUST decode the element's content before considering it as content of the the indicated media type.
+* `xml`: A mode attribute with the value `xml` indicates that the element's content is inline XML (for example, namespace-qualified XHTML).
+
+* `escaped`: A mode attribute with the value `escaped` indicates that the element's content is an escaped string. Processors MUST unescape the element's content before considering it as content of the indicated media type.
+
+* `base64`: A mode attribute with the value `base64` indicates that the element's content is base64-encoded [[RFC2045](https://tools.ietf.org/html/rfc2045)](#RFC2045 "Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies"). Processors MUST decode the element's content before considering it as content of the the indicated media type.
 
 ##   Person Constructs
 
