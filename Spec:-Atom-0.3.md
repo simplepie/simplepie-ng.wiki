@@ -74,10 +74,10 @@ http://purl.org/atom/ns#
 
 Note that the choice of any namespace prefix is arbitrary and not semantically significant.
 
-Atom is specified using the XML Infoset  [[W3C.REC-xml-
-infoset-20011024](https://www.w3.org/TR/2001/REC-xml-infoset-20011024/ "XML
-Information Set"), but uses a  shorthand for common terms; the phrase
-"Information Item" is not used when naming _XML constructs.
+Atom is specified using the XML Infoset 
+[[W3C.REC-xml-infoset-20011024](https://www.w3.org/TR/2001/REC-xml-infoset-20011024/
+"XML Information Set"), but uses a  shorthand for common terms; the phrase "Information Item" is not 
+used when naming _XML constructs_.
 
 Therefore, when this specification uses the term "element," it is refering to an Element Information
 Item in Infoset terms. Likewise, when it uses the term "attribute," it is refering to an Attribute
