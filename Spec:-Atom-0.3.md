@@ -498,5 +498,5 @@ following media type:
 
 | Mark Nottingham |   |
 | --------------- | - |
-| **EMail: ** | [mnot@pobox.com](mailto:mnot@pobox.com) |
-| **URI: ** | [http://www.mnot.net/](http://www.mnot.net/) |
+| **EMail:** | [mnot@pobox.com](mailto:mnot@pobox.com) |
+| **URI:** | [http://www.mnot.net/](http://www.mnot.net/) |
