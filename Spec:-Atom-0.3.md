@@ -202,14 +202,14 @@ attributes:
 
 ### `rel` Attribute
 
-The "rel" attribute indicates the type of relationship that the link represents. _Link constructs_
+The `rel` attribute indicates the type of relationship that the link represents. _Link constructs_
 MUST have a rel attribute, whose value MUST be a string, and MUST be one of the values enumerated in
 the Atom API specification 
 [[draft-gregorio-09](http://bitworking.org/projects/atom/draft-gregorio-09.html)].
 
 ### `type` Attribute
 
-The "type" attribute indicates an advisory media type; it MAY be used as a hint to determine the
+The `type` attribute indicates an advisory media type; it MAY be used as a hint to determine the
 type of the representation which should be returned when the URI in the href attribute is
 dereferenced. Note that the type attribute does not override the actual media type returned with the
 representation.
@@ -220,7 +220,7 @@ One: Format of Internet Message Bodies")].
 
 ### `href` Attribute
 
-The "href" attribute contains the link's URI. _Link constructs_ MUST have a `href` attribute, whose
+The `href` attribute contains the link's URI. _Link constructs_ MUST have a `href` attribute, whose
 value MUST be a URI [[RFC2396](https://tools.ietf.org/html/rfc2396 "Uniform Resource Identifiers
 (URI): Generic Syntax")].
 
