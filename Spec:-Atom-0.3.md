@@ -147,7 +147,7 @@ be considered to be `xml`.
 
 * `escaped`: A mode attribute with the value `escaped` indicates that the element's content is an escaped string. Processors MUST unescape the element's content before considering it as content of the indicated media type.
 
-* `base64`: A mode attribute with the value `base64` indicates that the element's content is base64-encoded [[RFC2045](https://tools.ietf.org/html/rfc2045)](#RFC2045 "Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies"). Processors MUST decode the element's content before considering it as content of the the indicated media type.
+* `base64`: A mode attribute with the value `base64` indicates that the element's content is base64-encoded [[RFC2045](https://tools.ietf.org/html/rfc2045 "Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies"). Processors MUST decode the element's content before considering it as content of the the indicated media type.
 
 ##   Person Constructs
 
