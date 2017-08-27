@@ -63,8 +63,10 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in
 [RFC2119](https://tools.ietf.org/html/rfc2119).
 
-This specification uses XML Namespaces ([W3C.REC-xml-names-19990114]()) to uniquely identify XML elements and attribute names. It uses the following
-namespace prefixes for the indicated namespace URIs;
+This specification uses XML Namespaces 
+([W3C.REC-xml- names-19990114](https://www.w3.org/TR/1999/REC-xml-names-19990114/ "XML Namespaces")) 
+to uniquely identify XML elements and attribute names. It uses the following namespace prefixes for 
+the indicated namespace URIs;
 
 ```
 http://purl.org/atom/ns#
@@ -72,9 +74,10 @@ http://purl.org/atom/ns#
 
 Note that the choice of any namespace prefix is arbitrary and not semantically significant.
 
-Atom is specified using the XML Infoset 
-[[W3C.REC-xml-infoset-20011024]](#W3C.REC-xml-infoset-20011024 "XML Information Set"), but uses a 
-shorthand for common terms; the phrase "Information Item" is not used when naming _XML construct_s.
+Atom is specified using the XML Infoset  [[W3C.REC-xml-
+infoset-20011024](https://www.w3.org/TR/2001/REC-xml-infoset-20011024/ "XML
+Information Set"), but uses a  shorthand for common terms; the phrase
+"Information Item" is not used when naming _XML constructs.
 
 Therefore, when this specification uses the term "element," it is refering to an Element Information
 Item in Infoset terms. Likewise, when it uses the term "attribute," it is refering to an Attribute
@@ -106,10 +109,11 @@ Atom documents MAY contain Comments wherever they are legal in XML.
 All elements and attributes in an Atom document MUST be namespace-qualified. Note that this
 requirement does not preclude the use of a default namespace.
 
-Any element in an Atom document MAY have an xml:base attribute. However, XML Base
-[[W3C.REC-xmlbase-20010627]](#W3C.REC-xmlbase-20010627 "XML Base") processing MUST NOT be applied to 
-element or attribute content, unless that element or attribute's specification explicitly includes 
-XML Base processing.
+Any element in an Atom document MAY have an xml:base attribute. However, XML
+Base [[W3C.REC-xmlbase-20010627](https://www.w3.org/TR/2001/REC-xmlbase-20010627/ 
+"XML Base")] processing MUST NOT be applied to  element or attribute content, 
+unless that element or attribute's specification explicitly includes XML Base 
+processing.
 
 Any element MAY have an xml:lang attribute whose content indicates the default natural language of
 the element's content. The content of this attribute element MUST be a registered language tag
@@ -118,31 +122,31 @@ natural language, the first xml:lang attribute encountered in that element's anc
 
 \[\[extensibility]]
 
-## Common _Atom construct_s
+## Common Atom constructs
 
 Many of Atom's elements share a few common structures. This section defines their requirements, for
 convenient reference by the appropriate element definitions.
 
-When an element is identified as being _a construct_, it inherits the corresponding requirements from
-_that construct_'s definition in this section.
+When an element is identified as being _a construct_, it inherits the corresponding requirements
+from that construct's definition in this section.
 
-### _Content construct_s
+### Content constructs
 
 A _Content construct_ is an element with arbitrary child content, whose properties are described by 
 the following attributes:
 
 #### `type` Attribute
 
-_Content construct_s MAY have a `type` attribute, whose value indicates the media type of the content.
-When present, this attribute's value MUST be a registered media type
+_Content constructs_ MAY have a `type` attribute, whose value indicates the media type of the
+content. When present, this attribute's value MUST be a registered media type
 ([RFC2045](https://tools.ietf.org/html/rfc2045)). If not present, its value MUST be considered to be
 `text/plain`.
 
 #### `mode` Attribute
 
-_Content construct_s MAY have a `mode` attribute, whose value indicates the method used to encode the
-content. When present, this attribute's value MUST be listed below. If not present, its value MUST
-be considered to be `xml`.
+_Content constructs_ MAY have a `mode` attribute, whose value indicates the method used to encode
+the content. When present, this attribute's value MUST be listed below. If not present, its value
+MUST be considered to be `xml`.
 
 * `xml`: A mode attribute with the value `xml` indicates that the element's content is inline XML 
   (for example, namespace-qualified XHTML).
@@ -156,308 +160,285 @@ be considered to be `xml`.
   Extensions (MIME) Part One: Format of Internet Message Bodies")]. Processors MUST decode the 
   element's content before considering it as content of the the indicated media type.
 
-## _Person construct_s
+## Person constructs
 
 A _Person construct_ is an element with the following children:
 
 ### `atom:name` Element
 
-The `atom:name` element's content conveys a human-readable name for the author.
-It MAY be the name of a corporation or other entity no individual authors can be
-named. _Person construct_s MUST contain exactly one `atom:name` element, whose
-content MUST be a string.
+The `atom:name` element's content conveys a human-readable name for the author. It MAY be the name
+of a corporation or other entity no individual authors can be named. _Person constructs_ MUST
+contain exactly one `atom:name` element, whose content MUST be a string.
 
 ### `atom:url` Element
 
-The `atom:url` element's content conveys a URI associated with the author.
-_Person construct_s MAY contain an `atom:url` element, but MUST NOT contain more
-than one. The content of `atom:url` in a _Person construct_ MUST be a URI
-[[RFC2396](https://tools.ietf.org/html/rfc2396 "Uniform Resource Identifiers
-(URI): Generic Syntax")].
+The `atom:url` element's content conveys a URI associated with the author. _Person constructs_ MAY
+contain an `atom:url` element, but MUST NOT contain more than one. The content of `atom:url` in a
+_Person construct_ MUST be a URI [[RFC2396](https://tools.ietf.org/html/rfc2396 "Uniform Resource
+Identifiers (URI): Generic Syntax")].
 
-xml:base [[W3C.REC-xmlbase-20010627]](#W3C.REC-xmlbase-20010627 "XML Base") processing MUST be applied to the `atom:url` element.
+xml:base [[W3C.REC-xmlbase-20010627](https://www.w3.org/TR/2001/REC-xmlbase-20010627/ "XML Base")]
+processing MUST be applied to the `atom:url` element.
 
 ### `atom:email` Element
 
-The `atom:email` element's content conveys an e-mail address associated with the
-_Person construct_. _Person construct_s MAY contain an `atom:email` element, but MUST
-NOT contain more than one. Its content MUST be an e-mail address
-[[RFC2822](https://tools.ietf.org/html/rfc2822 "Internet Message Format")].
+The `atom:email` element's content conveys an e-mail address associated with the _Person construct_.
+_Person constructs_ MAY contain an `atom:email` element, but MUST NOT contain more than one. Its
+content MUST be an e-mail address [[RFC2822](https://tools.ietf.org/html/rfc2822 "Internet Message
+Format")].
 
-Ordering of the element children of _Person construct_s MUST NOT be considered
-significant.
+Ordering of the element children of _Person constructs_ MUST NOT be considered significant.
 
-## _Date construct_s
+## Date constructs
 
-A _Date construct_ is an element whose child content is a W3C Date-Time string [[W3C.NOTE-datetime-19980827]](#W3C.NOTE-datetime-19980827 "Date and Time Formats").
+A _Date construct_ is an element whose child content is a W3C Date-Time string
+[[W3C.NOTE-datetime-19980827](https://www.w3.org/TR/1998/NOTE-datetime-19980827 
+"Date and Time Formats")].
 
-## _Link construct_s
+## Link constructs
 
-A _Link construct_ is an element that MUST NOT have any child content, and has the 
-following attributes:
+A _Link construct_ is an element that MUST NOT have any child content, and has the  following
+attributes:
 
 ### `rel` Attribute
 
-The "rel" attribute indicates the type of relationship that the link represents.
-_Link construct_s MUST have a rel attribute, whose value MUST be a string, and
-MUST be one of the values enumerated in the Atom API specification [[draft-
-gregorio-09](http://bitworking.org/projects/atom/draft-gregorio-09.html)].
+The "rel" attribute indicates the type of relationship that the link represents. _Link constructs_
+MUST have a rel attribute, whose value MUST be a string, and MUST be one of the values enumerated in
+the Atom API specification 
+[[draft-gregorio-09](http://bitworking.org/projects/atom/draft-gregorio-09.html)].
 
 ### `type` Attribute
 
-The "type" attribute indicates an advisory media type; it MAY be used as a hint
-to determine the type of the representation which should be returned when the
-URI in the href attribute is dereferenced. Note that the type attribute does not
-override the actual media type returned with the representation.
+The "type" attribute indicates an advisory media type; it MAY be used as a hint to determine the
+type of the representation which should be returned when the URI in the href attribute is
+dereferenced. Note that the type attribute does not override the actual media type returned with the
+representation.
 
-_Link construct_s MUST have a type attribute, whose value MUST be a registered
-media type [[RFC2045](https://tools.ietf.org/html/rfc2045 "Multipurpose Internet
-Mail Extensions (MIME) Part One: Format of Internet Message Bodies")].
+_Link constructs_ MUST have a type attribute, whose value MUST be a registered media type
+[[RFC2045](https://tools.ietf.org/html/rfc2045 "Multipurpose Internet Mail Extensions (MIME) Part
+One: Format of Internet Message Bodies")].
 
 ### `href` Attribute
 
-The "href" attribute contains the link's URI. _Link construct_s MUST have a href
-attribute, whose value MUST be a URI
-[[RFC2396](https://tools.ietf.org/html/rfc2396 "Uniform Resource Identifiers
+The "href" attribute contains the link's URI. _Link constructs_ MUST have a `href` attribute, whose
+value MUST be a URI [[RFC2396](https://tools.ietf.org/html/rfc2396 "Uniform Resource Identifiers
 (URI): Generic Syntax")].
 
-xml:base [[W3C.REC-xmlbase-20010627]](#W3C.REC-xmlbase-20010627 "XML Base") processing MUST be applied to the `atom:url` element.
+xml:base [[W3C.REC-xmlbase-20010627](https://www.w3.org/TR/2001/REC-xmlbase-20010627/ "XML Base")]
+processing MUST be applied to the `atom:url` element.
 
 ### `title` Attribute
 
-The "title" attribute conveys human-readable information about the link. Link 
-constructs MAY have a title attribute, whose value MUST be a string.
+The `title` attribute conveys human-readable information about the link. Link constructs MAY have a
+`title` attribute, whose value MUST be a string.
 
 ## `atom:feed` Element
 
-The `atom:feed` element is the document (i.e., top-level) element of the format
-described by this specification. Its children are a (potentially partial)
-representation of the state of the feed.
+The `atom:feed` element is the document (i.e., top-level) element of the format described by this
+specification. Its children are a (potentially partial) representation of the state of the feed.
 
-The `atom:feed` element MAY contain any namespace-qualified [[W3C.REC-xml-
-names-19990114](https://www.w3.org/TR/1999/REC-xml-names-19990114/ "Namespaces
-in XML")] elements as children. Ordering of the element children of `atom:feed`
-element MUST NOT be considered significant.
+The `atom:feed` element MAY contain any namespace-qualified 
+[[W3C.REC-xml-names-19990114](https://www.w3.org/TR/1999/REC-xml-names-19990114/
+"Namespaces in XML")] elements as children. Ordering of the element children of `atom:feed` element 
+MUST NOT be considered significant.
 
-The following attributes and child elements are defined by this specification
-(note that it requires the presence of some of these elements):
+The following attributes and child elements are defined by this specification (note that it requires
+the presence of some of these elements):
 
 ### `version` Attribute
 
-`atom:feed` elements MUST have a `version` attribute whose content indicates the
-version of the Atom specification that _the construct_ conforms to.
+`atom:feed` elements MUST have a `version` attribute whose content indicates the version of the Atom
+specification that _the construct_ conforms to.
 
 The version identifier for this specification is `0.3`.
 
 ### `xml:lang` Attribute
 
-`atom:feed` elements SHOULD have an `xml:lang` attribute whose content indicates
-the default natural language of the feed. The content of this attribute element
-MUST be a registered language tag [[RFC3066](https://tools.ietf.org/html/rfc3066
-"Tags for the Identification of Languages")].
+`atom:feed` elements SHOULD have an `xml:lang` attribute whose content indicates the default natural
+language of the feed. The content of this attribute element MUST be a registered language tag
+[[RFC3066](https://tools.ietf.org/html/rfc3066 "Tags for the Identification of Languages")].
 
 ### `atom:title` Element
 
-The `atom:title` element is a _Content construct_ that conveys a human-readable
-title for the feed. `atom:feed` elements MUST contain exactly one `atom:title`
-element. If the feed describes a Web resource, its content SHOULD be the same as
-that resource's title.
+The `atom:title` element is a _Content construct_ that conveys a human-readable title for the feed.
+`atom:feed` elements MUST contain exactly one `atom:title` element. If the feed describes a Web
+resource, its content SHOULD be the same as that resource's title.
 
 ### `atom:link` Element
 
-The `atom:link` element is a _Link construct_ that conveys a URI associated with
-the feed. The nature of the relationship as well as the link itself is
-determined by the element's content.
+The `atom:link` element is a _Link construct_ that conveys a URI associated with the feed. The
+nature of the relationship as well as the link itself is determined by the element's content.
 
-`atom:feed` elements MUST contain at least one `atom:link` element with a `rel`
-attribute value of `alternate`.
+`atom:feed` elements MUST contain at least one `atom:link` element with a `rel` attribute value of
+`alternate`.
 
-`atom:feed` elements MUST NOT contain more than one `atom:link` element with a
-`rel` attribute value of `alternate` that has the same type attribute value.
+`atom:feed` elements MUST NOT contain more than one `atom:link` element with a `rel` attribute value
+of `alternate` that has the same type attribute value.
 
-`atom:feed` elements MAY contain additional `atom:link` elements beyond those
-described above.
+`atom:feed` elements MAY contain additional `atom:link` elements beyond those described above.
 
 ### `atom:author` Element
 
-The `atom:author` element is a _Person construct_ that indicates the default
-author of the feed. `atom:feed` elements MUST contain exactly one `atom:author`
-element, UNLESS all of the `atom:feed` element's child `atom:entry` elements
-contain an `atom:author` element. `atom:feed` elements MUST NOT contain more
-than one `atom:author` element.
+The `atom:author` element is a _Person construct_ that indicates the default author of the feed.
+`atom:feed` elements MUST contain exactly one `atom:author` element, UNLESS all of the `atom:feed`
+element's child `atom:entry` elements contain an `atom:author` element. `atom:feed` elements MUST
+NOT contain more than one `atom:author` element.
 
 \[\[explain inheritence]]
 
 ### `atom:contributor` Element
 
-The `atom:contributor` element is a _Person construct_ that indicates a person or
-other entity who contributes to the feed. `atom:feed` elements MAY contain one
-or more `atom:contributor` elements.
+The `atom:contributor` element is a _Person construct_ that indicates a person or other entity who
+contributes to the feed. `atom:feed` elements MAY contain one or more `atom:contributor` elements.
 
 ### `atom:tagline` Element
 
-The `atom:tagline` element is a _Content construct_ that conveys a human-readable
-description or tagline for the feed. `atom:feed` elements MAY contain an
-`atom:tagline` element, but MUST NOT contain more than one.
+The `atom:tagline` element is a _Content construct_ that conveys a human-readable description or
+tagline for the feed. `atom:feed` elements MAY contain an `atom:tagline` element, but MUST NOT
+contain more than one.
 
 ### `atom:id` Element
 
-The `atom:id` element's content conveys a permanent, globally unique identifier
-for the feed. It MUST NOT change over time, even if the feed is relocated.
-`atom:feed` elements MAY contain an `atom:id` element, but MUST NOT contain more
-than one. The content of this element, when present, MUST be a URI.
+The `atom:id` element's content conveys a permanent, globally unique identifier for the feed. It
+MUST NOT change over time, even if the feed is relocated. `atom:feed` elements MAY contain an
+`atom:id` element, but MUST NOT contain more than one. The content of this element, when present,
+MUST be a URI.
 
 ### `atom:generator` Element
 
-The `atom:generator` element's content indentifies the software agent used to
-generate the feed, for debugging and other purposes. `atom:feed` elements MAY
-contain an `atom:generator` element, but MUST NOT contain more than one.
+The `atom:generator` element's content indentifies the software agent used to generate the feed, for
+debugging and other purposes. `atom:feed` elements MAY contain an `atom:generator` element, but MUST
+NOT contain more than one.
 
-The content of this element, when present, MUST be a string that is a human-
-readable name for the generating agent.
+The content of this element, when present, MUST be a string that is a human-readable name for the
+generating agent.
 
-The `atom:generator` element MAY have a `url` attribute whose value MUST be a
-URI. When dereferenced, that URI SHOULD produce a representation that is
-relevant to that agent.
+The `atom:generator` element MAY have a `url` attribute whose value MUST be a URI. When
+dereferenced, that URI SHOULD produce a representation that is relevant to that agent.
 
-The `atom:generator` element MAY have a `version` attribute that indicates the
-version of the generating agent. When present, its value MUST be a string.
+The `atom:generator` element MAY have a `version` attribute that indicates the version of the
+generating agent. When present, its value MUST be a string.
 
 ### `atom:copyright` Element
 
-The `atom:copyright` element is _Content construct_ that conveys a human-readable
-copyright statement for the feed. `atom:feed` elements MAY contain an
-`atom:copyright` element, but MUST NOT contain more than one.
+The `atom:copyright` element is _Content construct_ that conveys a human-readable copyright
+statement for the feed. `atom:feed` elements MAY contain an `atom:copyright` element, but MUST NOT
+contain more than one.
 
-The `atom:copyright` element SHOULD NOT be used to convey machine-readable
-licensing information.
+The `atom:copyright` element SHOULD NOT be used to convey machine-readable licensing information.
 
 ### `atom:info` Element
 
-The `atom:info` element is a _Content construct_ that conveys a human-readable
-explanation of the feed format itself. `atom:feed` elements MAY contain an
-`atom:info` element, but MUST NOT contain more than one.
+The `atom:info` element is a _Content construct_ that conveys a human-readable explanation of the
+feed format itself. `atom:feed` elements MAY contain an `atom:info` element, but MUST NOT contain
+more than one.
 
-The `atom:info` element SHOULD NOT considered meaningful by processors; it is a
-convenience to publishers in certain situations.
+The `atom:info` element SHOULD NOT considered meaningful by processors; it is a convenience to
+publishers in certain situations.
 
 ### `atom:modified` Element
 
-The `atom:modified` element is a _Date construct_ that indicates the time when
-the state of the feed was last modified, including any changes to entries
-therein. `atom:feed` elements MUST contain exactly one `atom:modified` element.
+The `atom:modified` element is a _Date construct_ that indicates the time when the state of the feed
+was last modified, including any changes to entries therein. `atom:feed` elements MUST contain
+exactly one `atom:modified` element.
 
-The content of an `atom:modified` element SHOULD have a time zone whose value
-MUST be `UTC`.
+The content of an `atom:modified` element SHOULD have a time zone whose value MUST be `UTC`.
 
 ### `atom:entry` Element
 
-The `atom:entry` element's represents an individual entry that is contained by
-the feed. `atom:feed` elements MAY contain one or more `atom:entry` elements.
+The `atom:entry` element's represents an individual entry that is contained by the feed. `atom:feed`
+elements MAY contain one or more `atom:entry` elements.
 
-The `atom:entry` element MAY contain any namespace-qualified [[W3C.REC-xml-
-names-19990114](https://www.w3.org/TR/1999/REC-xml-names-19990114/ "Namespaces
-in XML")] elements as children. Ordering of the element children of `atom:entry`
-element MUST NOT be considered significant.
+The `atom:entry` element MAY contain any namespace-qualified
+[[W3C.REC-xml-names-19990114](https://www.w3.org/TR/1999/REC-xml-names-19990114/
+"Namespaces in XML")] elements as children. Ordering of the element children of `atom:entry` element 
+MUST NOT be considered significant.
 
-The following child elements are defined by this specification (note that it
-requires the presence of some of these elements):
+The following child elements are defined by this specification (note that it requires the presence
+of some of these elements):
 
 #### `atom:title` Element
 
-The `atom:title` element is a _Content construct_ that conveys a human-readable
-title for the entry. `atom:entry` elements MUST have exactly one `atom:title`
-element. If an entry describes a Web resource, its content SHOULD be the same as
-that resource's title.
+The `atom:title` element is a _Content construct_ that conveys a human-readable title for the entry.
+`atom:entry` elements MUST have exactly one `atom:title` element. If an entry describes a Web
+resource, its content SHOULD be the same as that resource's title.
 
 #### `atom:link` Element
 
-The `atom:link` element is a _Link construct_ that conveys a URI associated with
-the entry. The nature of the relationship as well as the link itself is
-determined by the element's content.
+The `atom:link` element is a _Link construct_ that conveys a URI associated with the entry. The
+nature of the relationship as well as the link itself is determined by the element's content.
 
-`atom:entry` elements MUST contain at least one `atom:link` element with a `rel`
-attribute value of `alternate`.
+`atom:entry` elements MUST contain at least one `atom:link` element with a `rel` attribute value of
+`alternate`.
 
-`atom:entry` elements MUST NOT contain more than one `atom:link` element with a
-`rel` attribute value of `alternate` that has the same type attribute value.
+`atom:entry` elements MUST NOT contain more than one `atom:link` element with a `rel` attribute
+value of `alternate` that has the same type attribute value.
 
-`atom:entry` elements MAY contain additional `atom:link` elements beyond those
-described above.
+`atom:entry` elements MAY contain additional `atom:link` elements beyond those described above.
 
 #### `atom:author` Element
 
-The `atom:author` element is a _Person construct_ that indicates the default
-author of the entry. `atom:entry` elements MUST contain exactly one
-`atom:author` element, UNLESS the `atom:feed` element containing them contains
-an `atom:author` element itself. `atom:entry` elements MUST NOT contain more
-than one `atom:author` element.
+The `atom:author` element is a _Person construct_ that indicates the default author of the entry.
+`atom:entry` elements MUST contain exactly one `atom:author` element, UNLESS the `atom:feed` element
+containing them contains an `atom:author` element itself. `atom:entry` elements MUST NOT contain
+more than one `atom:author` element.
 
 \[\[explain inheritence]]
 
 #### `atom:contributor` Element
 
-The `atom:contributor` element is a _Person construct_ that indicates a person
-or other entity who contributes to the entry. `atom:entry` elements MAY contain
-one or more `atom:contributor` elements.
+The `atom:contributor` element is a _Person construct_ that indicates a person or other entity who
+contributes to the entry. `atom:entry` elements MAY contain one or more `atom:contributor` elements.
 
 #### `atom:id` Element
 
-The `atom:id` element's content conveys a permanent, globally unique identifier
-for the entry. It MUST NOT change over time, even if other representations of
-the entry (such as a web representation pointed to by the entry's `atom:link`
-element) are relocated. If the same entry is syndicated in two `atom:feeds`
-published by the same entity, the entry's `atom:id` MUST be the same in both
-feeds.
+The `atom:id` element's content conveys a permanent, globally unique identifier for the entry. It
+MUST NOT change over time, even if other representations of the entry (such as a web representation
+pointed to by the entry's `atom:link` element) are relocated. If the same entry is syndicated in two
+`atom:feeds` published by the same entity, the entry's `atom:id` MUST be the same in both feeds.
 
 #### `atom:modified` Element
 
-The `atom:modified` element is a _Date construct_ that indicates the time that
-the entry was last modified. `atom:entry` elements MUST contain an
-`atom:modified` element, but MUST NOT contain more than one.
+The `atom:modified` element is a _Date construct_ that indicates the time that the entry was last
+modified. `atom:entry` elements MUST contain an `atom:modified` element, but MUST NOT contain more
+than one.
 
-The content of an `atom:modified` element MUST have a time zone whose value
-SHOULD be `UTC`.
+The content of an `atom:modified` element MUST have a time zone whose value SHOULD be `UTC`.
 
 #### `atom:issued` Element
 
-The `atom:issued` element is a _Date construct_ that indicates the time that the
-entry was issued. `atom:entry` elements MUST contain an `atom:issued` element,
-but MUST NOT contain more than one.
+The `atom:issued` element is a _Date construct_ that indicates the time that the entry was issued.
+`atom:entry` elements MUST contain an `atom:issued` element, but MUST NOT contain more than one.
 
 The content of an `atom:issued` element MAY omit a time zone.
 
 #### `atom:created` Element
 
-The `atom:created` element is a _Date construct_ that indicates the time that
-the entry was created. `atom:entry` elements MAY contain an `atom:created`
-element, but MUST NOT contain more than one.
+The `atom:created` element is a _Date construct_ that indicates the time that the entry was created.
+`atom:entry` elements MAY contain an `atom:created` element, but MUST NOT contain more than one.
 
-The content of an `atom:created` element MUST have a time zone whose value
-SHOULD be `UTC`.
+The content of an `atom:created` element MUST have a time zone whose value SHOULD be `UTC`.
 
-If `atom:created` is not present, its content MUST considered to be the same as
-that of `atom:modified.`
+If `atom:created` is not present, its content MUST considered to be the same as that of
+`atom:modified.`
 
 #### `atom:summary` Element
 
-The `atom:summary` element is a _Content construct_ that conveys a short
-summary, abstract or excerpt of the entry. `atom:entry` elements MAY contain an
-`atom:created` element, but MUST NOT contain more than one.
+The `atom:summary` element is a _Content construct_ that conveys a short summary, abstract or
+excerpt of the entry. `atom:entry` elements MAY contain an `atom:created` element, but MUST NOT
+contain more than one.
 
 #### `atom:content` Element
 
-The `atom:content` element is a _Content construct_ that conveys the content of
-the entry. `atom:entry` elements MAY contain one or more `atom:content`
-elements.
+The `atom:content` element is a _Content construct_ that conveys the content of the entry.
+`atom:entry` elements MAY contain one or more `atom:content` elements.
 
-If `@type="multipart/alternative"`, `@mode` MUST NOT be specified, and content
-element MUST contain 1 or more content elements. These content elements MUST NOT
-specify `@type="multipart/alternative"` (i.e., only one level of nesting is
-allowed). Consumers SHOULD look at all alternative content elements and
-determine which one is most suitable, based on which `@type` and `@mode` the
-consumer supports, and preferences specified by the end user (if any). Consumers
-SHOULD NOT render more than one content alternative.
+If `@type="multipart/alternative"`, `@mode` MUST NOT be specified, and content element MUST contain
+1 or more content elements. These content elements MUST NOT specify `@type="multipart/alternative"`
+(i.e., only one level of nesting is allowed). Consumers SHOULD look at all alternative content
+elements and determine which one is most suitable, based on which `@type` and `@mode` the consumer
+supports, and preferences specified by the end user (if any). Consumers SHOULD NOT render more than
+one content alternative.
 
 ## Managing Feed State
 
@@ -476,8 +457,8 @@ SHOULD NOT render more than one content alternative.
 The Atom format, when serialized as XML 1.0, can be identified with the
 following media type:
 
-| . | . |
-| - | - |
+| Description | Value |
+| ----------- | ----- |
 | MIME media type name | `application` |
 | MIME subtype name | `atom+xml` |
 | Mandatory parameters | _None_ |
@@ -533,17 +514,6 @@ Additional information:
 ## Security Considerations
 
 \[\[ this is required ]]
-
-
-| **<a name="RFC2045">[RFC2045](https://tools.ietf.org/html/rfc2045)</a>** | [Freed, N.](http://web.archive.org/web/20060811235523/mailto:ned@innosoft.com "Innosoft International, Inc.") and [Borenstein, N.S.](http://web.archive.org/web/20060811235523/mailto:nsb@nsb.fv.com "First Virtual Holdings"), "[Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies](http://web.archive.org/web/20060811235523/)", RFC 2045, November 1996. |
-| **<a name="RFC2119">[RFC2119](https://tools.ietf.org/html/rfc2119)</a>** | [Bradner, S.](http://web.archive.org/web/20060811235523/mailto:sob@harvard.edu "Harvard University"), "[Key words for use in RFCs to Indicate Requirement Levels](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc2119.txt)", BCP 14, RFC 2119, March 1997. |
-| **<a name="RFC2396">[RFC2396](https://tools.ietf.org/html/rfc2396)</a>** | [Berners-Lee, T.](http://web.archive.org/web/20060811235523/mailto:timbl@w3.org "World Wide Web Consortium"), [Fielding, R.T.](http://web.archive.org/web/20060811235523/mailto:fielding@ics.uci.edu "Department of Information and Computer Science") and [Masinter, L.](http://web.archive.org/web/20060811235523/mailto:masinter@parc.xerox.com "Xerox PARC"), "[Uniform Resource Identifiers (URI): Generic Syntax](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc2396.txt)", RFC 2396, August 1998. |
-| **<a name="RFC2822">[RFC2822](https://tools.ietf.org/html/rfc2822)</a>** | Resnick, P., "[Internet Message Format](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc2822.txt)", RFC 2822, April 2001. |
-| **<a name="RFC3023">[RFC3023](https://tools.ietf.org/html/rfc3023)</a>** | Murata, M., St. Laurent, S. and Kohn, D., "[XML Media Types](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc3023.txt)", RFC 3023, January 2001. |
-| **<a name="RFC3066">[RFC3066](https://tools.ietf.org/html/rfc3066)</a>** | Alvestrand, H., "[Tags for the Identification of Languages](http://web.archive.org/web/20060811235523/http://www.ietf.org/rfc/rfc3066.txt)", BCP 47, RFC 3066, January 2001. |
-| **<a name="W3C.NOTE-datetime-19980827">[W3C.NOTE-datetime-19980827]</a>** | Wolf, M and Wicksteed, C, "Date and Time Formats", W3C NOTE NOTE-datetime-19980827, August 1998. |
-| **<a name="W3C.REC-xml-infoset-20011024">[W3C.REC-xml-infoset-20011024]</a>** | Cowan, J and Tobin, R, "XML Information Set", W3C REC REC-xml-infoset-20011024, October 2001. |
-| **<a name="W3C.REC-xmlbase-20010627">[W3C.REC-xmlbase-20010627]</a>** | Marsh, J, "XML Base", W3C REC REC-xmlbase-20010627, June 2001. |
 
 ## Author's Address
 
