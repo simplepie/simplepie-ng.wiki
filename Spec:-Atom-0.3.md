@@ -203,18 +203,18 @@ attributes:
 ### `rel` Attribute
 
 The `rel` attribute indicates the type of relationship that the link represents. _Link constructs_
-MUST have a rel attribute, whose value MUST be a string, and MUST be one of the values enumerated in
-the Atom API specification 
+MUST have a `rel` attribute, whose value MUST be a string, and MUST be one of the values enumerated 
+in the Atom API specification 
 [[draft-gregorio-09](http://bitworking.org/projects/atom/draft-gregorio-09.html)].
 
 ### `type` Attribute
 
 The `type` attribute indicates an advisory media type; it MAY be used as a hint to determine the
-type of the representation which should be returned when the URI in the href attribute is
-dereferenced. Note that the type attribute does not override the actual media type returned with the
-representation.
+type of the representation which should be returned when the URI in the `href` attribute is
+dereferenced. Note that the `type` attribute does not override the actual media type returned with 
+the representation.
 
-_Link constructs_ MUST have a type attribute, whose value MUST be a registered media type
+_Link constructs_ MUST have a `type` attribute, whose value MUST be a registered media type
 [[RFC2045](https://tools.ietf.org/html/rfc2045 "Multipurpose Internet Mail Extensions (MIME) Part
 One: Format of Internet Message Bodies")].
 
@@ -462,53 +462,39 @@ following media type:
 | MIME media type name | `application` |
 | MIME subtype name | `atom+xml` |
 | Mandatory parameters | _None_ |
-| Optional parameters | `charset`: This parameter has identical semantics to the charset parameter of the `application/xml` media type as specified in RFC3023 [[RFC3023](https://tools.ietf.org/html/rfc3023 "XML Media Types")]. |
-| Encoding considerations | Identical to those of `application/xml` as described in RFC3023 [[RFC3023](https://tools.ietf.org/html/rfc3023 "XML Media Types")], section 3.2. |
-| Security considerations | As defined in this specification. \[\[update upon publication]] In addition, as this media type uses the `+xml` convention, it shares the same security considerations as described in RFC3023 [[RFC3023](https://tools.ietf.org/html/rfc3023 "XML Media Types")], section 10. |
+| Optional parameters | `charset`: This parameter has identical semantics to the charset parameter of the `application/xml` media type as specified in [RFC3023](https://tools.ietf.org/html/rfc3023 "XML Media Types"). |
+| Encoding considerations | Identical to those of `application/xml` as described in [RFC3023](https://tools.ietf.org/html/rfc3023 "XML Media Types"), section 3.2. |
+| Security considerations | As defined in this specification. \[\[update upon publication]] In addition, as this media type uses the `+xml` convention, it shares the same security considerations as described in [RFC3023](https://tools.ietf.org/html/rfc3023 "XML Media Types"), section 10. |
 | Interoperability considerations | There are no known interoperability issues. |
 | Published specification | This specification. \[\[update upon publication]] |
 | Applications which use this media type | No known applications currently use this media type. |
 
---MARK--
-
-Additional information:
-
-
+### Additional information
 
 <dl>
+    <dt>Magic number(s):</dt>
+    <dd>As specified for "application/xml" in <a href="https://tools.ietf.org/html/rfc3023" title="XML Media Types">RFC3023</a>, section 3.2.</dd>
 
-<dt>Magic number(s):</dt>
+    <dt>File extension:</dt>
+    <dd><code>.atom</code></dd>
 
-<dd>As specified for "application/xml" in RFC 3023 [[RFC3023](https://tools.ietf.org/html/rfc3023 "XML Media Types")], section 3.2.</dd>
+    <dt>Fragment identifiers:</dt>
+    <dd>As specified for "application/xml" in <a href="https://tools.ietf.org/html/rfc3023" title="XML Media Types">RFC3023</a>, section 5.</dd>
 
-<dt>File extension:</dt>
+    <dt>Base URI:</dt>
+    <dd>As specified in <a href="https://tools.ietf.org/html/rfc3023" title="XML Media Types">RFC3023</a>, section 6.</dd>
 
-<dd>.atom</dd>
+    <dt>Macintosh File Type code:</dt>
+    <dd><code>TEXT</code></dd>
 
-<dt>Fragment identifiers:</dt>
+    <dt>Person and email address to contact for further information:</dt>
+    <dd>Mark Nottingham <mnot@pobox.com></dd>
 
-<dd>As specified for "application/xml" in RFC 3023 [[RFC3023](https://tools.ietf.org/html/rfc3023 "XML Media Types")], section 5.</dd>
+    <dt>Intended usage:</dt>
+    <dd>COMMON</dd>
 
-<dt>Base URI:</dt>
-
-<dd>As specified in RFC 3023 [[RFC3023](https://tools.ietf.org/html/rfc3023 "XML Media Types")], section 6.</dd>
-
-<dt>Macintosh File Type code:</dt>
-
-<dd>TEXT</dd>
-
-<dt>Person and email address to contact for further information:</dt>
-
-<dd>Mark Nottingham <mnot@pobox.com></dd>
-
-<dt>Intended usage:</dt>
-
-<dd>COMMON</dd>
-
-<dt>Author/Change controller:</dt>
-
-<dd>This specification's author(s). [[update upon publication]]</dd>
-
+    <dt>Author/Change controller:</dt>
+    <dd>This specification's author(s). [[update upon publication]]</dd>
 </dl>
 
 ## Security Considerations
@@ -517,7 +503,7 @@ Additional information:
 
 ## Author's Address
 
-**Mark Nottingham**
-
+| Mark Nottingham |   |
+| --------------- | - |
 | **EMail: ** | [mnot@pobox.com](mailto:mnot@pobox.com) |
 | **URI: ** | [http://www.mnot.net/](http://www.mnot.net/) |
