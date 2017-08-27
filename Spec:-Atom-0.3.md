@@ -2,6 +2,65 @@
 
 APE (Atom/Pie/Echo): `draft-nottingham-atom-format-02`
 
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
+
+* [Abstract](#abstract)
+* [Editorial Notes](#editorial-notes)
+* [Introduction](#introduction)
+  * [Example](#example)
+* [Conformance](#conformance)
+* [Notational Conventions](#notational-conventions)
+* [Atom Documents](#atom-documents)
+* [Common Atom constructs](#common-atom-constructs)
+  * [Content constructs](#content-constructs)
+    * [type Attribute](#type-attribute)
+    * [mode Attribute](#mode-attribute)
+* [Person constructs](#person-constructs)
+  * [atom:name Element](#atomname-element)
+  * [atom:url Element](#atomurl-element)
+  * [atom:email Element](#atomemail-element)
+* [Date constructs](#date-constructs)
+* [Link constructs](#link-constructs)
+  * [rel Attribute](#rel-attribute)
+  * [type Attribute](#type-attribute-1)
+  * [href Attribute](#href-attribute)
+  * [title Attribute](#title-attribute)
+* [atom:feed Element](#atomfeed-element)
+  * [version Attribute](#version-attribute)
+  * [xml:lang Attribute](#xmllang-attribute)
+  * [atom:title Element](#atomtitle-element)
+  * [atom:link Element](#atomlink-element)
+  * [atom:author Element](#atomauthor-element)
+  * [atom:contributor Element](#atomcontributor-element)
+  * [atom:tagline Element](#atomtagline-element)
+  * [atom:id Element](#atomid-element)
+  * [atom:generator Element](#atomgenerator-element)
+  * [atom:copyright Element](#atomcopyright-element)
+  * [atom:info Element](#atominfo-element)
+  * [atom:modified Element](#atommodified-element)
+  * [atom:entry Element](#atomentry-element)
+    * [atom:title Element](#atomtitle-element-1)
+    * [atom:link Element](#atomlink-element-1)
+    * [atom:author Element](#atomauthor-element-1)
+    * [atom:contributor Element](#atomcontributor-element-1)
+    * [atom:id Element](#atomid-element-1)
+    * [atom:modified Element](#atommodified-element-1)
+    * [atom:issued Element](#atomissued-element)
+    * [atom:created Element](#atomcreated-element)
+    * [atom:summary Element](#atomsummary-element)
+    * [atom:content Element](#atomcontent-element)
+* [Managing Feed State](#managing-feed-state)
+* [Embedding Atom in Other Formats](#embedding-atom-in-other-formats)
+* [Extending Atom](#extending-atom)
+* [IANA Considerations](#iana-considerations)
+  * [Additional information](#additional-information)
+* [Security Considerations](#security-considerations)
+* [Author's Address](#authors-address)
+</details>
+
 ## Abstract
 
 This specification describes version 0.3 of the Atom, an XML-based Web content and metadata
