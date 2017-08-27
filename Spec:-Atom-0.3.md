@@ -143,22 +143,15 @@ Content constructs MAY have a `mode` attribute, whose value indicates the method
 content. When present, this attribute's value MUST be listed below. If not present, its value MUST
 be considered to be `xml`.
 
-----MARK----
-
 <dl>
+    <dt>xml:</dt>
+    <dd>A mode attribute with the value `xml` indicates that the element's content is inline xml (for example, namespace-qualified XHTML).</dd>
 
-<dt style="margin-top: .5em">"xml":</dt>
+    <dt>escaped:</dt>
+    <dd>A mode attribute with the value `escaped` indicates that the element's content is an escaped string. Processors MUST unescape the element's content before considering it as content of the indicated media type.</dd>
 
-<dd>A mode attribute with the value "xml" indicates that the element's content is inline xml (for example, namespace-qualified XHTML).</dd>
-
-<dt style="margin-top: .5em">"escaped":</dt>
-
-<dd>A mode attribute with the value "escaped" indicates that the element's content is an escaped string. Processors MUST unescape the element's content before considering it as content of the indicated media type.</dd>
-
-<dt style="margin-top: .5em">"base64":</dt>
-
-<dd>A mode attribute with the value "base64" indicates that the element's content is base64-encoded [[RFC2045](https://tools.ietf.org/html/rfc2045)](#RFC2045 "Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies"). Processors MUST decode the element's content before considering it as content of the the indicated media type.</dd>
-
+    <dt>base64:</dt>
+    <dd>A mode attribute with the value `base64` indicates that the element's content is base64-encoded [[RFC2045](https://tools.ietf.org/html/rfc2045)](#RFC2045 "Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies"). Processors MUST decode the element's content before considering it as content of the the indicated media type.</dd>
 </dl>
 
 ##   Person Constructs
