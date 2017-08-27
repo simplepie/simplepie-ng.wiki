@@ -64,7 +64,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 [RFC2119](https://tools.ietf.org/html/rfc2119).
 
 This specification uses XML Namespaces 
-([W3C.REC-xml- names-19990114](https://www.w3.org/TR/1999/REC-xml-names-19990114/ "XML Namespaces")) 
+([W3C.REC-xml-names-19990114](https://www.w3.org/TR/1999/REC-xml-names-19990114/ "XML Namespaces")) 
 to uniquely identify XML elements and attribute names. It uses the following namespace prefixes for 
 the indicated namespace URIs;
 
@@ -76,8 +76,8 @@ Note that the choice of any namespace prefix is arbitrary and not semantically s
 
 Atom is specified using the XML Infoset 
 [[W3C.REC-xml-infoset-20011024](https://www.w3.org/TR/2001/REC-xml-infoset-20011024/
-"XML Information Set"), but uses a  shorthand for common terms; the phrase "Information Item" is not 
-used when naming _XML constructs_.
+"XML Information Set")], but uses a  shorthand for common terms; the phrase "Information Item" is 
+not used when naming _XML constructs_.
 
 Therefore, when this specification uses the term "element," it is refering to an Element Information
 Item in Infoset terms. Likewise, when it uses the term "attribute," it is refering to an Attribute
@@ -109,16 +109,16 @@ Atom documents MAY contain Comments wherever they are legal in XML.
 All elements and attributes in an Atom document MUST be namespace-qualified. Note that this
 requirement does not preclude the use of a default namespace.
 
-Any element in an Atom document MAY have an xml:base attribute. However, XML
-Base [[W3C.REC-xmlbase-20010627](https://www.w3.org/TR/2001/REC-xmlbase-20010627/ 
-"XML Base")] processing MUST NOT be applied to  element or attribute content, 
-unless that element or attribute's specification explicitly includes XML Base 
-processing.
+Any element in an Atom document MAY have an `xml:base` attribute. However, XML Base 
+[[W3C.REC-xmlbase-20010627](https://www.w3.org/TR/2001/REC-xmlbase-20010627/ "XML Base")] 
+processing MUST NOT be applied to  element or attribute content, unless that element or attribute's 
+specification explicitly includes XML Base processing.
 
-Any element MAY have an xml:lang attribute whose content indicates the default natural language of
+Any element MAY have an `xml:lang` attribute whose content indicates the default natural language of
 the element's content. The content of this attribute element MUST be a registered language tag
 ([RFC3066](https://tools.ietf.org/html/rfc3066)). When determining element content's
-natural language, the first xml:lang attribute encountered in that element's ancestors MUST be used.
+natural language, the first `xml:lang` attribute encountered in that element's ancestors MUST be 
+used.
 
 \[\[extensibility]]
 
