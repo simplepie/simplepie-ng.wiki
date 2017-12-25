@@ -2,6 +2,27 @@
 
 _Archivist's Note: This is the RSS 0.91 specification published by UserLand Software on June 9, 2000. The current version of the RSS 2.0 specification is available at [this link](http://www.rssboard.org/rss-specification) and [other revisions](http://www.rssboard.org/rss-history) have been archived._
 
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
+
+* [Changes](#changes)
+* [Intro](#intro)
+* [Timeline](#timeline)
+* [About this document](#about-this-document)
+* [Questions about the future](#questions-about-the-future)
+* [Sample file](#sample-file)
+* [What is RSS?](#what-is-rss)
+* [Required &lt;channel&gt; sub\-elements](#required-channel-sub-elements)
+* [Optional &lt;channel&gt; sub\-elements](#optional-channel-sub-elements)
+* [What is an &lt;image&gt;?](#what-is-an-image)
+* [What is an &lt;item&gt;?](#what-is-an-item)
+* [What is a &lt;textInput&gt;?](#what-is-a-textinput)
+* [Comments](#comments)
+* [Copyright and disclaimer](#copyright-and-disclaimer)
+</details>
+
 ## Changes
 
 * 2000-06-09: Changed copyright to the IETF-inspired copyright we used for [XML-RPC](http://www.xmlrpc.com/spec#update2).
