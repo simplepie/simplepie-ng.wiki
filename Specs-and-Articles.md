@@ -20,6 +20,12 @@ These are local copies of relevant specifications. They have all been _lightly_ 
 ## Legacy Specifications
 
 * [[Spec: Atom 0.3]]
+* [[Spec: CDF (Microsoft)]]
+* [[Spec: RSS 0.9 (Netscape)]]
+* [[Spec: RSS 0.91 (Netscape)]]
+* [[Spec: RSS 0.91 (Userland)]]
+* [[Spec: RSS 0.92 (Userland)]]
+* [[Spec: RSS 0.93 (Userland)]]
 
 ## Articles
 
