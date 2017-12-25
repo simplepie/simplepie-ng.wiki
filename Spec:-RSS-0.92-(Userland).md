@@ -2,6 +2,24 @@
 
 _Archivist's Note: This is the RSS 0.92 specification published by UserLand Software on December 25, 2000. The current version of the RSS 2.0 specification is available at [this link](http://www.rssboard.org/rss-specification) and [other revisions](http://www.rssboard.org/rss-history) have been archived._
 
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
+
+* [Philosophy](#philosophy)
+* [How 0\.92 relates to 0\.91](#how-092-relates-to-091)
+* [Example](#example)
+* [&lt;language&gt; is optional](#language-is-optional)
+* [All sub\-elements of &lt;item&gt; are optional](#all-sub-elements-of-item-are-optional)
+* [&lt;source&gt; sub\-element of &lt;item&gt;](#source-sub-element-of-item)
+* [&lt;enclosure&gt; sub\-element of &lt;item&gt;](#enclosure-sub-element-of-item)
+* [&lt;category&gt; sub\-element of &lt;item&gt;](#category-sub-element-of-item)
+* [&lt;cloud&gt; sub\-element of &lt;channel&gt;](#cloud-sub-element-of-channel)
+* [All limits are eliminated](#all-limits-are-eliminated)
+* [Copyright and disclaimer](#copyright-and-disclaimer)
+</details>
+
 ## Philosophy
 
 RSS is a Web content syndication format.
