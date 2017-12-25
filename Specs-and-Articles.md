@@ -45,7 +45,7 @@ These are local copies of relevant specifications. They have all been _lightly_ 
 | [[iTunes Podcast RSS \| Spec: iTunes Podcast RSS]] | `http://www.itunes.com/dtds/podcast-1.0.dtd` |
 | MediaRSS | `http://search.yahoo.com/mrss/`, `http://search.yahoo.com/mrss`, `http://video.search.yahoo.com/mrss`, `http://video.search.yahoo.com/mrss/` |
 | RDF | `http://www.w3.org/1999/02/22-rdf-syntax-ns#` |
-| RSS 0.90 | `http://my.netscape.com/rdf/simple/0.9/` |
+| [[RSS 0.90 \| Spec: RSS 0.9 (Netscape)]] | `http://my.netscape.com/rdf/simple/0.9/` |
 | [[RSS 1.0 \| Spec: RSS 1.0]] | `http://purl.org/rss/1.0/` |
 | [[RSS 1.0 Modules: Content \| Spec: RSS 1.0 Content Modules]] | `http://purl.org/rss/1.0/modules/content/` |
 | [[RSS 1.0 Modules: Slash \| Spec: RSS 1.0 Slash Modules]] | `http://purl.org/rss/1.0/modules/slash/` |
