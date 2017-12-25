@@ -2,6 +2,20 @@
 
 _Archivist's Note: This is the RSS 0.90 specification published by Netscape on March 15, 1999. The current version of the RSS 2.0 specification is available at [this link](http://www.rssboard.org/rss-specification) and [other revisions](http://www.rssboard.org/rss-history) have been archived. Netscape [transferred](http://www.rssboard.org/news/181/rss-090-091-moving-rss-advisory-board) this specification to the RSS Advisory Board on Jan. 22, 2008._
 
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
+
+* [Quick Start](#quick-start)
+* [Step 1: Design and Create Your RDF Site Summary File](#step-1-design-and-create-your-rdf-site-summary-file)
+    * [Notes](#notes)
+    * [Table 1\. RSS 0\.9 tags and syntax](#table-1-rss-09-tags-and-syntax)
+    * [Special characters in RSS 0\.9](#special-characters-in-rss-09)
+* [Step 2: Register Your File with Netscape](#step-2-register-your-file-with-netscape)
+* [Step 3: Place the "Add Channel" Button on Your Web Site](#step-3-place-the-add-channel-button-on-your-web-site)
+</details>
+
 ## Quick Start
 
 My Netscape Network (MNN) is a free Netcenter service that lets you create your own My Netscape channel.
