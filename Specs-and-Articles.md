@@ -42,7 +42,7 @@ These are local copies of relevant specifications. They have all been _lightly_ 
 | RSS 0.90 | `http://my.netscape.com/rdf/simple/0.9/` |
 | [[RSS 1.0 \| Spec: RSS 1.0]] | `http://purl.org/rss/1.0/` |
 | [[RSS 1.0 Modules: Content \| Spec: RSS 1.0 Content Modules]] | `http://purl.org/rss/1.0/modules/content/` |
-| RSS 1.0 Modules: Slash | `http://purl.org/rss/1.0/modules/slash/` |
+| [[RSS 1.0 Modules: Slash \| Spec: RSS 1.0 Slash Modules]] | `http://purl.org/rss/1.0/modules/slash/` |
 | [[RSS 2.0 \| Spec: RSS 2.0]] | _(blank)_ |
 | [[W3C WGS84 Geo \| Spec: W3C WGS84 Geo]] | `http://www.w3.org/2003/01/geo/wgs84_pos#` |
 | XHTML | `http://www.w3.org/1999/xhtml` |
