@@ -1,4 +1,4 @@
-# RSS 0.90 Specification
+# [RSS 0.90 Specification](http://www.rssboard.org/rss-0-9-0)
 
 _Archivist's Note: This is the RSS 0.90 specification published by Netscape on March 15, 1999. The current version of the RSS 2.0 specification is available at [this link](http://www.rssboard.org/rss-specification) and [other revisions](http://www.rssboard.org/rss-history) have been archived. Netscape [transferred](http://www.rssboard.org/news/181/rss-090-091-moving-rss-advisory-board) this specification to the RSS Advisory Board on Jan. 22, 2008._
 
