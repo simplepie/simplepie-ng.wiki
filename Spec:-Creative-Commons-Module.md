@@ -1,4 +1,4 @@
-# Creative Commons Namespace for RSS
+# [Creative Commons Namespace for RSS](http://www.rssboard.org/creative-commons)
 
 _Editor's Note: This is version 1.11 of this document, published Oct. 18, 2006._
 
