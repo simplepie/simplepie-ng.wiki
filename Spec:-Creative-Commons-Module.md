@@ -1,33 +1,52 @@
-# [Creative Commons Module](http://backend.userland.com/creativeCommonsRssModule)
+# Creative Commons Namespace for RSS
 
-_Updated: 2003-04-13_
+_Editor's Note: This is version 1.11 of this document, published Oct. 18, 2006._
 
-## Abstract
+## Introduction
 
-A RSS module that adds an element at the `<channel>` or `<item>` level that specifies which Creative 
-Commons license applies.
+The Creative Commons namespace enables a syndication feed in [RSS 2.0](http://www.rssboard.org/rss-specification) format to indicate the copyright license that applies to an entire feed or specific items in the feed.
 
-## Description 
+Although the namespace takes its name from the [Creative Commons](http://www.creativecommons.org/) set of content-sharing licenses, it potentially MAY be used with other licenses.
 
-### `<creativeCommons:license>`
+Creative Commons offers [11 licenses](http://creativecommons.org/licenses/) that could be applied to the content of an RSS feed.
 
-If present as a sub-element of `<channel>`, indicates that the content of the RSS file is available
-under a license, indicated by a URL, which is the value of the license element. A list of some
-licenses that may be used in this context is on the Creative Commons website on this page, however
-the `<creativeCommons:license>` element may point to licenses not authored by Creative Commons.
-
-You may also use the `<creativeCommons:license>` element as a sub-element of `<item>`. When used
-this way it applies only to the content of that item. If an item has a license, and the channel does
-too, the license on the item applies, i.e., the inner license overrides the outer one.
-
-Multiple `<creativeCommons:license>` elements are allowed, in either context, indicating that the
-content is available under multiple licenses.
-
-## Namespace declaration 
+This namespace requires the `http://backend.userland.com/creativeCommonsRssModule` declaration in the RSS element.
 
 ```xml
-xmlns:creativeCommons="http://backend.userland.com/creativeCommonsRssModule"
+<rss xmlns:creativeCommons="http://backend.userland.com/creativeCommonsRssModule">
 ```
+
+A [sample feed](http://www.rssboard.org/files/creative-commons-namespace.xml) demonstrates how to incorporate elements from this namespace in an RSS 2.0 feed.
+
+## Conventions
+
+In this documentation, the key words MAY, MUST, MUST NOT, OPTIONAL, RECOMMENDED, REQUIRED, SHALL, SHALL NOT, SHOULD, and SHOULD NOT are to be interpreted as described in [RFC 2119](http://tools.ietf.org/html/rfc2119).
+
+## Channel License
+
+The `<license>` element, when present in a [channel](http://www.rssboard.org/rss-specification#requiredChannelElements), indicates that the feed's content has been made available under a copyright license (OPTIONAL).
+
+The element's value MUST be a URL that identifies the license.
+
+```xml
+<creativeCommons:license>http://creativecommons.org/licenses/by-nc-sa/2.5/</creativeCommons:license>
+```
+
+A channel MAY contain more than one `<license>` element to indicate its availability under additional licenses.
+
+## Item License
+
+The `<license>` element, when present in an [item](http://www.rssboard.org/rss-specification#hrelementsOfLtitemgt), indicates the item's availability under a copyright license (OPTIONAL).
+
+The element's value MUST be a URL that identifies the license.
+
+```xml
+<creativeCommons:license>http://creativecommons.org/licenses/by-sa/2.5/</creativeCommons:license>
+```
+
+An item MAY contain more than one `<license>` element to indicate its availability under additional licenses.
+
+The item's license takes precedence over the feed's license when both are present.
 
 ## Example
 
@@ -68,7 +87,10 @@ Here's a file that illustrates the use of the `<license>` element.
 </rss>
 ```
 
-## License 
+## License
 
-This work is licensed under a
-[Creative Commons License](http://creativecommons.org/licenses/by/1.0).
+Copyright 2006 [RSS Advisory Board](http://www.rssboard.org/). Redistribution and reuse of this document is permitted under the terms of the Creative Commons [Attribution-ShareAlike 2.0](http://creativecommons.org/licenses/by-sa/2.0/) license.
+
+## Credits
+
+The Creative Commons Namespace for RSS was created by Dave Winer. Comments and corrections regarding this document are encouraged on the [RSS-Public](http://groups.yahoo.com/group/rss-public) mailing list.
