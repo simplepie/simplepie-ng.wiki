@@ -4,6 +4,44 @@ _Archivist's Note: This is the CDF specification submitted to the W3C by Microso
 
 Copyright &copy; 1997 Microsoft Corp. Version 1997-03-10
 
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
+
+* [Authors](#authors)
+* [Introduction](#introduction)
+* [Element Definitions](#element-definitions)
+  * [Common Child Elements of &lt;Channel&gt; and &lt;Item&gt;](#common-child-elements-of-channel-and-item)
+    * [XML DTD](#xml-dtd)
+  * [&lt;Channel&gt; Element](#channel-element)
+    * [XML DTD](#xml-dtd-1)
+    * [Attributes](#attributes)
+    * [Elements shared between Channel elements and Item elements (see above):](#elements-shared-between-channel-elements-and-item-elements-see-above)
+    * [Child elements of the Channel element only:](#child-elements-of-the-channel-element-only)
+    * [XML DTD for minor elements](#xml-dtd-for-minor-elements)
+  * [&lt;Item&gt; Element](#item-element)
+    * [XML DTD](#xml-dtd-2)
+    * [Attributes:](#attributes-1)
+    * [Elements shared between Channel elements and Item elements (see above):](#elements-shared-between-channel-elements-and-item-elements-see-above-1)
+    * [Child Element of the Item element only:](#child-element-of-the-item-element-only)
+    * [XML DTD for minor elements](#xml-dtd-for-minor-elements-1)
+  * [&lt;UserSchedule&gt; Element](#userschedule-element)
+    * [XML DTD](#xml-dtd-3)
+  * [Schedule Element](#schedule-element)
+    * [XML DTD](#xml-dtd-4)
+    * [Child Elements:](#child-elements)
+    * [XML DTD for minor elements](#xml-dtd-for-minor-elements-2)
+  * [&lt;Logo&gt; Element](#logo-element)
+    * [XML DTD](#xml-dtd-5)
+  * [Tracking Element](#tracking-element)
+    * [XML DTD](#xml-dtd-6)
+  * [&lt;CategoryDef&gt; Element](#categorydef-element)
+    * [XML DTD](#xml-dtd-7)
+* [Examples](#examples)
+* [References](#references)
+</details>
+
 ## Authors
 
 * [Castedo Ellerman](mailto:castedoe@microsoft.com), [Microsoft](https://www.microsoft.com)
