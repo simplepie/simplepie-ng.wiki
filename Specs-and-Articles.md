@@ -44,7 +44,7 @@ These are local copies of relevant specifications. They have all been _lightly_ 
 | [[GeoRSS \| Spec: GeoRSS (Simple)]] | `http://www.georss.org/georss` |
 | GML | `http://www.opengis.net/gml` |
 | [[iTunes Podcast RSS \| Spec: iTunes Podcast RSS]] | `http://www.itunes.com/dtds/podcast-1.0.dtd` |
-| MediaRSS | `http://search.yahoo.com/mrss/`, `http://search.yahoo.com/mrss`, `http://video.search.yahoo.com/mrss`, `http://video.search.yahoo.com/mrss/` |
+| [[MediaRSS \| Spec: Media RSS]] | `http://search.yahoo.com/mrss/`, `http://search.yahoo.com/mrss`, `http://video.search.yahoo.com/mrss`, `http://video.search.yahoo.com/mrss/` |
 | RDF | `http://www.w3.org/1999/02/22-rdf-syntax-ns#` |
 | [[RSS 0.90 \| Spec: RSS 0.9 (Netscape)]] | `http://my.netscape.com/rdf/simple/0.9/` |
 | [[RSS 1.0 \| Spec: RSS 1.0]] | `http://purl.org/rss/1.0/` |
