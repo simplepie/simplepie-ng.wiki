@@ -4,6 +4,57 @@ _Editor's Note: This is version 1.5.1 of the Media RSS specification, a namespac
 
 An RSS module that supplements the `<enclosure>` element capabilities of RSS 2.0 to allow for more robust media syndication.
 
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
+
+* [Description](#description)
+* [Change Notes](#change-notes)
+  * [2004\-12\-01: Created](#2004-12-01-created)
+  * [2005\-02\-21: Major consolidation of all requested changes: [1\.0\.0]](#2005-02-21-major-consolidation-of-all-requested-changes-100)
+  * [2005\-08\-22: Improved global syndication capabilities: [1\.1\.0]](#2005-08-22-improved-global-syndication-capabilities-110)
+  * [2005\-10\-22: Minor improvements: [1\.1\.1]](#2005-10-22-minor-improvements-111)
+  * [2008\-03\-12: Namespace corrections: [1\.1\.2]](#2008-03-12-namespace-corrections-112)
+  * [2009\-09\-09: Added a few more elements: [1\.5\.0]](#2009-09-09-added-a-few-more-elements-150)
+  * [2009\-12\-11: Moved to the RSS Advisory Board: [1\.5\.1]](#2009-12-11-moved-to-the-rss-advisory-board-151)
+* [Namespace Declaration](#namespace-declaration)
+* [Primary Elements](#primary-elements)
+  * [&lt;media:group&gt;](#mediagroup)
+  * [&lt;media:content&gt;](#mediacontent)
+* [Optional Elements](#optional-elements)
+  * [&lt;media:adult&gt;](#mediaadult)
+  * [&lt;media:rating&gt;](#mediarating)
+  * [&lt;media:title&gt;](#mediatitle)
+  * [&lt;media:description&gt;](#mediadescription)
+  * [&lt;media:keywords&gt;](#mediakeywords)
+  * [&lt;media:thumbnails&gt;](#mediathumbnails)
+  * [&lt;media:category&gt;](#mediacategory)
+  * [&lt;media:hash&gt;](#mediahash)
+  * [&lt;media:player&gt;](#mediaplayer)
+  * [&lt;media:credit&gt;](#mediacredit)
+    * [Example roles:](#example-roles)
+  * [&lt;media:copyright&gt;](#mediacopyright)
+  * [&lt;media:text&gt;](#mediatext)
+  * [&lt;media:restriction&gt;](#mediarestriction)
+  * [&lt;media:community&gt;](#mediacommunity)
+  * [&lt;media:comments&gt;](#mediacomments)
+  * [&lt;media:embed&gt;](#mediaembed)
+  * [&lt;media:responses&gt;](#mediaresponses)
+  * [&lt;media:backLinks&gt;](#mediabacklinks)
+  * [&lt;media:status&gt;](#mediastatus)
+  * [&lt;media:price&gt;](#mediaprice)
+  * [&lt;media:license&gt;](#medialicense)
+  * [&lt;media:subTitle&gt;](#mediasubtitle)
+  * [&lt;media:peerLink&gt;](#mediapeerlink)
+  * [&lt;media:rights&gt;](#mediarights)
+  * [&lt;media:scenes&gt;](#mediascenes)
+* [Best Practices](#best-practices)
+  * [Examples](#examples)
+* [Acknowledgements](#acknowledgements)
+* [License](#license)
+</details>
+
 ## Description
 
 Media RSS is a new RSS module that supplements the `<enclosure>` capabilities of RSS 2.0. RSS enclosures are already being used to syndicate audio files and images. Media RSS extends enclosures to handle other media types, such as short films or TV, as well as provide additional metadata with the media. Media RSS enables content publishers and bloggers to syndicate multimedia content such as TV and video clips, movies, images and audio.
