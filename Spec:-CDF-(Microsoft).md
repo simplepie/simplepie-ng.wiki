@@ -1,5 +1,7 @@
 # [Channel Definition Format (CDF)](https://www.w3.org/TR/NOTE-CDFsubmit.html)
 
+_Archivist's Note: This is the CDF specification submitted to the W3C by Microsoft on March 10, 1997. It referenced an early draft of the XML specification whose rules changed before it became a Recommendation in 1998. The code in this version has been updated to reflect the final XML specification._
+
 Copyright &copy; 1997 Microsoft Corp. Version 1997-03-10
 
 ## Authors
