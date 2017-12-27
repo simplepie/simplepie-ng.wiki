@@ -17,6 +17,7 @@ These are local copies of relevant specifications. They have all been _lightly_ 
 * [[Spec: Media RSS]]
 * [[Spec: RSS 1.0 Content Modules]]
 * [[Spec: RSS 1.0 Slash Modules]]
+* [[Spec: RSS 1.0 Syndication Modules]]
 * [[Spec: W3C WGS84 Geo]]
 * [[Spec: Well-Formed Web]]
 
