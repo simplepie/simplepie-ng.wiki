@@ -2,6 +2,15 @@
 
 The `wfw` namespace, `http://wellformedweb.org/CommentAPI/` contains multiple elements. As more are added in various places I will endeavor to keep the list here updated.
 
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
+
+* [&lt;wfw:comment&gt;](#wfwcomment)
+* [&lt;wfw:commentRss&gt;](#wfwcommentrss)
+</details>
+
 ## `<wfw:comment>`
 
 The first element to appear in this namespace is `comment`. This element appears in RSS feeds and contains the URI that comment entries are to be `POST`ed to.
