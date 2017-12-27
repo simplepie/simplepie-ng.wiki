@@ -1,5 +1,31 @@
 # Dublin Core Metadata Element Set, Version 1.1
 
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
+
+* [Introduction](#introduction)
+* [The Elements](#the-elements)
+    * [contributor](#contributor)
+    * [coverage](#coverage)
+    * [creator](#creator)
+    * [date](#date)
+    * [description](#description)
+    * [format](#format)
+    * [identifier](#identifier)
+    * [language](#language)
+    * [publisher](#publisher)
+    * [relation](#relation)
+    * [rights](#rights)
+    * [source](#source)
+    * [subject](#subject)
+    * [title](#title)
+    * [type](#type)
+</details>
+
+## Information
+
 | Key                      | Value                                                                                                                                                                                                                                           |
 | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Identifier:              | <http://dublincore.org/documents/2012/06/14/dces/>                                                                                                                                                                                              |
