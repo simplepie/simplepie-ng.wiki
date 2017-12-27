@@ -41,7 +41,7 @@ These are local copies of relevant specifications. They have all been _lightly_ 
 | [[Atom 1.0 \| Spec: Atom 1.0]] | `http://www.w3.org/2005/Atom` |
 | [[Creative Commons \| Spec: Creative Commons Module]] | `http://backend.userland.com/creativeCommonsRssModule` |
 | Dublin Core 1.0 | `http://purl.org/dc/elements/1.0/` |
-| Dublin Core 1.1 | `http://purl.org/dc/elements/1.1/` |
+| [[Dublin Core 1.1 \| Spec: Dublin Core 1.1]] | `http://purl.org/dc/elements/1.1/` |
 | [[GeoRSS \| Spec: GeoRSS (Simple)]] | `http://www.georss.org/georss` |
 | GML | `http://www.opengis.net/gml` |
 | [[iTunes Podcast RSS \| Spec: iTunes Podcast RSS]] | `http://www.itunes.com/dtds/podcast-1.0.dtd` |
