@@ -1,4 +1,4 @@
-# Dublin Core Metadata Element Set, Version 1.1
+# [Dublin Core Metadata Element Set, Version 1.1](http://dublincore.org/documents/dces/)
 
 <details>
 <summary>
