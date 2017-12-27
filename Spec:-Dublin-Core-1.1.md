@@ -5,6 +5,7 @@
 <b>Table of Contents</b>
 </summary>
 
+* [Information](#information)
 * [Introduction](#introduction)
 * [The Elements](#the-elements)
     * [contributor](#contributor)
