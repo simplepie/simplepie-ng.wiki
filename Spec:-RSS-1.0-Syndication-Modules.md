@@ -1,5 +1,23 @@
 # [RDF Site Summary 1.0 Modules: Syndication](http://web.resource.org/rss/1.0/modules/syndication/)
 
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
+
+* [Authors](#authors)
+* [Version](#version)
+* [Status](#status)
+* [Rights](#rights)
+* [Description](#description)
+    * [&lt;updatePeriod&gt;](#updateperiod)
+    * [&lt;updateFrequency&gt;](#updatefrequency)
+    * [&lt;updateBase&gt;](#updatebase)
+* [Namespace Declarations](#namespace-declarations)
+* [Model](#model)
+* [Example](#example)
+</details>
+
 ## Authors
 
 The members of the RSS-DEV Working Group:
