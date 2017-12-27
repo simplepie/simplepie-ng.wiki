@@ -10,6 +10,7 @@ These are local copies of relevant specifications. They have all been _lightly_ 
 ## Extension Specifications
 
 * [[Spec: Creative Commons Module]]
+* [[Spec: Dublin Core 1.1]]
 * [[Spec: GeoRSS (GML)]]
 * [[Spec: GeoRSS (Simple)]]
 * [[Spec: iTunes Podcast RSS]]
