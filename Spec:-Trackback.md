@@ -2,6 +2,21 @@
 
 _Editor's Note: This is version 1.1 of this document, published Oct. 19, 2006._
 
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
+
+* [Introduction](#introduction)
+* [Conventions](#conventions)
+* [Declaration](#declaration)
+* [Elements](#elements)
+    * [&lt;trackback:about&gt;](#trackbackabout)
+    * [&lt;trackback:ping&gt;](#trackbackping)
+* [License](#license)
+* [Credits](#credits)
+</details>
+
 ## Introduction
 
 The Trackback namespace enables an [RSS 1.0](http://web.resource.org/rss/1.0/) or [RSS 2.0](http://www.rssboard.org/rss-specification) syndication feed to support [trackback](http://www.sixapart.com/pronet/docs/trackback_spec), a protocol for peer-to-peer communication between web sites that publish related content.
