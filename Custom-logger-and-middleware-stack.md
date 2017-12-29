@@ -55,3 +55,5 @@ foreach ($feed->getItems() as $item) {
     }
 }
 ```
+
+Works as of commit [3ff70d6926](https://github.com/simplepie/simplepie-ng/tree/3ff70d6926c03d9f16221702116bc530558ed5b3).
