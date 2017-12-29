@@ -1,3 +1,4 @@
+* [[Installation per Platform]]
 * [[Goals and Non-Goals]]
 * [[Specs and Articles]]
 * [[XML Namespace URIs]]
