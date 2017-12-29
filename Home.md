@@ -1,4 +1,3 @@
-# SimplePie NG wiki
+## PHP Compatibility Target
 
-…for troubleshooting solutions and tips and tricks.
-
+* PHP 7.2+
