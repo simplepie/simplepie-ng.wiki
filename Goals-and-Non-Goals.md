@@ -1,3 +1,22 @@
+<details>
+<summary>
+<b>Table of Contents</b>
+</summary>
+
+* [High\-Level Goals and Guiding Principles](#high-level-goals-and-guiding-principles)
+  * [Targeting professional\-grade software engineers](#targeting-professional-grade-software-engineers)
+  * [Complies with PSR recommendations and drafts](#complies-with-psr-recommendations-and-drafts)
+  * [Non\-validating parser](#non-validating-parser)
+  * [Feed formats are supported using Middleware](#feed-formats-are-supported-using-middleware)
+  * [High performance](#high-performance)
+  * [Memory efficiency and consistency](#memory-efficiency-and-consistency)
+* [Explicit Non\-Goals](#explicit-non-goals)
+  * [Backwards\-compatibility with SimplePie 1\.x](#backwards-compatibility-with-simplepie-1x)
+  * [WordPress compatibility](#wordpress-compatibility)
+  * [Compatibility with older/historic versions of PHP](#compatibility-with-olderhistoric-versions-of-php)
+  * [Will probably not work with shared hosting providers](#will-probably-not-work-with-shared-hosting-providers)
+</details>
+
 ## High-Level Goals and Guiding Principles
 
 These guidelines will be used to determine how SimplePie NG gets built, which features get accepted, and where we spend our time and attention.
