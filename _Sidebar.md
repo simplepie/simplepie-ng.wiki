@@ -1,4 +1,5 @@
 * [[Goals and Non-Goals]]
 * [[Specs and Articles]]
 * [[XML Namespace URIs]]
+* [[Code Examples]]
 * [[Contributor License Agreements]]
