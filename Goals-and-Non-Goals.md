@@ -75,4 +75,4 @@ Managed, shared hosting providers typically lack support for the latest software
 
 _You should expect_ that you will need to use a VPS (e.g., [Linode](https://www.linode.com), [Digital Ocean](https://www.digitalocean.com), [Amazon Lightsail](https://amazonlightsail.com)), an infrastructure service (e.g., [Amazon Web Services](https://aws.amazon.com), [Google Cloud Platform](https://cloud.google.com), [Microsoft Azure](https://azure.microsoft.com)), or a cloud platform service (e.g., [Heroku](https://www.heroku.com)) where you can manage your own packages and environment.
 
-Oh, and [Docker](https://www.docker.com).
+Oh, or [Docker](https://www.docker.com).
