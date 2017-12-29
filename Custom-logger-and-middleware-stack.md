@@ -1,3 +1,5 @@
+Works as of commit [3ff70d6926](https://github.com/simplepie/simplepie-ng/tree/3ff70d6926c03d9f16221702116bc530558ed5b3).
+
 ```php
 use GuzzleHttp\Psr7;
 use Monolog\Handler\ErrorLogHandler;
@@ -55,5 +57,3 @@ foreach ($feed->getItems() as $item) {
     }
 }
 ```
-
-Works as of commit [3ff70d6926](https://github.com/simplepie/simplepie-ng/tree/3ff70d6926c03d9f16221702116bc530558ed5b3).
