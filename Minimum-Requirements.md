@@ -1,6 +1,7 @@
 ## Runtime
 
-PHP 7.2.0
+* PHP 7.2.0
+* Composer
 
 ### date
 
@@ -31,6 +32,26 @@ XPath Support => enabled
 XPointer Support => enabled
 Schema Support => enabled
 RelaxNG Support => enabled
+```
+
+### intl
+
+The Internationalization extension simplifies the process of working with feeds from non-UTF-8 character encodings.
+
+Known-good values from `php -i`:
+
+```
+Internationalization support => enabled
+version => 1.1.0
+ICU version => 60.2
+ICU Data version => 60.2
+ICU TZData version => 2017c
+ICU Unicode version => 10.0
+
+Directive => Local Value => Master Value
+intl.default_locale => no value => no value
+intl.error_level => 0 => 0
+intl.use_exceptions => 0 => 0
 ```
 
 ### json
