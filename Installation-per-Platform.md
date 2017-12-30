@@ -16,6 +16,10 @@ Getting up and running should be reasonably straightforward. See [[Minimum Requi
 
 ## Fedora
 
+## Amazon Linux
+
+* [[Installation for Amazon Linux 2]]
+
 ## Alpine Linux
 
 * [[Installation for Alpine Linux 3.7 (Docker)]]
