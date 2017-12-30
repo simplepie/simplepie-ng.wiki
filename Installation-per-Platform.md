@@ -1,0 +1,1 @@
+Getting up and running should be reasonably straightforward. See [[Minimum Requirements]] for more information.
