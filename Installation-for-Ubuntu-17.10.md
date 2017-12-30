@@ -3,6 +3,8 @@
 Includes dependencies for running Composer.
 
 ```bash
+sudo add-apt-repository ppa:ondrej/php
+
 sudo apt-get -y install \
     php7.2-cli \
     php7.2-curl \
