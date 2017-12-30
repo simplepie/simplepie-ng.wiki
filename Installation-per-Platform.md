@@ -19,7 +19,7 @@ This is **step zero**. Nothing else happens until you do this. Throw off the sha
 
 Remi Collet works as a Software Engineer at Red Hat, and is also part of the PHP core team. He maintains PHP packages for both Fedora and the “Enterprise Linux” software families (RHEL, CentOS, Oracle Linux).
 
-Visit [Remi’s RPM repository](http://mirrors.mediatemple.net/remi/) and add the most appropriate `yum` repo definition to `/etc/yum.repos.d`.
+Visit [Remi’s RPM repository](http://mirrors.mediatemple.net/remi/) and add the most appropriate `yum` repo definition.
 
 * [[Installation for CentOS 7]]
 * [[Installation for Fedora 27]]
