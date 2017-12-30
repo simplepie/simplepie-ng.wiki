@@ -21,4 +21,7 @@ sudo alternatives --install /bin/php php /bin/php72 100
 
 ```bash
 make install-composer
+
+# /usr/local/bin isn't in $PATH by default
+sudo alternatives --install /bin/composer composer /usr/local/bin/composer 100
 ```
