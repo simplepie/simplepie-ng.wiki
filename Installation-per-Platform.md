@@ -12,6 +12,7 @@ This is **step zero**. Nothing else happens until you do this. Throw off the sha
 
 ## Debian/Ubuntu/Mint
 
+* [[Installation for Debian 9]]
 * [[Installation for Ubuntu 17.10]]
 
 ## RHEL/CentOS/Oracle/Fedora
