@@ -16,6 +16,8 @@ Getting up and running should be reasonably straightforward. See [[Minimum Requi
 
 ## Fedora
 
+* [[Installation for Fedora 27 Server]]
+
 ## Amazon Linux
 
 * [[Installation for Amazon Linux 2]]
