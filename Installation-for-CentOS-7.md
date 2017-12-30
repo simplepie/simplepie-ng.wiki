@@ -3,14 +3,16 @@
 Includes dependencies for running Composer.
 
 ```bash
-brew tap homebrew/php
-
-brew install
-    homebrew/php/php72 \
-    homebrew/php/php72-intl \
-    homebrew/php/php72-opcache \
-    homebrew/php/php72-xdebug \
+sudo yum clean all && sudo yum list
+sudo yum -y install \
+    php72-php-cli \
+    php72-php-intl \
+    php72-php-json \
+    php72-php-mbstring \
+    php72-php-opcache \
+    php72-php-xml \
 ;
+sudo alternatives --install /bin/php php /bin/php72 100
 ```
 
 ### Installing Composer
