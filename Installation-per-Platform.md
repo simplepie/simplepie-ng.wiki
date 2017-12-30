@@ -12,6 +12,8 @@ Getting up and running should be reasonably straightforward. See [[Minimum Requi
 
 ## RHEL/CentOS/Oracle
 
+* [[Installation for CentOS 7]]
+
 ## Fedora
 
 ## Alpine Linux
