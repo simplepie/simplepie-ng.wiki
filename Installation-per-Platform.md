@@ -10,18 +10,19 @@ Getting up and running should be reasonably straightforward. See [[Minimum Requi
 
 * [[Installation for Ubuntu 17.10]]
 
-## RHEL/CentOS/Oracle
+## RHEL/CentOS/Oracle/Fedora
+
+Remi Collet works as a Software Engineer at Red Hat, and is also part of the PHP core team. He maintains PHP packages for both Fedora and the “Enterprise Linux” software families (RHEL, CentOS, Oracle Linux).
+
+Visit http://rpms.famillecollet.com and add the most appropriate `yum` repo definition to `/etc/yum.repos.d`.
 
 * [[Installation for CentOS 7]]
-
-## Fedora
-
 * [[Installation for Fedora 27 Server]]
 
 ## Amazon Linux
 
 * [[Installation for Amazon Linux 2]]
 
-## Alpine Linux
+## Alpine Linux (Docker)
 
-* [[Installation for Alpine Linux 3.7 (Docker)]]
+* [[Installation for Alpine Linux 3.7]]
