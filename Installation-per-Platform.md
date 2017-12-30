@@ -2,6 +2,8 @@ Getting up and running should be reasonably straightforward. See [[Minimum Requi
 
 ## macOS
 
+* [[Installation for macOS 10.13 “High Sierra”]]
+
 ## Windows
 
 ## Debian/Ubuntu/Mint
