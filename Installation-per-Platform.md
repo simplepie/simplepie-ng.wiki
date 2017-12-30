@@ -22,7 +22,7 @@ Remi Collet works as a Software Engineer at Red Hat, and is also part of the PHP
 Visit [Remi’s RPM repository](http://mirrors.mediatemple.net/remi/) and add the most appropriate `yum` repo definition to `/etc/yum.repos.d`.
 
 * [[Installation for CentOS 7]]
-* [[Installation for Fedora 27 Server]]
+* [[Installation for Fedora 27]]
 
 ## Amazon Linux
 
