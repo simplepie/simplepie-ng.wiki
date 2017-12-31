@@ -10,6 +10,7 @@
 | GML | `http://www.opengis.net/gml` |
 | [[iTunes Podcast RSS \| Spec: iTunes Podcast RSS]] | `http://www.itunes.com/dtds/podcast-1.0.dtd` |
 | [[MediaRSS \| Spec: Media RSS]] | `http://search.yahoo.com/mrss/`, `http://search.yahoo.com/mrss`, `http://video.search.yahoo.com/mrss`, `http://video.search.yahoo.com/mrss/` |
+| Podlove Simple Chapters | `https://podlove.org/simple-chapters/` |
 | RDF | `http://www.w3.org/1999/02/22-rdf-syntax-ns#` |
 | [[RSS 0.90 \| Spec: RSS 0.9 (Netscape)]] | `http://my.netscape.com/rdf/simple/0.9/` |
 | RSS 0.91 (Netscape), RSS 0.91 (Userland), RSS 0.92, RSS 0.93 | _(blank)_ |
