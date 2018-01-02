@@ -6,6 +6,7 @@
 | Dublin Core 1.0 | `http://purl.org/dc/elements/1.0/` |
 | [[Dublin Core 1.1 \| Spec: Dublin Core 1.1]] | `http://purl.org/dc/elements/1.1/` |
 | Feedburner | `http://rssnamespace.org/feedburner/ext/1.0` |
+| FOAF | `http://xmlns.com/foaf/0.1/` |
 | [[GeoRSS \| Spec: GeoRSS (Simple)]] | `http://www.georss.org/georss` |
 | GML | `http://www.opengis.net/gml` |
 | [[iTunes Podcast RSS \| Spec: iTunes Podcast RSS]] | `http://www.itunes.com/dtds/podcast-1.0.dtd` |
@@ -20,6 +21,8 @@
 | [[RSS 1.0 Modules: Syndication \| Spec: RSS 1.0 Syndication Modules]] | `http://purl.org/rss/1.0/modules/syndication/` |
 | [[RSS 2.0 \| Spec: RSS 2.0]] | _(blank)_ |
 | [[Trackback  \| Spec: Trackback]] | `http://madskills.com/public/xml/rss/module/trackback/` |
+| W3C Annotea Annotation Schema | `https://www.w3.org/2000/10/annotation-ns#` |
+| W3C Simple Knowledge Organization System (SKOS) | `http://www.w3.org/2004/02/skos/core#` |
 | [[W3C WGS84 Geo \| Spec: W3C WGS84 Geo]] | `http://www.w3.org/2003/01/geo/wgs84_pos#` |
 | [[Well-Formed Web \| Spec: Well Formed Web]] | `http://wellformedweb.org/CommentAPI/` |
 | XHTML | `http://www.w3.org/1999/xhtml` |
