@@ -6,5 +6,7 @@
 **Contributing**
 * [[Specs and Articles]]
 * [[XML Namespace URIs]]
+* [[XML Parsing]]
+* [[JSON Parsing]]
 * [[Code Reviews and Pull Requests]]
 * [[Contributor License Agreements]]
