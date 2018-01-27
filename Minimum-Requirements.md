@@ -1,7 +1,11 @@
 ## Runtime
 
-* PHP 7.2.0
+At a high level, these are the tools you need to run -- or develop for -- SimplePie NG.
+
+* PHP 7.2+ (curl, intl, opcache, mbstring, xml, zip)
 * Composer
+
+The better you understand this toolset, the smaller the learning curve you'll experience. The less you understand this toolset, the larger the learning curve you'll experience.
 
 ### date
 
@@ -155,3 +159,14 @@ IDE Key => rparman
 Supported protocols => Revision
 DBGp - Common DeBuGger Protocol => $Revision: 1.145 $
 ```
+
+### Docker and Docker Compose
+
+There are a few development-oriented tasks which can be relatively complex, so I have wrapped those tasks up into [Docker] containers so that they always run consistently by avoiding environmental differences.
+
+Docker leverages a feature called "containers" that is built into the Linux kernel. Docker runs natively on modern Linux kernels and operating systems. For macOS and Windows, Docker (the company) provides [toolkits][docker-toolkits] which -- in essence -- boot up miniature Linux VMs to run Docker (the software) through.
+
+There are different pros and cons to leveraging Docker depending on how your environment is configured. If you're just looking for something quick, Docker for Mac/Windows is a good choice. If you're doing heavy development where I/O performance is important, I would recommend a Vagrant Linux VM running Docker, and using NFS (out of scope for this document).
+
+  [Docker]: https://www.docker.com
+  [docker-toolkits]: https://www.docker.com/community-edition
