@@ -1,4 +1,5 @@
 **Project Information**
+* [[Foundation]]
 * [[Installation per Platform]]
 * [[Goals and Non-Goals]]
 
