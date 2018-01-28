@@ -5,6 +5,7 @@
 * [[Installation per Platform]]
 
 **Usage**
+* [[Configuration]]
 * [[General Usage (Draft)]]
 * [[Code Examples]]
 
