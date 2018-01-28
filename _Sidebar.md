@@ -3,6 +3,7 @@
 * [[Goals and Non-Goals]]
 
 **Usage**
+* [[General Usage (Draft)]]
 * [[Code Examples]]
 
 **Internals**
