@@ -10,6 +10,7 @@
 * [[Aliases and Handlers (Draft)]]
 
 **Contributing**
+* [[Unit and Integration Testing (Draft)]]
 * [[Specs and Articles]]
 * [[XML Namespace URIs]]
 * [[Code Reviews and Pull Requests]]
