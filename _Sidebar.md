@@ -7,6 +7,7 @@
 * [[XML Parsing]]
 * [[JSON Parsing (Draft)]]
 * [[Interfaces (Draft)]]
+* [[Aliases and Handlers (Draft)]]
 
 **Contributing**
 * [[Specs and Articles]]
