@@ -1,6 +1,8 @@
-**Getting Started**
+**Project Information**
 * [[Installation per Platform]]
 * [[Goals and Non-Goals]]
+
+**Usage**
 * [[Code Examples]]
 
 **Internals**
