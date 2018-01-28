@@ -1,6 +1,7 @@
 **Project Information**
 * [[Foundation]]
 * [[Goals and Non-Goals]]
+* [[License: Why Apache 2.0?]]
 * [[Installation per Platform]]
 
 **Usage**
