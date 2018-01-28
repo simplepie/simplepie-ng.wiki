@@ -1,7 +1,7 @@
 **Project Information**
 * [[Foundation]]
-* [[Installation per Platform]]
 * [[Goals and Non-Goals]]
+* [[Installation per Platform]]
 
 **Usage**
 * [[General Usage (Draft)]]
