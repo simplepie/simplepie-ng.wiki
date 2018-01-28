@@ -3,10 +3,13 @@
 * [[Goals and Non-Goals]]
 * [[Code Examples]]
 
+**Internals**
+* [[XML Parsing]]
+* [[JSON Parsing (Draft)]]
+* [[Interfaces (Draft)]]
+
 **Contributing**
 * [[Specs and Articles]]
 * [[XML Namespace URIs]]
-* [[XML Parsing]]
-* [[JSON Parsing (Draft)]]
 * [[Code Reviews and Pull Requests]]
 * [[Contributor License Agreements]]
