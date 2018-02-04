@@ -32,6 +32,8 @@ As part of leveraging `DOMDocument` for XML handling, we have access to the [DOM
 
 The `AbstractXmlMiddleware` class provided by SimplePie NG has methods which support case-insensitive XPath expressions, meaning that `<pubDate>`, `<pubdate>`, and `<PubDate>` will all resolve correctly with the same XPath expression.
 
+> **NOTE:** This only applies to XML _elements_ (i.e., _tags_), not attributes.
+
 Custom, third-party XML-based middleware is encouraged to extend this class and leverage these methods for the broadest-possible compatibility. Improvements made to the underlying methods will automatically improve any extending middleware.
 
   [Atom]: https://tools.ietf.org/html/rfc4287
