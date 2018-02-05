@@ -1,4 +1,4 @@
-[FeedParser.py](https://pythonhosted.org/feedparser/) was, for many years, the gold standard for feed parsers across all languages. Originally developed by Mark Pilgrim (before his [infosuicide](https://www.hanselman.com/blog/410GoneThoughtsOnMarkDiveintomarkPilgrimsAndWhysInfosuicides.aspx)), FeedParser.py was stunning in that it claimed to have over 3000 tests!
+[FeedParser.py](https://pythonhosted.org/feedparser/) was, for many years, the gold standard for feed parsers across all languages. Originally developed by Mark Pilgrim (before his [infosuicide](https://www.hanselman.com/blog/410GoneThoughtsOnMarkDiveintomarkPilgrimsAndWhysInfosuicides.aspx)), FeedParser.py was stunning in that it claimed to have over 3000 assertions!
 
 These tests have been integrated into the SimplePie NG test suite, and in many cases, we have followed FeedParser’s lead by passing the majority of its tests. But there are a few cases where I believe that Mark Pilgrim was wrong, or FeedParser’s functionality is not something that I have chosen not to match.
 
