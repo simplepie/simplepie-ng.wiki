@@ -1,12 +1,3 @@
-<details>
-<summary>
-<b>Table of Contents</b>
-</summary>
-
-</details>
-
-## Guidelines for which versions of PHP we support
-
 The official documentation can be found at [Supported Versions](http://www.php.net/supported-versions.php).
 
 | PHP status | SimplePie NG support |
