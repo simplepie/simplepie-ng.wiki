@@ -67,7 +67,7 @@ _You should expect_ that that SimplePie NG will not work with WordPress. Be plea
 
 We're starting with support for 7.2 and moving forward from there. As new versions of PHP are released, expect that we will adopt them as soon as our dependencies do. As the project matures, we will look into SLAs and LTS releases. We're not there yet.
 
-_You should expect_ that SimplePie NG will never work with PHP 7.1 and older.
+_You should expect_ that SimplePie NG will never work with PHP 7.1 and older. See [[PHP Version Support]] for more information.
 
 ### Will probably not work with shared hosting providers
 
