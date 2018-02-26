@@ -8,7 +8,7 @@
 * [[Configuration]]
 * [[General Usage (Draft)]]
 * [[Code Examples]]
-* [[Known Deviations from FeedParser.py]]
+* [[Known Deviations from Universal Feed Parser]]
 
 **Internals**
 * [[XML Parsing]]
