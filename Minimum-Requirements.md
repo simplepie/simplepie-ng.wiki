@@ -5,6 +5,8 @@ At a high level, these are the tools you need to run -- or develop for -- Simple
 * PHP 7.2+ (curl, intl, opcache, mbstring, xml, zip)
 * Composer
 
+> **NOTE:** This document should be considered INFORMATIVE, but not CANONICAL. All canonical RFCs can be found at [`simplepie/rfc`](https://github.com/simplepie/rfc).
+
 The better you understand this toolset, the smaller the learning curve you'll experience. The less you understand this toolset, the larger the learning curve you'll experience.
 
 ### date
