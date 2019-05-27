@@ -3,7 +3,6 @@
 * [[Goals and Non-Goals]]
 * [[PHP Version Support]]
 * [[License: Why Apache 2.0?]]
-* [[Installation per Platform]]
 
 **Usage**
 * [[Configuration]]
